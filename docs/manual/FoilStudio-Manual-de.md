@@ -1,8 +1,8 @@
 # Foil Studio Benutzerhandbuch
 
-Android 0.1.160 (202)  ·  29 November 2026
+Android 0.1.160 (203)  ·  29 November 2026
 
-Dieses Handbuch führt vom bearbeitbaren Entwurf zum Schneiden, Zeichnen mit Stift, passiven Gravieren und Falzen. Es beschreibt Foil Studio für Android 0.1.160 (202), einschließlich Objekteinstellungen, Produktionslayouts, Print & Cut und der aktuellen Verbindungsabläufe für Plotter.
+Dieses Handbuch führt vom bearbeitbaren Entwurf zum Schneiden, Zeichnen mit Stift, passiven Gravieren und Falzen. Es beschreibt Foil Studio für Android 0.1.160 (203), einschließlich Objekteinstellungen, Produktionslayouts, Print & Cut und der aktuellen Verbindungsabläufe für Plotter.
 
 ## 01 Dein erstes Projekt
 

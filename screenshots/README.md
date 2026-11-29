@@ -1,6 +1,6 @@
 # Android screenshot versions
 
-Reviewed 29 November 2026 for 0.1.160 (202). Google Play currently offers 0.1.150 (171), live since 22 November 2026. Version 0.1.160 (202) is prepared for publication. See the [version guide](../docs/release-notes.md).
+Reviewed 29 November 2026 for 0.1.160 (203). Google Play currently offers 0.1.150 (171), live since 22 November 2026. Version 0.1.160 (203) is prepared for publication. See the [version guide](../docs/release-notes.md).
 
 ## Retained 0.1.129 samples
 

@@ -1,8 +1,8 @@
 # Foil Studio user manual
 
-Android 0.1.160 (202)  ·  29 November 2026
+Android 0.1.160 (203)  ·  29 November 2026
 
-Use this manual to take a project from editable artwork to cutting, pen drawing, passive engraving or scoring. It covers Foil Studio for Android 0.1.160 (202), including object settings, production layouts, Print & Cut and the current plotter connection workflows.
+Use this manual to take a project from editable artwork to cutting, pen drawing, passive engraving or scoring. It covers Foil Studio for Android 0.1.160 (203), including object settings, production layouts, Print & Cut and the current plotter connection workflows.
 
 ## 01 Your first project
 

@@ -2,7 +2,7 @@
 
 ## 0.1.160
 
-Foil Studio 0.1.160 (203) was submitted for Google Play review on 29 November 2026. Google Play is running preliminary automated checks. The current production version is 0.1.150 (171), available since 22 November 2026.
+Foil Studio 0.1.160 (203) was submitted for Google Play review on 29 November 2026. Google Play is reviewing the release. The current production version is 0.1.150 (171), available since 22 November 2026.
 
 [Four-language release details](releases/0.1.160.md) · [Manual downloads](manual/README.md) · [Reviewer guide](reviewer-guide.md)
 

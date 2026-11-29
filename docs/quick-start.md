@@ -1,6 +1,6 @@
 # Foil Studio quick start
 
-Updated 29 November 2026 for **0.1.160 (203)**, prepared for Google Play production. The current production version is 0.1.150 (171). See the [version guide](release-notes.md), [English workflow guide](user-manual.md) and [full manuals in four languages](manual/README.md).
+Updated 29 November 2026 for **0.1.160 (203)**, submitted for Google Play review on 29 November 2026. The current production version is 0.1.150 (171). See the [version guide](release-notes.md), [English workflow guide](user-manual.md) and [full manuals in four languages](manual/README.md).
 
 ## English
 

@@ -1,6 +1,6 @@
 # Google Play assets
 
-Original vector artwork prepared 28 September 2026. Captions reviewed 29 November 2026 for 0.1.160 (203). Google Play currently offers 0.1.150 (171), live since 22 November 2026. Version 0.1.160 (203) is prepared for publication. The icon uses the teal-and-white launcher mark. The feature graphic shows illustrative cutting paths. See the [version guide](../docs/release-notes.md).
+Original vector artwork prepared 28 September 2026. Captions reviewed 29 November 2026 for 0.1.160 (203). Google Play currently offers 0.1.150 (171), live since 22 November 2026. Version 0.1.160 (203) was submitted for Google Play review on 29 November 2026. The icon uses the teal-and-white launcher mark. The feature graphic shows illustrative cutting paths. See the [version guide](../docs/release-notes.md).
 
 - `icon-512.png`: 512 × 512, RGBA PNG; store icon.
 - `feature-1024x500.png`: 1024 × 500, RGB PNG; feature graphic.

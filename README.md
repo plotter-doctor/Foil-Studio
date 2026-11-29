@@ -15,7 +15,7 @@ Create artwork, prepare material jobs and send them to a compatible plotter in t
 
 ## Versions
 
-Reviewed 29 November 2026. The current guides describe **0.1.160 (203)**. Google Play currently offers 0.1.150 (171), live since 22 November 2026. Version 0.1.160 (203) is prepared for publication. Check the installed version and [versioned release notes](docs/releases/0.1.160.md).
+Reviewed 29 November 2026. The current guides describe **0.1.160 (203)**. Google Play currently offers 0.1.150 (171), live since 22 November 2026. Version 0.1.160 (203) was submitted for Google Play review on 29 November 2026. Check the installed version and [versioned release notes](docs/releases/0.1.160.md).
 
 ## Artwork, materials and jobs
 

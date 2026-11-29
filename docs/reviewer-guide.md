@@ -1,6 +1,6 @@
 # Foil Studio setup and reviewer guide
 
-This guide describes Foil Studio 0.1.160 (203), prepared for Google Play production. Google Play manages purchases and subscriptions.
+This guide describes Foil Studio 0.1.160 (203), submitted for Google Play review on 29 November 2026. Google Play manages purchases and subscriptions.
 
 ## English
 

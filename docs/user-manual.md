@@ -1,21 +1,21 @@
 # Foil Studio user manual
 
-English · Updated 22 November 2026 · Version 0.1.150 (171)
+English · Updated 29 November 2026 · Version 0.1.160 (202)
 
 [Home](../README.md) · [Release notes](release-notes.md) · [Four-language quick start](quick-start.md) · [Download PDF](manual/FoilStudio-User-Manual.pdf) · [Download Word](manual/FoilStudio-User-Manual.docx)
 
 ## Versions covered
 
-This manual covers 0.1.150 (171). Check the [version guide](release-notes.md) for Google Play submission, approval and rollout status, and check the version installed on your device. Earlier versioned release records retain their original context.
+This manual covers 0.1.160 (202). Check the [version guide](release-notes.md) for Google Play submission, approval and rollout status, and check the version installed on your device. Earlier versioned release records retain their original context.
 
 ## First project
 
 1. In Design, choose Project → New and draw a small rectangle, or open an example from Help and examples. A new project's Default layer starts with the current material; Vinyl is the initial default.
 2. Open Edit → Layers → Edit layer to check or change that layer's material. Objects inherit their layer's stock. Position the artwork on the mat and keep an exported backup of important work.
-3. In Prepare, check Material, Cutting mat and the exact plotter model. Expand a card for its options. Production preview opens layout and Prepare jobs directly.
+3. In Prepare, check Material, Cutting mat and the exact plotter model. Expand a card for its options. Open Prepare jobs for assignments and assembly marks. In Design, Production layout is beside Mat size.
 4. Open Connection setup. Use demo mode to practise without hardware, or explicitly connect your compatible plotter.
 5. Review jobs in Prepare. Included cutting artwork needs an assigned layer material; otherwise a warning offers Layers and keeps you in Prepare. Choose the intended Job in Cut to preview only its artwork and assembly marks.
-6. Inspect the preview, then press Start cutting. Complete the requested material/HTV, tool and mat checks. Edit tools and pass counts in Object properties or Tool library.
+6. Inspect the preview, then press Start cutting. Complete the requested material, tool and mat checks. Check the final orientation of HTV jobs in the preview. Edit tools and pass counts in Object properties or Tool library.
 7. Start the job and follow the tool-installation prompts. Supervise the machine until completion.
 
 Use a small test piece when choosing pressure, speed, blade depth or pass count. Pressure units and supported settings depend on the plotter. A material record describes stock and thickness. Choose the tool/process settings explicitly and test them on your actual stock.
@@ -24,7 +24,7 @@ Use a small test piece when choosing pressure, speed, blade depth or pass count.
 
 Tap artwork to select it. Use the selection controls to add or remove objects; drag from unused space for an area selection. Two fingers pan and zoom the view. Undo and Redo let you inspect a change and return to the earlier design.
 
-Create shapes, outlined text, clipart and freehand paths using the design tools. Numeric dimensions and transforms provide precise placement. Alignment and distribution compare selected objects; layout tools can repeat artwork or fill a sheet. Review their preview before applying it.
+Create shapes, outlined text, clipart and freehand paths using the design tools. Numeric dimensions and transforms provide precise placement. Open Align and distribute from Edit. The operation menu covers alignment, equal spacing, repeating on a grid, arranging in rows and auto-packing. The mat is the default reference. For equal gaps, choose the mat width or height, the current selection or a fixed gap. Select the target icon to centre both axes. Inspect the preview before choosing Apply.
 
 Object properties hold the tool and process settings that determine production. Tools can include knife, pen, scoring, engraving and Printer, where supported. Printer artwork is for printed output rather than blade motion. Colours identify artwork visually; changing a colour alone does not choose pressure or tool type.
 
@@ -38,13 +38,27 @@ Box and Craft wizards create editable projects with fold/cut operations. Preserv
 
 Long-press selected artwork for the compact object menu, including Group and Ungroup. Ungroup separates actual groups. Split contours separates eligible ungrouped drawings into individual contours while retaining positions and tools. Filled artwork, text, QR, wizard, image and linked sticker objects are excluded. Use Undo to restore the original. Mixed-tool selections remain selected in Object properties; assigning one common tool is explicit.
 
+### Precision sketch and keyboard
+
+Open Shape tools in Design and choose Precision sketch. Tap to start or enter X and Y. In Exact dimensions, enter a line length and direction or an arc radius and sweep, then choose Add segment. Use Edit precision sketch to join endpoints, set corner angles and add fillets. Close the path before reviewing an outline for cutting.
+
+Use Spline to draw through points. In Edit points, move Bézier handles and use Smooth join to align tangents. When resizing, set a scale anchor to hold one point in place. Keep proportions when scaling circular arcs.
+
+With a physical keyboard, tap the mat first. Ctrl+Z undoes, Ctrl+D duplicates and the arrow keys move the selection by 1 mm. Add Shift for 10 mm. Alt+1, Alt+2 and Alt+3 open Design, Prepare and Cut. F1 opens the Keyboard shortcuts lesson.
+
+### Text and fonts
+
+Choose Text under Add. Arc bends the text upward or downward. Straighten text returns the arc to 0°. Width (%) previews the width relative to the font. Open Edit text to change the saved arc or width.
+
+Choose Import font for a TTF or OTF file. Saved fonts appear under My fonts. Projects keep their outlines. To edit the text on another device, import the same font file or select a replacement.
+
 ## Layers materials and production jobs
 
 Layers organize artwork and hold material assignments. Open Edit → Layers → Edit layer → Material. A material is a stock preset from the Materials library; a layer is an artwork group. Objects inherit the material of their layer, and moving an object to another layer gives it the destination layer's material. To use different stock for part of a design, place those objects on a separate layer. Object properties retains tools and process settings, rather than a second material override.
 
 New projects put the current material on Default. New layers and editable imports use the current material where a new layer is needed. An explicitly cleared material remains unassigned; opening an existing project does not guess its stock. If an older project's layers show No material, assign them through Edit layer before reviewing cutting artwork.
 
-A production job describes the artwork prepared on one sheet or material placement. It can include more than one design layer and more than one tool. Separate jobs do not merge just because their colours or materials match. Review layer stock and job membership together when preparing a multilayer sticker.
+A production job contains cutting artwork for one material. Several layers can share a job when they use the same stock. A selection across different stocks is split into jobs by material. Review the assignments together with the layer materials.
 
 Material records contain stock identity, thickness and notes. Assigning a material does not replace an object's independently selected tool, pressure, speed or pass count. Stored material snapshots remain distinguishable from edited same-name library records.
 
@@ -54,19 +68,23 @@ On a tablet or wide screen, the Design inspector shows a layer/object tree. Expa
 
 ## Prepare jobs and assembly marks
 
-Open Production preview → Prepare jobs to inspect the short job list and assembly-mark settings. Each row has Details for the longer settings, assignments, order and placement. Set the artwork stock in Edit layer. Use Preview jobs to inspect the result, then Save jobs to retain the configuration. A preview does not confirm installed material or start a machine.
+In Design, tap Production layout beside Mat size. In Prepare, open Prepare jobs. Expand Material or Cutting mat for their settings.
+
+Set total copies, orientation, margins and weeding. The preview reserves room for weeding frames and any assembly marks. Apply saves the production settings. Choose Apply layout to design to place the artwork on the mat. Undo in Design reverses the placement. Choose Reset layout followed by Apply to save the default settings.
+
+Open Prepare jobs to check artwork assignments and assembly marks. The checklist on a job opens Assign objects. Select entire layers or individual objects and choose Apply, then Save jobs. A job uses one material. If a selection contains several materials, the app splits it into jobs by material. The layer determines the material.
 
 Assembly marks are auxiliary cut squares repeated on the material jobs. Use them to align separately cut pieces during assembly. They are distinct from optical or manual Print & Cut registration marks. Leave sufficient sheet clearance for artwork and marks; an outside-sheet warning must be resolved before production.
 
 Assembly order describes how pieces are combined. Cut order controls preparation order. Sheet translation moves a job on the cutting sheet; the saved inverse translation relates it back to the assembly position. Review copies, weeding paths and marks together.
 
-For heat-transfer vinyl, enable HTV and explicitly confirm the mirrored orientation. Check the intended face and final assembly before cutting. Mirroring is part of production preparation rather than a reason to alter the original artwork permanently.
+HTV mirrors the job automatically. Select the job in Cut to inspect its final orientation and assembly marks.
 
 ## Choose and run a job in Cut
 
 For a project with production jobs, Cut keeps the Job selector, the material name and a large preview visible. Choosing a job immediately filters the preview to its artwork and assembly marks. This preview choice does not confirm that its stock is installed and does not start motion.
 
-Load the intended stock and press Start cutting. Complete the material confirmation; HTV also requires the orientation confirmation. The app prepares the current selected job and retains its tool, connection and mat checks. Review jobs remains in Prepare. If cutting artwork lacks a layer material, assign it through Layers first; selecting a job alone cannot bypass this check. Another unassigned job does not block a valid selected cutting job.
+Load the intended stock and press Start cutting. Complete the material confirmation and check the preview orientation for HTV. The app prepares the current selected job and retains its tool, connection and mat checks. Review jobs remains in Prepare. If cutting artwork lacks a layer material, assign it through Layers first; selecting a job alone cannot bypass this check. Another unassigned job does not block a valid selected cutting job.
 
 Changing jobs clears the previous review and mat-alignment acknowledgement. Editing or reopening a project requires fresh preparation. If an assignment or placement is invalid, open Prepare jobs, correct it and review again. Saving job settings or opening a preview does not authorize an old job to run.
 
@@ -94,7 +112,7 @@ Offsets and overcuts smaller than the selected machine’s coordinate step may p
 
 ## Prepare artwork for the plotter
 
-Open Design → Edit → Prepare for plotter, or tap the wand beside Production preview in Prepare. Choose selected objects or all included artwork. Tolerance (mm) defaults to 0.01 mm and accepts 0.001–0.1 mm. Recover circular arcs replaces eligible dense circular contours with arcs; Simplify straight sections removes redundant points while retaining corners and endpoints.
+Select artwork in Design and choose Prepare for plotter from Edit or the object's long-press menu. Compare Before and After on the mat, choose a tolerance and use the compass and polyline icons to control arc recovery and straight-section simplification. Presets range from 0.005 to 1 mm. Apply saves the preparation settings for future cuts.
 
 Compare Before and After, the segment counts, error bound and protected/skipped contours. Apply saves preparation intent to the chosen artwork; it does not replace the original drawing. The next compiled cut uses those settings on the current geometry. Undo or Use original cut paths removes the preparation. Save the project to retain the setting across reopening.
 
@@ -115,9 +133,11 @@ The displayed error bound compares prepared geometry with the original artwork. 
 | PNG JPEG WebP GIF BMP ICO TIFF | Printable image or contrast tracing | Transparency, orientation, resolution and first frame |
 | PSD | Merged printable image or supported aligned pixel layers | Layer effects, masks and compositing support |
 
+In Add, Import drawing opens Artwork library. Choose a saved drawing or open Import from phone to select a file. Before adding editable paths, use Import cleanup to select Reduce nodes, Smooth curves or Prepare for plotter. All three start off. Compare Before and After when cleanup is selected. Undo removes the entire import.
+
 Use Editable cut paths when the entire selected drawing can be preserved. Unsupported content can make this option unavailable. When the preview can be rendered, Render for printing keeps its appearance as printer artwork. A rendered image does not contain original editable vector contours.
 
-Insert for printing preserves image colour and transparency. Use Trace instead to create paths from image contrast. Review smoothing, threshold, holes and small details before inserting traced geometry. Separate colors is no longer offered. Existing projects containing coloured paths remain editable.
+Insert for printing preserves image colour and transparency. Choose Trace instead in image import. In Vectorize image, switch between the original image, the image with paths and the vector paths. Pinch to inspect detail. Open Trace detail for pixel smoothing, speck removal and resolution. Import cleanup options work on the resulting paths. Check the outline and any holes before choosing Create vector.
 
 Animated GIF and multipage TIFF imports use the first frame or page. PDF/drawing page selection is a separate import option. HEIC and AVIF depend on the Android device codec. If decoding is unavailable, export a supported image format. File extensions alone do not establish supported content.
 
@@ -132,6 +152,8 @@ Prepare the sheet at actual size and verify printer margins. Print the artwork a
 Use the app's registration workflow for the current sheet. Changing artwork, job, tool settings or the printed sheet invalidates earlier approvals. Assembly marks used for layered vinyl do not substitute for these registration checks.
 
 ## Plotters and connections
+
+Auto-connect uses the last successful connection for the selected plotter. USB requires Android permission and a uniquely identified device. Disconnect pauses retries. A job requires an explicit start.
 
 Select the exact vendor and model in Connection. The catalogue includes FilmCut/GRBL, supported Silhouette and VEVOR Smart devices, and named GCC, non-Smart VEVOR, Graphtec, Roland, Summa, Skycut, USCutter, Teneth and HP profiles. The selected profile determines the protocol, connection types, work area and available operations. For production, match the exact model, firmware configuration and connection.
 
@@ -182,9 +204,11 @@ Calibration is saved per selected profile. Review the saved values in Plotter ca
 
 Native optical alignment supplies the axis transform. Saved X/Y correction is used for ordinary and manually aligned cuts.
 
-## Plotter setup in 0.1.150
+## Model specific plotter setup
 
 For a GCC Puma II, choose the exact profile and its supported direct USB interface. New setups default to X forward and Y left. Verify the directions with the tool raised and the head at the prepared origin. The direct route sends jobs and manual commands.
+
+For CE LITE-50, choose the Graphtec profile and USB. Set the plotter to GP-GL and match its step to the app. New connections default to 0.100 mm. Keep X forward and Y right. Match the design mat to the usable area of the loaded stock. With app settings enabled, set speed, acceleration and force in the tool record or Object properties and set condition priority to PROGRAM on the plotter. On profiles with saved panel conditions, check the tool assigned to the chosen condition.
 
 On Graphtec CE LITE-50, enable the optional return in Cut if the plotter should move back to the reviewed origin with the tool raised. Check the return path and confirm completion after the plotter stops.
 
@@ -211,6 +235,8 @@ The app is free to install. Free supports design/editing and previews. Basic is 
 Earlier paid-download buyers can contact pratanczuk@gmail.com privately with the original Google Play app-order number to request the documented Basic migration. This is not a repeat purchase after each update. Do not post order details publicly.
 
 ## Troubleshooting and support
+
+Foil Studio keeps the Android screen on during a plotter job. Keep the app open. After a FilmCut interruption, open Recover plotter in Cut and confirm the mat, tool, origin and start position before starting again. If the pressure override reading is missing, check the plotter connection and try again.
 
 | Problem | Check |
 | --- | --- |

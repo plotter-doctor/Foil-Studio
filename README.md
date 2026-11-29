@@ -15,25 +15,27 @@ Create artwork, prepare material jobs and send them to a compatible plotter in t
 
 ## Versions
 
-Reviewed 22 November 2026. The current guides describe **0.1.150 (171)**. Google Play currently offers 0.1.145 (166). Version 0.1.150 (171) is under Google Play review. Check the installed version and [versioned release notes](docs/releases/0.1.150.md).
+Reviewed 29 November 2026. The current guides describe **0.1.160 (202)**. Google Play currently offers 0.1.150 (171), live since 22 November 2026. Version 0.1.160 (202) is prepared for publication. Check the installed version and [versioned release notes](docs/releases/0.1.160.md).
 
 ## Artwork, materials and jobs
 
 Assign stock in **Layers → Edit layer → Material**. Objects inherit their layer's material; moving an object to another layer uses the destination stock. Materials remain reusable stock presets, while Object properties holds tool and process settings. New projects seed Default with the current material. Review warns when included cutting artwork has no material.
 
-Use Production preview in Prepare for layout and Prepare jobs. In Cut, choose Job to preview only its artwork and assembly marks, then press Start cutting and complete the installed-stock, tool and mat checks. Review jobs stays in Prepare. The compact controls leave more space for the preview. Wide screens offer a layer/object tree with properties, adding layers and moving objects.
+Open Production layout beside Mat size in Design to preview copies, margins and weeding. In Prepare, open Prepare jobs and use the checklist beside each job to assign layers or objects. The layer material determines the jobs. In Cut, inspect the selected job with its assembly marks and complete the installed-stock, tool and mat checks before starting.
 
 The active project is saved on this device for background return and app restart. After restarting, review and confirm the physical stock and mat again. Export important work as a separate backup. [The guide](docs/user-manual.md#projects-languages-and-purchases) explains migration from versions that did not record the active project.
 
-Supported SVG/DXF and eligible PDF/EPS/AI/CDR inputs preserve supported original paths, solid colours and source layers. Images can be printed or traced from contrast; PSD offers supported aligned pixel layers. Review the import preview and reported limitations. Knife calibration uses the selected stock, asks when a choice is needed, and leaves the source unchanged on cancellation.
+Supported SVG/DXF and eligible PDF/EPS/AI/CDR inputs preserve supported original paths, solid colours and source layers. Use Import cleanup to reduce nodes, smooth curves or prepare paths for the plotter when importing an editable drawing or tracing an image. The larger vectorization preview offers the source image, overlay and vector views. PSD offers supported aligned pixel layers. Review the import preview and reported limitations. Knife calibration uses the selected stock, asks when a choice is needed, and leaves the source unchanged on cancellation.
 
 ## Prepare paths and calibrate the knife
 
-Open Design → Edit → Prepare for plotter, or the wand beside Production preview in Prepare. Compare Before/After, set the geometric tolerance and apply reversible cut preparation while retaining the original artwork. Circular arc recovery and path simplification protect uncertain contours and nearby details.
+Select artwork in Design and open Prepare for plotter from Edit or the object’s long-press menu. Compare Before and After and set the geometric tolerance. The preparation settings apply to future cuts while the design remains editable.
 
 Knife calibration uses 30 × 30 mm squares: five offset columns and three pressure rows where the application controls pressure. Choose a sample after inspecting the cut, then check the saved-result receipt. Existing objects retain their tool snapshot; reselect the updated library tool to use its saved settings. About shows the current Free, Basic or Pro plan.
 
 ## Plotter control and editing
+
+Use Precision sketch for exact lines and arcs. The Text editor imports TTF or OTF fonts and previews curved text. Align and distribute groups arrangement operations in one dialog. Press F1 on a physical keyboard to open the keyboard lesson.
 
 Machine control offers 0.1, 1, 5, 10, 50 and 100 mm in one row. Project contains Language and Help. The long-press menu includes Group/Ungroup, with Split contours for eligible drawings. Tool stages require installation confirmation before each start.
 

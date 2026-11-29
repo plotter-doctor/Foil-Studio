@@ -1,8 +1,8 @@
 # Foil Studio manual de usuario
 
-Android 0.1.150 (171)  ·  22 de noviembre de 2026
+Android 0.1.160 (202)  ·  29 de noviembre de 2026
 
-Este manual te guía desde un diseño editable hasta el corte, el dibujo con bolígrafo, el grabado pasivo y el hendido. Describe Foil Studio para Android 0.1.150 (171), incluidos los ajustes de objetos, las composiciones de producción, Print & Cut y los procedimientos actuales de conexión de plóteres.
+Este manual te guía desde un diseño editable hasta el corte, el dibujo con bolígrafo, el grabado pasivo y el hendido. Describe Foil Studio para Android 0.1.160 (202), incluidos los ajustes de objetos, las composiciones de producción, Print & Cut y los procedimientos actuales de conexión de plóteres.
 
 ## 01 Tu primer proyecto
 
@@ -222,9 +222,21 @@ Dos dedos cancelan una forma sin terminar y desplazan o amplían la vista. Para 
 
 Ejemplo en la ayuda: Tres figuras y una referencia
 
+### Boceto de precisión y teclado
+
+En Diseñar, abre las herramientas de formas y elige Boceto de precisión. Toca el tapete o introduce X e Y. En Medidas exactas, indica la longitud y la dirección de una línea o el radio y el ángulo de un arco. Después, añade el segmento. Edita el boceto para unir extremos, ajustar ángulos y redondear esquinas. Cierra la ruta antes de revisar el contorno de corte.
+
+Usa una spline para dibujar una curva que pase por los puntos elegidos. En Editar puntos, mueve los controles de Bézier y suaviza las uniones para alinear tangentes. Selecciona un anclaje al escalar para mantener un punto fijo. Conserva las proporciones al escalar arcos circulares.
+
+Con un teclado físico, toca primero el tapete. Ctrl+Z deshace, Ctrl+D duplica y las flechas desplazan la selección 1 mm. Mantén Mayús para desplazarla 10 mm. Alt+1, Alt+2 y Alt+3 abren Diseñar, Preparar y Cortar. F1 abre la lección Atajos de teclado.
+
 ## 08 Texto composiciones y asistentes
 
 ### Editar texto
+
+En Añadir, elige Texto. Arco curva el texto hacia arriba o hacia abajo. Enderezar texto devuelve el arco a 0°. Ancho (%) muestra el ancho respecto al original de la fuente. Usa Editar texto para cambiar el arco o el ancho guardado.
+
+Elige Importar fuente para añadir un archivo TTF u OTF. Encuentra las fuentes guardadas en Mis fuentes. Los proyectos conservan sus contornos. Para editar el texto en otro dispositivo, importa el mismo archivo o elige una fuente alternativa.
 
 Elige un objeto de texto paramétrico.
 
@@ -236,13 +248,13 @@ Selecciona un texto y Editar texto. Altura de mayúsculas, anchura, espaciado de
 
 Aplicar crea un paso de deshacer. Cancelar conserva el texto, la herramienta y los contornos originales.
 
-Abre Detalles para obtener más indicaciones. Ayuda contiene lecciones completas y ejemplos editables.
-
 En una ventana baja, desplaza el formulario hasta sus acciones. Escribir con el teclado conserva el mismo borrador.
 
 Ejemplo en la ayuda: Editar texto
 
 ### Distribuir y repetir
+
+En Editar, abre Alinear y distribuir. El menú incluye alineación, espacios iguales, repetición en cuadrícula, distribución en filas y empaquetado automático. La referencia predeterminada es el tapete. Para espacios iguales, elige el ancho o alto del tapete, la selección o un espacio fijo. El icono de destino centra ambos ejes. Revisa la vista previa antes de aplicar.
 
 Selecciona el diseño y usa el icono Alinear junto a Deshacer y Rehacer. La barra de acciones se mantiene dentro del ancho del lienzo y ocupa más filas cuando falta espacio.
 
@@ -296,6 +308,8 @@ Ejemplo en la ayuda: Un regalo con ventana
 
 ### Conserva tu propia copia
 
+En Añadir, abre la importación de dibujos. Elige un dibujo guardado de la biblioteca o importa un archivo del teléfono. En Ajustar rutas al importar, activa Reducir nodos, Suavizar curvas o Preparar para el plotter según necesites. Las tres opciones empiezan desactivadas. Al usar estos ajustes, compara Antes y Después. Deshacer retira toda la importación.
+
 La importación editable de dibujos conserva los colores sólidos compatibles, las capas de origen y los contornos originales. Revisa las asignaciones en Capas y prepara los trabajos antes de cortar.
 
 PDF, EPS, AI compatible y CDR ofrecen rutas editables cuando se puede conservar toda la página seleccionada. Para texto, imágenes, recortes, degradados o efectos no compatibles, sigue disponible Renderizar para imprimir. El grosor del trazo no es un desplazamiento de corte.
@@ -342,7 +356,7 @@ Ejemplo en la ayuda: Un pequeño agradecimiento
 
 Prepara rutas de corte más fluidas conservando el diseño original.
 
-En Preparar, pulsa la varita junto a Vista previa de producción. En Diseñar, abre Editar y elige Preparar para el plotter. Elige la selección o el diseño incluido, fija la desviación máxima y compara Antes con Después. Recuperar arcos circulares sustituye contornos circulares densos por arcos. Simplificar tramos rectos elimina puntos redundantes conservando esquinas y extremos.
+Selecciona un diseño y elige Preparar para el plotter en Editar o en el menú del objeto al mantenerlo pulsado. Compara Antes y Después en el tapete y elige una tolerancia. Los iconos de compás y polilínea controlan la recuperación de arcos y la simplificación de tramos rectos. Los valores predefinidos van de 0,005 a 1 mm. Aplicar guarda los ajustes para cortes posteriores.
 
 El límite de desviación compara las rutas preparadas con el diseño original. La aproximación y el redondeo de coordenadas del plotter añaden su propio error. Se protegen detalles cercanos y huecos; los contornos dudosos quedan intactos. Las rutas abiertas siguen abiertas y se conservan los contornos duplicados. Se omiten imágenes, guías y muestras de calibración.
 
@@ -352,7 +366,7 @@ Para trazar fotos, usa luz uniforme, un fondo contrastante y coloca la cámara d
 
 El trazado muestra el progreso mientras prepara la vista previa. Puedes cancelar o cambiar el umbral; solo se puede insertar la vista previa más reciente.
 
-La vectorización empieza con suavizado al 300%. Cambia la intensidad o desactiva Suavizar contornos; la vista previa se actualiza antes de insertar. Compara Imagen con trayectorias y revisa detalles pequeños. Suavizar curvas en Editar conserva herramienta, presión y velocidad.
+En el importador de imágenes, elige el trazado. En Vectorizar imagen, alterna entre el original, la imagen con rutas y las rutas vectoriales. Amplía con dos dedos. Abre Detalle del trazado para ajustar el suavizado de píxeles, la eliminación de motas y la resolución. Ajustar rutas al importar actúa sobre los contornos generados. Comprueba los bordes y huecos antes de crear el vector.
 
 El trazado suaviza los escalones de píxeles en rutas de corte y conserva esquinas, huecos y formas separadas. Revisa la vista previa antes de insertar; importa solo para imprimir si deseas conservar el aspecto de la imagen. Las fotos grandes se reducen automáticamente para ajustarse al proyecto.
 
@@ -364,41 +378,21 @@ La aproximación de curvas en Ajustes de la aplicación controla los círculos, 
 
 Añadir → Curva de Bézier crea una curva con puntos de control. Guarda una copia antes de simplificar o suavizar una forma compleja.
 
-Abre Detalles para obtener más indicaciones. Ayuda contiene lecciones completas y ejemplos editables.
-
 Ejemplo en la ayuda: Flor
 
 ## 11 Preparar y previsualizar la producción
 
-### Guiado
+En Diseñar, pulsa Disposición de producción junto a Tamaño del tapete. En Preparar, abre Preparar trabajos. Despliega Material o Tapete de corte para ver sus ajustes.
 
-Dibuja un rectángulo con bolígrafo, mide X e Y entre los centros de las líneas e introduce ambas medidas. Mantén la escala del controlador al 100 %. Usa la corrección anterior solo si se utilizó en esta prueba. Nueva corrección = corrección de prueba × medida solicitada / medida obtenida.
+### Disposición de producción
 
-Preparar muestra controles compactos de material, tapete de corte y plóter. Despliega Material o Tapete de corte para ver más ajustes. Abre directamente Vista previa de producción para la disposición, los trabajos y la preparación guiada.
+Configura las copias, la orientación, los márgenes y los marcos de pelado. La vista previa reserva espacio para los marcos y las marcas de montaje. Aplicar guarda los ajustes de producción. Aplicar disposición al diseño coloca los objetos en el tapete. Deshacer en Diseñar revierte esa colocación. Para guardar los valores iniciales, elige Restablecer disposición y Aplicar.
 
-Elige el diseño que preparar. Sigue siendo editable.
+En Preparar trabajos, revisa las asignaciones y marcas. Abre Asignar objetos con la lista de comprobación del trabajo. Elige capas completas u objetos individuales y pulsa Aplicar y Guardar trabajos. Un trabajo usa un solo material heredado de las capas. Los materiales distintos se separan en trabajos diferentes.
 
-Elige un material y comprueba los ajustes de la herramienta de cada objeto. Pruébalos en un pequeño trozo del material real.
+Comprueba los límites de movimiento, la vista previa y la herramienta con un retal. En Cortar, elige un trabajo y confirma el material, la herramienta y la alineación cuando se solicite. Tras una interrupción de FilmCut, abre Recuperar plóter y completa las comprobaciones antes de volver a empezar.
 
-Ajusta copias, orientación, márgenes y cortes de pelado en la disposición de producción compartida.
-
-Comprueba geometría y límites de movimiento. La revisión conserva todas las comprobaciones de preparación y registro.
-
-Revisa el trabajo, cambia herramientas cuando se indique e inicia explícitamente. Siguiente nunca inicia movimiento.
-
-En una ventana baja, desplaza el formulario hasta sus acciones. Escribir con el teclado conserva el mismo borrador.
-
-Ejemplo en la ayuda: Guiado
-
-### Vista previa de producción
-
-El diseño permanece igual hasta elegir Aplicar disposición al diseño.
-
-Comprueba detalles, distancia al borde y ajustes de herramienta en una muestra.
-
-Abre Detalles para obtener más indicaciones. Ayuda contiene lecciones completas y ejemplos editables.
-
-Ejemplo en la ayuda: Vista previa de producción
+Ejemplo en Ayuda: Disposición de producción
 
 ## 12 Capas materiales y trabajos
 
@@ -416,7 +410,7 @@ Insertar para imprimir conserva los colores y la transparencia de la imagen. Usa
 
 Las marcas de montaje son cuadrados auxiliares de corte, no marcas ópticas Print & Cut. Cada cambio de material requiere confirmación.
 
-Confirma la orientación reflejada de HTV.
+HTV refleja el trabajo automáticamente. Selecciónalo en Cortar para revisar su orientación final y sus marcas de montaje.
 
 El orden de montaje y corte son distintos. Usa la traslación inversa guardada para alinear las capas.
 
@@ -424,9 +418,9 @@ Las capas nuevas usan el material actual. Cambia el material de una capa en Edit
 
 Los proyectos nuevos usan el material actual en la capa Default. Asigna el material que falte en Editar capa antes de revisar el trabajo.
 
-Los trabajos heredan el material de sus capas. Cambia el material en Editar capa.
+Abre la lista de comprobación para asignar capas completas u objetos individuales. Pulsa Aplicar y Guardar trabajos. Cada trabajo hereda un único material de sus capas. Los materiales distintos se separan en trabajos.
 
-Preparar muestra controles compactos de material, tapete de corte y plóter. Despliega Material o Tapete de corte para ver más ajustes. Abre directamente Vista previa de producción para la disposición, los trabajos y la preparación guiada.
+En Diseñar, pulsa Disposición de producción junto a Tamaño del tapete. En Preparar, abre Preparar trabajos. Despliega Material o Tapete de corte para ver sus ajustes.
 
 Guarda los ajustes y revisa los trabajos en Preparar. En Cortar, elige un trabajo de producción y pulsa Iniciar corte; después confirma el material, la herramienta y la alineación del tapete.
 
@@ -443,8 +437,6 @@ Abrir las propiedades de un objeto seleccionado conserva la selección actual. H
 El árbol compacto de Capas muestra el material después del número de objetos. Los nombres largos terminan con puntos suspensivos; abre las propiedades para leer el nombre completo. Los controles de selección y propiedades están junto a cada objeto.
 
 El color del diseño, el material y el trabajo de producción son independientes. Varias capas de diseño pueden compartir un trabajo y el mismo material puede utilizarse en trabajos separados.
-
-Abre Detalles para obtener más indicaciones. Ayuda contiene lecciones completas y ejemplos editables.
 
 En una ventana baja, desplaza el formulario hasta sus acciones. Escribir con el teclado conserva el mismo borrador.
 
@@ -534,7 +526,7 @@ Revisa los trabajos en Preparar. Elige un trabajo en Cortar para ver su diseño 
 
 Acerca de la aplicación muestra el plan actual Free, Basic o Pro. Se actualiza cuando la aplicación recibe un cambio de compra o suscripción.
 
-En Conexión del plóter, elige fabricante, modelo y conexión; después selecciona un dispositivo y Conectar. Las listas se actualizan automáticamente cuando no hay conexión y la app está visible; Actualizar dispositivos inicia otra búsqueda. Concede acceso a Bluetooth cuando se solicite. Para USB, pulsa Conectar y permite el acceso en Android; la conexión continuará automáticamente. Los ajustes de protocolo y las opciones de conexión de FilmCut están agrupados debajo. Desconecta antes de cambiar de plóter. Conectado confirma el enlace, no el fin del movimiento. La conexión automática está disponible para FilmCut y VEVOR Smart por Bluetooth y nunca reanuda un trabajo.
+En Conexión del plóter, elige fabricante, modelo y conexión; después selecciona un dispositivo y Conectar. Las listas se actualizan automáticamente cuando no hay conexión y la app está visible; Actualizar dispositivos inicia otra búsqueda. Concede acceso a Bluetooth cuando se solicite. Para USB, pulsa Conectar y permite el acceso en Android; la conexión continuará automáticamente. Los ajustes de protocolo y las opciones de conexión de FilmCut están agrupados debajo. Desconecta antes de cambiar de plóter. Conectado confirma el enlace, no el fin del movimiento. La conexión automática usa la última conexión correcta del plóter seleccionado. USB requiere permiso de Android y un dispositivo identificado de forma única. Desconectar pausa los intentos. Los trabajos requieren un inicio explícito.
 
 El G-code del trabajo FilmCut se aplica solo a FilmCut. La cabecera y el pie guardados siguen disponibles al volver; los demás plotters no los envían.
 
@@ -570,13 +562,13 @@ Dibuja un rectángulo con bolígrafo, mide X e Y entre los centros de las línea
 
 Dibuja la cruz con un bolígrafo en el soporte de corte. Sin mover la hoja ni cambiar el origen, levanta el bolígrafo y mueve el puntero láser al centro de la cruz. Confirma la parada después del movimiento. El desfase guardado solo se usa en la alineación láser manual; los cortes normales no se desplazan.
 
-En Conexión del plóter, elige fabricante, modelo y conexión; después selecciona un dispositivo y Conectar. Las listas se actualizan automáticamente cuando no hay conexión y la app está visible; Actualizar dispositivos inicia otra búsqueda. Concede acceso a Bluetooth cuando se solicite. Para USB, pulsa Conectar y permite el acceso en Android; la conexión continuará automáticamente. Los ajustes de protocolo y las opciones de conexión de FilmCut están agrupados debajo. Desconecta antes de cambiar de plóter. Conectado confirma el enlace, no el fin del movimiento. La conexión automática está disponible para FilmCut y VEVOR Smart por Bluetooth y nunca reanuda un trabajo.
+En Conexión del plóter, elige fabricante, modelo y conexión; después selecciona un dispositivo y Conectar. Las listas se actualizan automáticamente cuando no hay conexión y la app está visible; Actualizar dispositivos inicia otra búsqueda. Concede acceso a Bluetooth cuando se solicite. Para USB, pulsa Conectar y permite el acceso en Android; la conexión continuará automáticamente. Los ajustes de protocolo y las opciones de conexión de FilmCut están agrupados debajo. Desconecta antes de cambiar de plóter. Conectado confirma el enlace, no el fin del movimiento. La conexión automática usa la última conexión correcta del plóter seleccionado. USB requiere permiso de Android y un dispositivo identificado de forma única. Desconectar pausa los intentos. Los trabajos requieren un inicio explícito.
 
 La interfaz de impresora USB admite conexiones de datos sin encapsular unidireccionales y bidireccionales. Las unidireccionales desactivan XON/XOFF y las consultas del búfer. Si un dispositivo ofrece varias interfaces, selecciona la documentada para el plóter. Adapta el lenguaje; la detección USB no identifica HPGL ni DMPL. IEEE 1284.4 no está disponible; el USB del fabricante se limita a dispositivos GCC compatibles de forma explícita. Usa USB–serie para adaptadores serie.
 
 Después de conectar mediante una interfaz de impresora USB, abre Información del dispositivo USB para leer el producto, fabricante, modelo y lenguajes de comandos indicados. La consulta opcional IEEE 1284 Device ID puede no estar disponible; la conexión sigue funcionando. Estos datos no identifican una unidad de forma única ni verifican su lenguaje de plóter. Elige tú el modelo y el lenguaje.
 
-Para el CE LITE-50, elige su perfil Graphtec y la conexión USB. Selecciona HPGL y el origen LOWER LEFT en el plóter. Conserva los ejes del perfil: X adelante, Y derecha. La transferencia USB utiliza el espacio libre del búfer que comunica el plóter. Ajusta fuerza y velocidad en su panel. El área de trabajo de 498 mm cubre la anchura máxima de corte; adapta su longitud al material cargado, hasta 3000 mm.
+Para CE LITE-50, elige el perfil de Graphtec y USB. Configura GP-GL en el plóter y haz coincidir su paso con el de la app. Las conexiones nuevas empiezan con 0,100 mm. Conserva los ejes X adelante e Y derecha. Adapta el tapete al área útil del material cargado. Con los ajustes de la app activados, fija velocidad, aceleración y fuerza en la herramienta o en Propiedades del objeto. Configura la prioridad de condición en PROGRAM en el plóter. Si el perfil admite condiciones guardadas, comprueba la herramienta asignada a la elegida.
 
 En CE LITE-50, activa Volver al origen de trazado después del corte en el primer diálogo de inicio. Tras la última etapa, el plóter levanta la herramienta y se desplaza al origen del trabajo. Espera a que termine ese movimiento antes de confirmar el final.
 
@@ -610,7 +602,7 @@ Ejemplo en la ayuda: Plóteres HPGL / DMPL
 
 ### Primer trabajo con Silhouette Craft Robo
 
-En Conexión del plóter, elige fabricante, modelo y conexión; después selecciona un dispositivo y Conectar. Las listas se actualizan automáticamente cuando no hay conexión y la app está visible; Actualizar dispositivos inicia otra búsqueda. Concede acceso a Bluetooth cuando se solicite. Para USB, pulsa Conectar y permite el acceso en Android; la conexión continuará automáticamente. Los ajustes de protocolo y las opciones de conexión de FilmCut están agrupados debajo. Desconecta antes de cambiar de plóter. Conectado confirma el enlace, no el fin del movimiento. La conexión automática está disponible para FilmCut y VEVOR Smart por Bluetooth y nunca reanuda un trabajo.
+En Conexión del plóter, elige fabricante, modelo y conexión; después selecciona un dispositivo y Conectar. Las listas se actualizan automáticamente cuando no hay conexión y la app está visible; Actualizar dispositivos inicia otra búsqueda. Concede acceso a Bluetooth cuando se solicite. Para USB, pulsa Conectar y permite el acceso en Android; la conexión continuará automáticamente. Los ajustes de protocolo y las opciones de conexión de FilmCut están agrupados debajo. Desconecta antes de cambiar de plóter. Conectado confirma el enlace, no el fin del movimiento. La conexión automática usa la última conexión correcta del plóter seleccionado. USB requiere permiso de Android y un dispositivo identificado de forma única. Desconectar pausa los intentos. Los trabajos requieren un inicio explícito.
 
 El control de máquina usa las mismas flechas para todos los plóteres. Elige una distancia de avance: 0,1, 1, 5, 10, 50 o 100 mm, o el valor guardado. Las opciones de distancia permanecen en una sola fila. Confirma la primera acción manual; después mueve o sube y baja la herramienta sin repetir esa confirmación. El inicio de referencia de FilmCut y los cambios de origen siempre requieren confirmación aparte. FilmCut usa PWM, VEVOR Smart gramos, Silhouette su escala nativa de fuerza y los plóteres HPGL/DMPL los ajustes de su panel. En VEVOR Smart 1–4, la presión manual inicial es de 250 g y se puede ajustar entre 250 y 500 g. En VEVOR Smart, Subir herramienta solicita un paso del carro de 0,025 mm a la izquierda y otro igual a la derecha. Deja espacio libre a ambos lados del carro. En los modelos VEVOR excepto Smart, los botones de herramienta solicitan un pequeño paso del carro y su retorno. Tras bajar, la herramienta puede subir de nuevo en reposo; los avances siguientes usan el estado solicitado. Después de mover este plóter desde su panel, vuelve a conectarlo antes de usar los controles de la app. Los avances posteriores conservan el estado de la herramienta. FilmCut y Silhouette esperan la disponibilidad del controlador; VEVOR Smart y HPGL/DMPL requieren confirmar la inmovilidad al salir del control manual. Tras Detener o un error, comprueba el plóter antes de continuar. Detener envío no detiene los movimientos HPGL/DMPL almacenados en el búfer. Carga el material con el panel del plóter.
 
@@ -658,7 +650,7 @@ Smart4 puede usar Bluetooth SPP o USB mediante OTG. USB es una conexión indepen
 
 En Cortar, abre Ajustes avanzados para acceder a Usar presión y velocidad de la app y Expulsar.
 
-En Conexión del plóter, elige fabricante, modelo y conexión; después selecciona un dispositivo y Conectar. Las listas se actualizan automáticamente cuando no hay conexión y la app está visible; Actualizar dispositivos inicia otra búsqueda. Concede acceso a Bluetooth cuando se solicite. Para USB, pulsa Conectar y permite el acceso en Android; la conexión continuará automáticamente. Los ajustes de protocolo y las opciones de conexión de FilmCut están agrupados debajo. Desconecta antes de cambiar de plóter. Conectado confirma el enlace, no el fin del movimiento. La conexión automática está disponible para FilmCut y VEVOR Smart por Bluetooth y nunca reanuda un trabajo.
+En Conexión del plóter, elige fabricante, modelo y conexión; después selecciona un dispositivo y Conectar. Las listas se actualizan automáticamente cuando no hay conexión y la app está visible; Actualizar dispositivos inicia otra búsqueda. Concede acceso a Bluetooth cuando se solicite. Para USB, pulsa Conectar y permite el acceso en Android; la conexión continuará automáticamente. Los ajustes de protocolo y las opciones de conexión de FilmCut están agrupados debajo. Desconecta antes de cambiar de plóter. Conectado confirma el enlace, no el fin del movimiento. La conexión automática usa la última conexión correcta del plóter seleccionado. USB requiere permiso de Android y un dispositivo identificado de forma única. Desconectar pausa los intentos. Los trabajos requieren un inicio explícito.
 
 El control de máquina usa las mismas flechas para todos los plóteres. Elige una distancia de avance: 0,1, 1, 5, 10, 50 o 100 mm, o el valor guardado. Las opciones de distancia permanecen en una sola fila. Confirma la primera acción manual; después mueve o sube y baja la herramienta sin repetir esa confirmación. El inicio de referencia de FilmCut y los cambios de origen siempre requieren confirmación aparte. FilmCut usa PWM, VEVOR Smart gramos, Silhouette su escala nativa de fuerza y los plóteres HPGL/DMPL los ajustes de su panel. En VEVOR Smart 1–4, la presión manual inicial es de 250 g y se puede ajustar entre 250 y 500 g. En VEVOR Smart, Subir herramienta solicita un paso del carro de 0,025 mm a la izquierda y otro igual a la derecha. Deja espacio libre a ambos lados del carro. En los modelos VEVOR excepto Smart, los botones de herramienta solicitan un pequeño paso del carro y su retorno. Tras bajar, la herramienta puede subir de nuevo en reposo; los avances siguientes usan el estado solicitado. Después de mover este plóter desde su panel, vuelve a conectarlo antes de usar los controles de la app. Los avances posteriores conservan el estado de la herramienta. FilmCut y Silhouette esperan la disponibilidad del controlador; VEVOR Smart y HPGL/DMPL requieren confirmar la inmovilidad al salir del control manual. Tras Detener o un error, comprueba el plóter antes de continuar. Detener envío no detiene los movimientos HPGL/DMPL almacenados en el búfer. Carga el material con el panel del plóter.
 

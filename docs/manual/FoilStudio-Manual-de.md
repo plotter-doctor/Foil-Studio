@@ -1,8 +1,8 @@
 # Foil Studio Benutzerhandbuch
 
-Android 0.1.150 (171)  ·  22 November 2026
+Android 0.1.160 (202)  ·  29 November 2026
 
-Dieses Handbuch führt vom bearbeitbaren Entwurf zum Schneiden, Zeichnen mit Stift, passiven Gravieren und Falzen. Es beschreibt Foil Studio für Android 0.1.150 (171), einschließlich Objekteinstellungen, Produktionslayouts, Print & Cut und der aktuellen Verbindungsabläufe für Plotter.
+Dieses Handbuch führt vom bearbeitbaren Entwurf zum Schneiden, Zeichnen mit Stift, passiven Gravieren und Falzen. Es beschreibt Foil Studio für Android 0.1.160 (202), einschließlich Objekteinstellungen, Produktionslayouts, Print & Cut und der aktuellen Verbindungsabläufe für Plotter.
 
 ## 01 Dein erstes Projekt
 
@@ -222,9 +222,21 @@ Zwei Finger verwerfen eine unfertige Form und verschieben oder zoomen die Ansich
 
 Beispiel in der Hilfe: Drei Formen und eine Referenz
 
+### Präzisionsskizze und Tastatur
+
+Öffne in Gestalten die Formwerkzeuge und wähle Präzisionsskizze. Tippe auf die Matte oder gib X und Y ein. Gib unter Exakte Maße die Länge und Richtung einer Linie oder Radius und Winkel eines Bogens ein. Füge dann das Segment hinzu. Bearbeite die Skizze, um Endpunkte zu verbinden, Eckwinkel einzustellen und Ecken abzurunden. Schließe den Pfad vor der Schnittprüfung.
+
+Mit einem Spline zeichnest du eine Kurve durch Punkte. Verschiebe beim Bearbeiten der Punkte die Bézier-Griffe und glätte Übergänge, um die Tangenten auszurichten. Ein Skalierungsanker hält beim Ändern der Größe einen Punkt fest. Behalte beim Skalieren von Kreisbögen die Proportionen bei.
+
+Tippe zur Nutzung einer physischen Tastatur zuerst auf die Matte. Strg+Z macht eine Änderung rückgängig. Strg+D dupliziert und die Pfeiltasten verschieben die Auswahl um 1 mm. Mit Umschalt sind es 10 mm. Alt+1, Alt+2 und Alt+3 öffnen Gestalten, Vorbereiten und Schneiden. F1 öffnet die Lektion Tastenkürzel.
+
 ## 08 Text Layouts und Assistenten
 
 ### Text bearbeiten
+
+Wähle unter Hinzufügen den Eintrag Text. Mit Bogen wölbst du den Text nach oben oder unten. Text begradigen stellt den Bogen auf 0° zurück. Breite (%) zeigt die Breite relativ zur Originalschrift. Öffne Text bearbeiten, um Bogen oder Breite später zu ändern.
+
+Wähle Schrift importieren für eine TTF- oder OTF-Datei. Unter Meine Schriften findest du gespeicherte Schriften. Projekte behalten ihre Konturen. Importiere dieselbe Schriftdatei oder wähle eine Ersatzschrift, um den Text auf einem anderen Gerät zu bearbeiten.
 
 Wähle ein parametrisches Textobjekt.
 
@@ -236,13 +248,13 @@ Wähle ein Textobjekt und Text bearbeiten. Versalhöhe, Breite, Clusterabstand u
 
 Anwenden erstellt einen Rückgängig-Schritt. Abbrechen erhält ursprünglichen Text, Werkzeug und Konturen.
 
-Öffne Details für weitere Hinweise. Die Hilfe enthält vollständige Anleitungen und bearbeitbare Beispiele.
-
 Scrolle in einem niedrigen Fenster zu den Aktionen des Formulars. Tastatureingaben behalten denselben Entwurf.
 
 Beispiel in der Hilfe: Text bearbeiten
 
 ### Anordnen und wiederholen
+
+Wähle unter Bearbeiten den Eintrag Ausrichten und verteilen. Das Menü bietet Ausrichten, gleiche Abstände, Wiederholung im Raster, Anordnung in Reihen und automatisches Packen. Die Matte ist der Standardbezug. Wähle für gleiche Abstände die Mattenbreite oder -höhe, die Auswahl oder einen festen Abstand. Das Zielsymbol zentriert auf beiden Achsen. Prüfe vor dem Anwenden die Vorschau.
 
 Wähle das Motiv und nutze das Ausrichten-Symbol neben Rückgängig und Wiederholen. Die Aktionsleiste bleibt innerhalb der Zeichenfläche und wird bei wenig Platz umgebrochen.
 
@@ -296,6 +308,8 @@ Beispiel in der Hilfe: Ein Geschenk mit Fenster
 
 ### Eigene Kopie behalten
 
+Öffne unter Hinzufügen den Import für Zeichnungen. Wähle eine gespeicherte Zeichnung in der Bibliothek oder importiere eine Datei vom Telefon. Aktiviere in der Importaufbereitung bei Bedarf Knoten reduzieren, Kurven glätten oder Für Plotter vorbereiten. Alle drei Optionen sind anfangs aus. Vergleiche bei aktivierter Aufbereitung Vorher und Nachher. Rückgängig entfernt den ganzen Import.
+
 Der bearbeitbare Zeichnungsimport erhält unterstützte Vollfarben, Quellebenen und Originalkonturen. Prüfe die Zuweisungen unter Ebenen und bereite die Aufträge vor dem Schneiden vor.
 
 PDF, EPS, kompatible AI- und CDR-Dateien bieten editierbare Pfade, wenn die gesamte gewählte Seite erhalten bleibt. Bei nicht unterstütztem Text, Bildern, Beschneidungen, Verläufen oder Effekten bleibt Zum Drucken rendern verfügbar. Die Konturbreite ist kein Schnittversatz.
@@ -342,7 +356,7 @@ Beispiel in der Hilfe: Ein kleines Dankeschön
 
 Bereite flüssigere Schnittpfade vor und behalte die Originalgrafik.
 
-Tippe unter Vorbereiten auf den Zauberstab neben Produktionsvorschau. Öffne unter Gestalten Bearbeiten und wähle Für Plotter vorbereiten. Wähle die Auswahl oder die einbezogene Grafik, stelle die maximale Abweichung ein und vergleiche Vorher mit Nachher. Kreisbögen rekonstruieren ersetzt dichte kreisförmige Konturen durch Bögen. Gerade Abschnitte vereinfachen entfernt überflüssige Punkte und erhält Ecken und Endpunkte.
+Wähle das Motiv unter Gestalten. Öffne Für Plotter vorbereiten unter Bearbeiten oder im Menü des gedrückt gehaltenen Objekts. Vergleiche Vorher und Nachher auf der Matte, wähle eine Toleranz und stelle über die Zirkel- und Polyliniensymbole die Bogenerkennung und das Vereinfachen gerader Abschnitte ein. Die Vorgaben reichen von 0,005 bis 1 mm. Anwenden speichert die Einstellungen für spätere Schnitte.
 
 Die Abweichungsgrenze vergleicht vorbereitete Pfade mit der Originalgrafik. Kurvenannäherung und Koordinatenrundung des Plotters verursachen zusätzliche Fehler. Nahe Details und Löcher sind geschützt; unsichere Konturen bleiben unverändert. Offene Pfade bleiben offen, doppelte Konturen bleiben erhalten. Bilder, Hilfslinien und Kalibrierproben werden übersprungen.
 
@@ -352,7 +366,7 @@ Fotografiere bei gleichmäßigem Licht vor kontrastierendem Hintergrund und rich
 
 Während die Nachzeichenvorschau entsteht, wird der Fortschritt angezeigt. Du kannst abbrechen oder den Schwellenwert ändern; nur die neueste Vorschau lässt sich einfügen.
 
-Die Vektorisierung startet mit 300% Glättung. Ändere die Glättungsstärke oder deaktiviere Konturen glätten; die Vorschau aktualisiert sich vor dem Einfügen. Vergleiche Bild mit Pfaden und prüfe kleine Details. Kurven glätten unter Bearbeiten behält Werkzeug, Druck und Geschwindigkeit bei.
+Wähle beim Bildimport die Nachzeichnung. Wechsle unter Bild nachzeichnen zwischen Original, Bild mit Pfaden und Vektorpfaden. Vergrößere mit zwei Fingern. Unter Detailgrad der Nachzeichnung findest du die Pixelglättung, die Fleckenentfernung und die Auflösung. Die Importaufbereitung bearbeitet die erzeugten Pfade. Prüfe Konturen und Löcher, bevor du den Vektor erstellst.
 
 Beim Nachzeichnen werden Pixeltreppen zu glatten Schnittpfaden; Ecken, Löcher und getrennte Formen bleiben erhalten. Prüfe die Vorschau vor dem Einfügen. Der Import nur zum Drucken erhält das Bildaussehen. Große Fotos werden automatisch verkleinert, damit sie ins Projekt passen.
 
@@ -364,41 +378,21 @@ Die Kurvenannäherung in den Anwendungseinstellungen steuert neue Kreise, Ellips
 
 Hinzufügen → Bézierkurve erstellt eine Kurve aus Kontrollpunkten. Bewahre eine Kopie auf, bevor du komplexe Formen vereinfachst oder glättest.
 
-Öffne Details für weitere Hinweise. Die Hilfe enthält vollständige Anleitungen und bearbeitbare Beispiele.
-
 Beispiel in der Hilfe: Blüte
 
 ## 11 Produktion vorbereiten und prüfen
 
-### Geführt
+Tippe unter Gestalten auf Produktionslayout neben der Mattengröße. Öffne unter Vorbereiten den Eintrag Aufträge vorbereiten. Klappe Material oder Schneidematte für ihre Einstellungen auf.
 
-Zeichne mit einem Stift ein Rechteck, miss X und Y zwischen den Linienmitten und gib beide Messwerte ein. Lasse die Controllerskalierung auf 100 %. Verwende die bisherige Korrektur nur, wenn sie für diesen Test verwendet wurde. Neue Korrektur = Testkorrektur × Sollmaß / Messmaß.
+### Produktionslayout
 
-Vorbereiten zeigt kompakte Material-, Schneidematten- und Plottereinstellungen. Klappe Material oder Schneidematte für weitere Einstellungen auf. Öffne direkt die Produktionsvorschau für Layout, Aufträge und geführte Vorbereitung.
+Stelle Kopien, Ausrichtung, Ränder und Entgitterungsrahmen ein. Die Vorschau reserviert Platz für Rahmen und Montagemarkierungen. Anwenden speichert die Produktionseinstellungen. Layout auf Entwurf anwenden platziert das Motiv auf der Matte. Rückgängig unter Gestalten nimmt die Platzierung zurück. Wähle Layout zurücksetzen und Anwenden, um die Standardwerte zu speichern.
 
-Wähle die Grafik zur Vorbereitung. Dein Entwurf bleibt bearbeitbar.
+Öffne Aufträge vorbereiten für die Objektzuweisung und Montagemarkierungen. Das Checklistensymbol öffnet Objekte zuweisen. Wähle ganze Ebenen oder einzelne Objekte. Wähle dann Anwenden und Aufträge speichern. Ein Auftrag verwendet ein Material der zugehörigen Ebenen. Unterschiedliche Materialien werden in separate Aufträge aufgeteilt.
 
-Wähle ein Material und prüfe die Werkzeugeinstellungen jedes Objekts. Teste die Einstellungen an einem kleinen Stück des tatsächlichen Materials.
+Prüfe den Bewegungsbereich, die Vorschau und die Werkzeugeinstellungen an einem kleinen Reststück. Wähle unter Schneiden den Auftrag. Bestätige Material, Werkzeug und Ausrichtung bei Aufforderung. Wähle nach einer FilmCut-Unterbrechung Plotter wiederherstellen und führe die Prüfungen vor dem erneuten Start durch.
 
-Lege Kopienzahl, Ausrichtung, Ränder und Entgitterungsschnitte im gemeinsamen Produktionslayout fest.
-
-Prüfe Geometrie und Bewegungsgrenzen. Die Auftragsprüfung behält alle Bereitschafts- und Registrierungsprüfungen bei.
-
-Prüfe den Auftrag, wechsle Werkzeuge nach Aufforderung und starte ausdrücklich. Weiter startet keine Bewegung.
-
-Scrolle in einem niedrigen Fenster zu den Aktionen des Formulars. Tastatureingaben behalten denselben Entwurf.
-
-Beispiel in der Hilfe: Geführt
-
-### Produktionsvorschau
-
-Der Entwurf bleibt unverändert, bis du Layout auf Entwurf anwenden wählst.
-
-Prüfe kleine Details, Randabstand und Werkzeugeinstellungen an einem Teststück.
-
-Öffne Details für weitere Hinweise. Die Hilfe enthält vollständige Anleitungen und bearbeitbare Beispiele.
-
-Beispiel in der Hilfe: Produktionsvorschau
+Beispiel in der Hilfe: Produktionslayout
 
 ## 12 Ebenen Materialien und Aufträge
 
@@ -416,7 +410,7 @@ Zum Drucken einfügen erhält Bildfarben und Transparenz. Verwende Stattdessen n
 
 Montagemarkierungen sind zusätzliche Schnittquadrate, keine optischen Print & Cut-Marken. Jeder Materialwechsel erfordert Bestätigung.
 
-Bestätige die gespiegelte HTV-Ausrichtung.
+HTV spiegelt den Auftrag automatisch. Wähle ihn unter Schneiden, um die endgültige Ausrichtung und die Montagemarkierungen zu prüfen.
 
 Montage- und Schnittreihenfolge sind getrennt. Nutze die gespeicherte inverse Blattverschiebung zum Ausrichten der Ebenen.
 
@@ -424,9 +418,9 @@ Neue Ebenen übernehmen das aktuelle Material. Ändere das Material einer Ebene 
 
 Neue Projekte übernehmen das aktuelle Material auf der Ebene Default. Weise fehlendes Material vor der Auftragsprüfung unter Ebene bearbeiten zu.
 
-Aufträge übernehmen das Material ihrer Ebenen. Ändere das Material unter Ebene bearbeiten.
+Öffne die Checkliste am Auftrag und weise ganze Ebenen oder einzelne Objekte zu. Wähle Anwenden und Aufträge speichern. Ein Auftrag übernimmt ein Material aus den Ebenen. Verschiedene Materialien ergeben separate Aufträge.
 
-Vorbereiten zeigt kompakte Material-, Schneidematten- und Plottereinstellungen. Klappe Material oder Schneidematte für weitere Einstellungen auf. Öffne direkt die Produktionsvorschau für Layout, Aufträge und geführte Vorbereitung.
+Tippe unter Gestalten auf Produktionslayout neben der Mattengröße. Öffne unter Vorbereiten den Eintrag Aufträge vorbereiten. Klappe Material oder Schneidematte für ihre Einstellungen auf.
 
 Speichere Einstellungen und prüfe Aufträge unter Vorbereiten. Wähle unter Schneiden einen Produktionsauftrag und drücke Schneiden starten. Bestätige danach Material, Werkzeug und Mattenausrichtung.
 
@@ -443,8 +437,6 @@ Beim Öffnen der Eigenschaften eines ausgewählten Objekts bleibt die aktuelle A
 Der kompakte Ebenenbaum zeigt das Material nach der Objektanzahl. Lange Ebenen- und Objektnamen enden mit Auslassungspunkten; öffne die Eigenschaften, um den vollständigen Namen zu lesen. Auswahl und Eigenschaften stehen neben jedem Objekt.
 
 Gestaltungsfarbe, Material und Produktionsauftrag sind unabhängig. Mehrere Gestaltungsebenen können einen Auftrag teilen, und dasselbe Material kann in getrennten Aufträgen verwendet werden.
-
-Öffne Details für weitere Hinweise. Die Hilfe enthält vollständige Anleitungen und bearbeitbare Beispiele.
 
 Scrolle in einem niedrigen Fenster zu den Aktionen des Formulars. Tastatureingaben behalten denselben Entwurf.
 
@@ -534,7 +526,7 @@ Prüfe Aufträge unter Vorbereiten. Wähle unter Schneiden einen Auftrag, um sei
 
 Über die Anwendung zeigt den aktuellen Plan Free, Basic oder Pro. Die Anzeige wird aktualisiert, wenn die App eine Kauf- oder Abonnementänderung erhält.
 
-Wähle in Plotterverbindung Hersteller, Modell und Verbindung, dann ein Gerät und Verbinden. Gerätelisten werden automatisch aktualisiert, solange keine Verbindung besteht und die App sichtbar ist; Geräte aktualisieren startet eine neue Suche. Erlaube Bluetooth-Zugriff, wenn du dazu aufgefordert wirst. Wähle für USB Verbinden und erlaube den Android-Zugriff; die Verbindung wird automatisch fortgesetzt. Protokolleinstellungen und FilmCut-Verbindungsoptionen sind darunter gruppiert. Trenne die Verbindung, bevor du den Plotter wechselst. Verbunden bestätigt die Verbindung, nicht das Ende der Bewegung. Automatisches Verbinden ist für FilmCut und VEVOR Smart über Bluetooth verfügbar und setzt nie einen Auftrag fort.
+Wähle in Plotterverbindung Hersteller, Modell und Verbindung, dann ein Gerät und Verbinden. Gerätelisten werden automatisch aktualisiert, solange keine Verbindung besteht und die App sichtbar ist; Geräte aktualisieren startet eine neue Suche. Erlaube Bluetooth-Zugriff, wenn du dazu aufgefordert wirst. Wähle für USB Verbinden und erlaube den Android-Zugriff; die Verbindung wird automatisch fortgesetzt. Protokolleinstellungen und FilmCut-Verbindungsoptionen sind darunter gruppiert. Trenne die Verbindung, bevor du den Plotter wechselst. Verbunden bestätigt die Verbindung, nicht das Ende der Bewegung. Automatisches Verbinden verwendet die letzte erfolgreiche Verbindung für den gewählten Plotter. USB erfordert Android-Zugriff und ein eindeutig erkanntes Gerät. Trennen pausiert weitere Verbindungsversuche. Aufträge brauchen einen ausdrücklichen Start.
 
 FilmCut-Auftrags-G-Code gilt nur für FilmCut. Gespeicherte Kopf- und Fußzeilen bleiben beim Zurückwechseln erhalten; andere Plotter senden sie nicht.
 
@@ -570,13 +562,13 @@ Zeichne mit einem Stift ein Rechteck, miss X und Y zwischen den Linienmitten und
 
 Zeichne das Kreuz mit einem Stift im Schneidhalter. Hebe den Stift an und bewege den Laserpointer zur Kreuzmitte, ohne Bogen oder Ursprung zu verändern. Bestätige danach den Stillstand. Der gespeicherte Pointerversatz gilt nur für die manuelle Laserausrichtung; normale Schnitte werden nicht verschoben.
 
-Wähle in Plotterverbindung Hersteller, Modell und Verbindung, dann ein Gerät und Verbinden. Gerätelisten werden automatisch aktualisiert, solange keine Verbindung besteht und die App sichtbar ist; Geräte aktualisieren startet eine neue Suche. Erlaube Bluetooth-Zugriff, wenn du dazu aufgefordert wirst. Wähle für USB Verbinden und erlaube den Android-Zugriff; die Verbindung wird automatisch fortgesetzt. Protokolleinstellungen und FilmCut-Verbindungsoptionen sind darunter gruppiert. Trenne die Verbindung, bevor du den Plotter wechselst. Verbunden bestätigt die Verbindung, nicht das Ende der Bewegung. Automatisches Verbinden ist für FilmCut und VEVOR Smart über Bluetooth verfügbar und setzt nie einen Auftrag fort.
+Wähle in Plotterverbindung Hersteller, Modell und Verbindung, dann ein Gerät und Verbinden. Gerätelisten werden automatisch aktualisiert, solange keine Verbindung besteht und die App sichtbar ist; Geräte aktualisieren startet eine neue Suche. Erlaube Bluetooth-Zugriff, wenn du dazu aufgefordert wirst. Wähle für USB Verbinden und erlaube den Android-Zugriff; die Verbindung wird automatisch fortgesetzt. Protokolleinstellungen und FilmCut-Verbindungsoptionen sind darunter gruppiert. Trenne die Verbindung, bevor du den Plotter wechselst. Verbunden bestätigt die Verbindung, nicht das Ende der Bewegung. Automatisches Verbinden verwendet die letzte erfolgreiche Verbindung für den gewählten Plotter. USB erfordert Android-Zugriff und ein eindeutig erkanntes Gerät. Trennen pausiert weitere Verbindungsversuche. Aufträge brauchen einen ausdrücklichen Start.
 
 Die USB-Druckerschnittstelle unterstützt unidirektionale und bidirektionale Rohdatenverbindungen. Unidirektionale Verbindungen deaktivieren XON/XOFF und Pufferabfragen. Bietet ein Gerät mehrere Schnittstellen, wähle die für den Plotter dokumentierte. Passe die Befehlssprache an; die USB-Erkennung erkennt weder HPGL noch DMPL. IEEE 1284.4 ist nicht verfügbar; herstellerspezifisches USB ist auf ausdrücklich unterstützte GCC-Geräte begrenzt. Verwende USB–seriell für serielle Adapter.
 
 Öffne nach dem Verbinden über eine USB-Druckerschnittstelle USB-Geräteinformationen, um das gemeldete Produkt, den Hersteller, das Modell und die Befehlssprachen zu lesen. Die optionale IEEE-1284-Device-ID-Abfrage kann nicht verfügbar sein; die Verbindung funktioniert weiter. Diese Angaben identifizieren kein einzelnes Exemplar eindeutig und bestätigen nicht seine Plottersprache. Wähle Modell und Sprache selbst.
 
-Wähle für den CE LITE-50 sein Graphtec-Profil und die USB-Verbindung. Wähle am Plotter HPGL und den Ursprung LOWER LEFT. Behalte die Profilachsen bei: X vorwärts, Y rechts. Die USB-Übertragung berücksichtigt den vom Plotter gemeldeten freien Pufferspeicher. Stelle Kraft und Geschwindigkeit am Bedienfeld ein. Der Arbeitsbereich 498 mm umfasst die maximale Schnittbreite; passe seine Länge an das geladene Material an, höchstens 3000 mm.
+Wähle für CE LITE-50 das Graphtec-Profil und USB. Stelle den Plotter auf GP-GL und gleiche die Schrittweite mit der App ab. Neue Verbindungen beginnen mit 0,100 mm. Behalte die Achsen X vorwärts und Y rechts bei. Passe die Matte an die nutzbare Fläche des geladenen Materials an. Aktiviere die App-Einstellungen für Geschwindigkeit, Beschleunigung und Kraft im Werkzeugeintrag oder in den Objekteigenschaften. Stelle am Plotter die Bedingungspriorität auf PROGRAM. Prüfe bei gespeicherten Bedienfeldbedingungen das zugewiesene Werkzeug.
 
 Aktiviere beim CE LITE-50 im ersten Startdialog Nach dem Schneiden zum Plotursprung zurückfahren. Nach dem letzten Werkzeugschritt hebt der Plotter das Werkzeug an und fährt zum Ursprung des Auftrags. Bestätige den Abschluss erst, wenn diese Bewegung beendet ist.
 
@@ -610,7 +602,7 @@ Beispiel in der Hilfe: HPGL-/DMPL-Plotter
 
 ### Erster Auftrag mit Silhouette Craft Robo
 
-Wähle in Plotterverbindung Hersteller, Modell und Verbindung, dann ein Gerät und Verbinden. Gerätelisten werden automatisch aktualisiert, solange keine Verbindung besteht und die App sichtbar ist; Geräte aktualisieren startet eine neue Suche. Erlaube Bluetooth-Zugriff, wenn du dazu aufgefordert wirst. Wähle für USB Verbinden und erlaube den Android-Zugriff; die Verbindung wird automatisch fortgesetzt. Protokolleinstellungen und FilmCut-Verbindungsoptionen sind darunter gruppiert. Trenne die Verbindung, bevor du den Plotter wechselst. Verbunden bestätigt die Verbindung, nicht das Ende der Bewegung. Automatisches Verbinden ist für FilmCut und VEVOR Smart über Bluetooth verfügbar und setzt nie einen Auftrag fort.
+Wähle in Plotterverbindung Hersteller, Modell und Verbindung, dann ein Gerät und Verbinden. Gerätelisten werden automatisch aktualisiert, solange keine Verbindung besteht und die App sichtbar ist; Geräte aktualisieren startet eine neue Suche. Erlaube Bluetooth-Zugriff, wenn du dazu aufgefordert wirst. Wähle für USB Verbinden und erlaube den Android-Zugriff; die Verbindung wird automatisch fortgesetzt. Protokolleinstellungen und FilmCut-Verbindungsoptionen sind darunter gruppiert. Trenne die Verbindung, bevor du den Plotter wechselst. Verbunden bestätigt die Verbindung, nicht das Ende der Bewegung. Automatisches Verbinden verwendet die letzte erfolgreiche Verbindung für den gewählten Plotter. USB erfordert Android-Zugriff und ein eindeutig erkanntes Gerät. Trennen pausiert weitere Verbindungsversuche. Aufträge brauchen einen ausdrücklichen Start.
 
 Die Maschinensteuerung verwendet für alle Plotter dieselben Pfeiltasten. Wähle eine Fahrstrecke: 0,1, 1, 5, 10, 50 oder 100 mm oder den gespeicherten Wert. Die Streckenoptionen bleiben in einer Zeile. Bestätige die erste manuelle Aktion, danach kannst du ohne erneute Bestätigung fahren und das Werkzeug heben oder senken. Referenzfahrt und Änderungen des Arbeitsursprungs bei FilmCut erfordern immer eine eigene Bestätigung. FilmCut verwendet PWM, VEVOR Smart Gramm, Silhouette seine native Kraftskala und HPGL/DMPL-Plotter ihre Bedienfeldeinstellungen. Bei VEVOR Smart 1–4 beträgt der manuelle Anfangsdruck 250 g und kann im Bereich 250–500 g eingestellt werden. Bei VEVOR Smart sendet Werkzeug anheben einen 0,025-mm-Schritt nach links und einen gleich großen Schritt nach rechts. Halte den Bereich auf beiden Seiten des Schlittens frei. Bei VEVOR-Modellen außer Smart lösen die Werkzeugtasten einen kleinen Schlittenschritt und die Rückkehr aus. Nach dem Absenken kann das Werkzeug im Stillstand wieder anheben; weitere Fahrten verwenden den gewählten Werkzeugzustand. Verbinde diesen Plotter nach einer Bewegung über sein Bedienfeld erneut, bevor du ihn in der App steuerst. Weitere Fahrten behalten den Werkzeugzustand bei. FilmCut und Silhouette warten auf Controller-Bereitschaft; VEVOR Smart und HPGL/DMPL verlangen beim Verlassen der manuellen Steuerung eine Stillstandsbestätigung. Prüfe nach Stopp oder einem Fehler den Plotter, bevor du fortfährst. Senden stoppen hält gepufferte HPGL/DMPL-Bewegungen nicht an. Lade Material über das Bedienfeld des Plotters.
 
@@ -658,7 +650,7 @@ Smart4 kann Bluetooth SPP oder USB über OTG verwenden. USB ist eine separate Ve
 
 Öffne unter Schneiden die Erweiterten Einstellungen für Druck und Geschwindigkeit der App verwenden und Auswerfen.
 
-Wähle in Plotterverbindung Hersteller, Modell und Verbindung, dann ein Gerät und Verbinden. Gerätelisten werden automatisch aktualisiert, solange keine Verbindung besteht und die App sichtbar ist; Geräte aktualisieren startet eine neue Suche. Erlaube Bluetooth-Zugriff, wenn du dazu aufgefordert wirst. Wähle für USB Verbinden und erlaube den Android-Zugriff; die Verbindung wird automatisch fortgesetzt. Protokolleinstellungen und FilmCut-Verbindungsoptionen sind darunter gruppiert. Trenne die Verbindung, bevor du den Plotter wechselst. Verbunden bestätigt die Verbindung, nicht das Ende der Bewegung. Automatisches Verbinden ist für FilmCut und VEVOR Smart über Bluetooth verfügbar und setzt nie einen Auftrag fort.
+Wähle in Plotterverbindung Hersteller, Modell und Verbindung, dann ein Gerät und Verbinden. Gerätelisten werden automatisch aktualisiert, solange keine Verbindung besteht und die App sichtbar ist; Geräte aktualisieren startet eine neue Suche. Erlaube Bluetooth-Zugriff, wenn du dazu aufgefordert wirst. Wähle für USB Verbinden und erlaube den Android-Zugriff; die Verbindung wird automatisch fortgesetzt. Protokolleinstellungen und FilmCut-Verbindungsoptionen sind darunter gruppiert. Trenne die Verbindung, bevor du den Plotter wechselst. Verbunden bestätigt die Verbindung, nicht das Ende der Bewegung. Automatisches Verbinden verwendet die letzte erfolgreiche Verbindung für den gewählten Plotter. USB erfordert Android-Zugriff und ein eindeutig erkanntes Gerät. Trennen pausiert weitere Verbindungsversuche. Aufträge brauchen einen ausdrücklichen Start.
 
 Die Maschinensteuerung verwendet für alle Plotter dieselben Pfeiltasten. Wähle eine Fahrstrecke: 0,1, 1, 5, 10, 50 oder 100 mm oder den gespeicherten Wert. Die Streckenoptionen bleiben in einer Zeile. Bestätige die erste manuelle Aktion, danach kannst du ohne erneute Bestätigung fahren und das Werkzeug heben oder senken. Referenzfahrt und Änderungen des Arbeitsursprungs bei FilmCut erfordern immer eine eigene Bestätigung. FilmCut verwendet PWM, VEVOR Smart Gramm, Silhouette seine native Kraftskala und HPGL/DMPL-Plotter ihre Bedienfeldeinstellungen. Bei VEVOR Smart 1–4 beträgt der manuelle Anfangsdruck 250 g und kann im Bereich 250–500 g eingestellt werden. Bei VEVOR Smart sendet Werkzeug anheben einen 0,025-mm-Schritt nach links und einen gleich großen Schritt nach rechts. Halte den Bereich auf beiden Seiten des Schlittens frei. Bei VEVOR-Modellen außer Smart lösen die Werkzeugtasten einen kleinen Schlittenschritt und die Rückkehr aus. Nach dem Absenken kann das Werkzeug im Stillstand wieder anheben; weitere Fahrten verwenden den gewählten Werkzeugzustand. Verbinde diesen Plotter nach einer Bewegung über sein Bedienfeld erneut, bevor du ihn in der App steuerst. Weitere Fahrten behalten den Werkzeugzustand bei. FilmCut und Silhouette warten auf Controller-Bereitschaft; VEVOR Smart und HPGL/DMPL verlangen beim Verlassen der manuellen Steuerung eine Stillstandsbestätigung. Prüfe nach Stopp oder einem Fehler den Plotter, bevor du fortfährst. Senden stoppen hält gepufferte HPGL/DMPL-Bewegungen nicht an. Lade Material über das Bedienfeld des Plotters.
 

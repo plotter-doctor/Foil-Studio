@@ -1,45 +1,49 @@
 # Foil Studio setup and reviewer guide
 
-This guide describes Foil Studio 0.1.150 (171). Google Play manages purchases and subscriptions.
+This guide describes Foil Studio 0.1.160 (202), prepared for Google Play production. Google Play manages purchases and subscriptions.
 
 ## English
 
-Open the app and check the version and current plan in About. Start in Design with a new project or an example from Help. Use Prepare to choose the cutting mat, material and plotter.
+1. Open **About application** to check the version and plan. Start in **Design** with a new project or an example from **Help & examples**.
+2. Try **Shape tools → Precision sketch** to draw a line or tangent arc with exact dimensions. Use **Add → Text** to preview arc text and font changes. For an editable drawing or traced image, use **Import cleanup** and review the result before adding it. Press F1 on a physical keyboard to open the **Keyboard shortcuts** lesson.
+3. In Design, open **Production layout** beside **Mat size**. Compare the preview and choose **Apply** to save production settings. In **Prepare**, choose the material, cutting mat and model, then open **Prepare jobs** to assign layers or objects and save the jobs.
+4. For a hardware-free review, choose **FilmCut** in **Connection setup** and select **Start demo mode**. Use **Review job**, then open **Cut** to inspect the job and follow the demo prompts. With hardware, choose the exact compatible model and connection, check the loaded material and tool, and supervise the job.
 
-Under Connection, choose the exact plotter model and a compatible connection. For GCC Puma II, check direction with the tool raised. On CE LITE-50, the optional return moves to the prepared origin with the tool raised.
+Free includes design, imports, editing and previews. Basic is a one-time purchase for named saves, export, printing and physical production. The Pro subscription includes Basic while active and adds Box and Craft wizard creation and regeneration. Open **Foil Studio plans** and use **Restore purchases** with the Google Play account used for the purchase. **Manage subscriptions** opens Google Play.
 
-In Cut, choose the job and review the material and tool prompts. The app warns if the mat is wider than the selected profile. Observe the plotter and confirm completion after it stops.
-
-Help covers the design and production workflow. More includes the optional plotter support report.
+Under Connection, choose the exact plotter model and a compatible connection. For GCC Puma II, check direction with the tool raised. On CE LITE-50, the optional return moves to the prepared origin with the tool raised. Cut warns if the mat is wider than allowed by the selected profile. More includes the optional plotter support report.
 
 ## Polski
 
-Otwórz aplikację i sprawdź wersję i bieżący plan w Informacjach o aplikacji. Zacznij w Projektowaniu od nowego projektu lub przykładu z Pomocy. W Przygotowaniu wybierz matę, materiał i ploter.
+1. Otwórz **O aplikacji**, aby sprawdzić wersję i plan. W **Projektowaniu** utwórz nowy projekt lub otwórz przykład w sekcji **Pomoc i przykłady**.
+2. Wybierz **Kształty → Szkic precyzyjny**, aby narysować odcinek lub łuk styczny o dokładnych wymiarach. W **Dodaj → Tekst** obejrzyj podgląd tekstu na łuku i zmień font. Przy imporcie edytowalnego rysunku lub wektoryzacji obrazu wybierz opcję w sekcji **Obróbka ścieżek** i sprawdź wynik przed dodaniem. F1 na fizycznej klawiaturze otwiera lekcję **Skróty klawiaturowe**.
+3. W Projektowaniu otwórz **Układ produkcji** obok ikony **Rozmiar maty**. Sprawdź podgląd i wybierz **Zastosuj**, aby zapisać ustawienia produkcji. W **Przygotowaniu** wybierz materiał, matę i model. Otwórz **Przygotuj zadania**, przypisz warstwy lub obiekty i zapisz zadania.
+4. Do próby bez urządzenia otwórz **Konfiguracja połączenia**, wybierz **FilmCut**, a potem **Uruchom tryb demo**. Użyj **Sprawdź zadanie**, a potem w **Cięciu** obejrzyj zadanie i postępuj zgodnie z komunikatami demonstracji. Przy pracy z urządzeniem wybierz dokładny zgodny model i połączenie, sprawdź załadowany materiał i narzędzie oraz nadzoruj zadanie.
 
-W Połączeniu wybierz dokładny model i zgodny interfejs. W GCC Puma II sprawdź kierunek z podniesionym narzędziem. CE LITE-50 może opcjonalnie wrócić do ustawionego początku z podniesionym narzędziem.
+Free obejmuje projektowanie, import, edycję i podglądy. Basic to jednorazowy zakup, który udostępnia zapis nazwanych projektów, eksport, druk i zadania na ploterze. Aktywna subskrypcja Pro obejmuje Basic oraz tworzenie i ponowne generowanie projektów za pomocą kreatorów pudełek i rękodzieła. Otwórz **Plany Foil Studio** i wybierz **Przywróć zakupy** na koncie Google Play użytym do zakupu. **Zarządzaj subskrypcjami** otwiera Google Play.
 
-W Cięciu wybierz zadanie i przeczytaj komunikaty o materiale i narzędziu. Aplikacja ostrzega, gdy mata jest szersza niż pozwala wybrany profil. Obserwuj ploter i potwierdź zakończenie po jego zatrzymaniu.
-
-Pomoc opisuje projektowanie i produkcję. W menu Więcej można przygotować opcjonalne zgłoszenie dotyczące plotera.
+W Połączeniu wybierz dokładny model i zgodny interfejs. W GCC Puma II sprawdź kierunek z podniesionym narzędziem. CE LITE-50 może opcjonalnie wrócić do ustawionego początku z podniesionym narzędziem. W Cięciu aplikacja ostrzega, gdy mata jest szersza, niż pozwala profil. W menu Więcej można przygotować opcjonalne zgłoszenie dotyczące plotera.
 
 ## Deutsch
 
-Öffne die App und prüfe Version und Tarif unter „Über die App“. Beginne unter Design mit einem neuen Projekt oder einem Beispiel aus der Hilfe. Wähle unter Vorbereiten Matte, Material und Plotter.
+1. Prüfe unter **Über die Anwendung** die Version und den Tarif. Beginne unter **Gestalten** mit einem neuen Projekt oder einem Beispiel aus **Hilfe und Beispiele**.
+2. Zeichne unter **Formwerkzeuge → Präzisionsskizze** eine Linie oder einen Tangentialbogen mit exakten Maßen. Unter **Hinzufügen → Text** kannst du gebogenen Text und Schriftänderungen in der Vorschau prüfen. Nutze beim Import bearbeitbarer Zeichnungen oder beim Nachzeichnen die **Importaufbereitung** und prüfe das Ergebnis vor dem Einfügen. F1 auf einer physischen Tastatur öffnet **Tastenkürzel**.
+3. Öffne unter Gestalten **Produktionslayout** neben **Mattengröße**. Prüfe die Vorschau und speichere die Produktionseinstellungen mit **Anwenden**. Wähle unter **Vorbereiten** Material, Schneidematte und Modell. Öffne **Aufträge vorbereiten**, weise Ebenen oder Objekte zu und speichere die Aufträge.
+4. Wähle für eine Prüfung ohne Gerät **FilmCut** unter **Verbindung einrichten** und tippe auf **Demomodus starten**. Tippe auf **Auftrag prüfen** und prüfe den Auftrag unter **Schneiden** anhand der Demo-Hinweise. Wähle bei der Arbeit am Gerät das genaue kompatible Modell und den passenden Anschluss. Prüfe das eingelegte Material und das Werkzeug. Beaufsichtige den Auftrag.
 
-Wähle unter Verbindung das genaue Modell und einen kompatiblen Anschluss. Prüfe beim GCC Puma II die Richtung mit angehobenem Werkzeug. Der CE LITE-50 kann optional mit angehobenem Werkzeug zum vorbereiteten Ursprung zurückkehren.
+Free umfasst Gestaltung, Import, Bearbeitung und Vorschauen. Der einmalige Kauf von Basic ermöglicht das Speichern benannter Projekte, Export, Druck und Aufträge am Gerät. Ein aktives Pro-Abonnement enthält Basic sowie die Erstellung und erneute Generierung mit den Schachtel- und Bastelassistenten. Öffne **Foil-Studio-Tarife** und wähle **Käufe wiederherstellen** mit dem beim Kauf verwendeten Google-Play-Konto. **Abonnements verwalten** öffnet Google Play.
 
-Wähle unter Schneiden den Auftrag und beachte die Hinweise zu Material und Werkzeug. Die App warnt bei einer für das Profil zu breiten Matte. Beobachte den Plotter und bestätige den Abschluss nach dem Stillstand.
-
-Die Hilfe beschreibt Gestaltung und Produktion. Unter Mehr kannst du einen optionalen Plotterbericht erstellen.
+Wähle unter Verbindung das genaue Modell und einen kompatiblen Anschluss. Prüfe beim GCC Puma II die Richtung mit angehobenem Werkzeug. Der CE LITE-50 kann optional mit angehobenem Werkzeug zum vorbereiteten Ursprung zurückkehren. Schneiden warnt bei einer für das Profil zu breiten Matte. Unter Mehr kannst du einen optionalen Plotterbericht erstellen.
 
 ## Español
 
-Abre la aplicación y consulta la versión y el plan vigente en Acerca de la aplicación. Empieza en Diseñar con un proyecto nuevo o un ejemplo de Ayuda. Elige el tapete, el material y el plóter en Preparar.
+1. Consulta la versión y el plan vigente en **Acerca de la aplicación**. Empieza en **Diseñar** con un proyecto nuevo o un ejemplo de **Ayuda y ejemplos**.
+2. En **Herramientas de formas → Boceto de precisión**, dibuja una línea o un arco tangente con medidas exactas. En **Añadir → Texto**, previsualiza el texto en arco y los cambios de fuente. Para importar un dibujo editable o trazar una imagen, usa **Ajustar rutas al importar** y comprueba el resultado antes de añadirlo. F1 en un teclado físico abre **Atajos de teclado**.
+3. En Diseñar, abre **Disposición de producción** junto a **Tamaño del tapete**. Comprueba la vista previa y guarda los ajustes con **Aplicar**. En **Preparar**, elige material, tapete y modelo. Abre **Preparar trabajos** para asignar capas u objetos y guardar los trabajos.
+4. Para revisar sin equipo, elige **FilmCut** en **Configurar conexión** y pulsa **Iniciar modo demo**. Usa **Revisar trabajo**, comprueba el trabajo en **Cortar** y sigue las indicaciones de la demostración. Con un plóter, selecciona el modelo exacto compatible y la conexión adecuada, comprueba el material y la herramienta, y supervisa el trabajo.
 
-En Conexión, selecciona el modelo exacto y una conexión compatible. En GCC Puma II, comprueba el sentido con la herramienta levantada. CE LITE-50 puede volver al origen preparado con la herramienta levantada.
+Free ofrece diseño, importación, edición y vistas previas. Basic es una compra única que añade proyectos guardados con nombre, exportación, impresión y producción con el plóter. Una suscripción Pro activa incluye Basic y permite crear y regenerar diseños con los asistentes de cajas y manualidades. Abre **Planes de Foil Studio** y elige **Restaurar compras** con la cuenta de Google Play utilizada para comprar. **Gestionar suscripciones** abre Google Play.
 
-En Cortar, elige el trabajo y revisa las indicaciones de material y herramienta. La aplicación avisa si el tapete supera la anchura del perfil. Observa el plóter y confirma el final cuando se detenga.
-
-Ayuda describe el flujo de diseño y producción. En Más puedes preparar un informe opcional del plóter.
+En Conexión, selecciona el modelo exacto y una conexión compatible. En GCC Puma II, comprueba el sentido con la herramienta levantada. CE LITE-50 puede volver al origen preparado con la herramienta levantada. Cortar avisa si el tapete supera la anchura del perfil. En Más puedes preparar un informe opcional del plóter.
 
 [User guide](user-manual.md) · [Manual downloads](manual/README.md) · [Release status](release-notes.md)

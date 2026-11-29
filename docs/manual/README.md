@@ -1,6 +1,6 @@
 # Foil Studio manuals
 
-Reviewed 22 November 2026 for **0.1.150 (171)**. Google Play currently offers 0.1.145 (166). Version 0.1.150 (171) is under Google Play review. Check your installed version against the [version guide](../release-notes.md).
+Reviewed 29 November 2026 for **0.1.160 (202)**. Google Play currently offers 0.1.150 (171), live since 22 November 2026. Version 0.1.160 (202) is prepared for publication. Check your installed version against the [version guide](../release-notes.md).
 
 ## Complete manuals in four languages
 
@@ -13,7 +13,7 @@ Reviewed 22 November 2026 for **0.1.150 (171)**. Google Play currently offers 0.
 
 [Download all four languages as ZIP](FoilStudio-Manual-All-Languages.zip).
 
-These complete manuals cover the current shared help and examples. Their language editions are maintained together. They explain layer-only material assignment, production-job review, active-project recovery, the square-grid calibration, reversible plotter preparation, direct Cut start, current licence, one-row manual distances, selection splitting, USB device information, machine calibration and model-specific GCC/VEVOR workflows. The 0.1.150 edition includes the Puma II USB setup, optional CE LITE-50 origin return, and plotter support diagnostics.
+The four editions describe the current Help and examples, including precision sketching, imported fonts and curved text, keyboard shortcuts, path cleanup during drawing import and vectorization, compact editing controls, production layout and job assignments. They also cover model-specific setup, calibration, Print & Cut and plotter support.
 
 ## Concise English workflow guide
 

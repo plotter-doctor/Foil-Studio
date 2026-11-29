@@ -1,6 +1,6 @@
 # Google Play assets
 
-Original vector artwork, prepared 28 September 2026; captions reviewed 22 November 2026 for 0.1.150 (171). Google Play currently offers 0.1.145 (166). Version 0.1.150 (171) is under Google Play review. See the [version guide](../docs/release-notes.md). The icon matches the application's existing teal-and-white F launcher mark. The feature graphic extends the same palette with independently authored cutting-path artwork; it is not a screenshot or a promise of a particular physical result.
+Original vector artwork prepared 28 September 2026. Captions reviewed 29 November 2026 for 0.1.160 (202). Google Play currently offers 0.1.150 (171), live since 22 November 2026. Version 0.1.160 (202) is prepared for publication. The icon uses the teal-and-white launcher mark. The feature graphic shows illustrative cutting paths. See the [version guide](../docs/release-notes.md).
 
 - `icon-512.png`: 512 × 512, RGBA PNG; store icon.
 - `feature-1024x500.png`: 1024 × 500, RGB PNG; feature graphic.
@@ -38,3 +38,7 @@ The retained images are explicitly dated 0.1.129 captures. They illustrate Desig
 ## 0.1.150 caption review
 
 The retained 0.1.129 images still illustrate Design, Prepare, Cut and layers. The versioned captions retain their original capture date and scope. The 0.1.150 documentation covers the mat-width warning, Box Wizard stages, model-specific plotter setup and the support form.
+
+## 0.1.160 caption review
+
+The retained images keep their original capture version. The current guide shows where to find Production layout in Design, Prepare jobs in Prepare and the import cleanup and vectorization previews. Captions on the versioned captures preserve their original workflow and date. [Current workflow guide](../docs/user-manual.md).

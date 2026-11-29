@@ -1,8 +1,8 @@
 # Foil Studio instrukcja obsługi
 
-Android 0.1.150 (171)  ·  22 listopada 2026
+Android 0.1.160 (202)  ·  29 listopada 2026
 
-Ta instrukcja prowadzi od edytowalnego projektu do cięcia, rysowania pisakiem, grawerowania pasywnego i bigowania. Opisuje Foil Studio dla Androida 0.1.150 (171), w tym ustawienia obiektów, układy produkcyjne, Print & Cut oraz aktualne sposoby łączenia z ploterami.
+Ta instrukcja prowadzi od edytowalnego projektu do cięcia, rysowania pisakiem, grawerowania pasywnego i bigowania. Opisuje Foil Studio dla Androida 0.1.160 (202), w tym ustawienia obiektów, układy produkcyjne, Print & Cut oraz aktualne sposoby łączenia z ploterami.
 
 ## 01 Pierwszy projekt
 
@@ -222,9 +222,21 @@ Dwa palce anulują niedokończony kształt i przesuwają lub powiększają widok
 
 Przykład w pomocy: Trzy figury i odniesienie
 
+### Szkic precyzyjny i klawiatura
+
+W Projektowaniu otwórz Kształty i wybierz Szkic precyzyjny. Dotknij maty lub wpisz współrzędne X i Y. W Dokładnych wymiarach podaj długość i kierunek odcinka albo promień i kąt łuku, a następnie dodaj segment. W Edytuj szkic precyzyjny połącz końce, ustaw kąty narożników lub dodaj zaokrąglenia. Zamknij ścieżkę przed sprawdzeniem obrysu do cięcia.
+
+Splajn prowadzi krzywą przez wskazane punkty. W Edycji punktów przesuń uchwyty Béziera i wyrównaj styczne opcją wygładzania połączenia. Przy zmianie rozmiaru ustaw kotwicę skali, aby utrzymać jeden punkt w miejscu. Przy skalowaniu łuków kołowych zachowaj proporcje.
+
+Przed użyciem fizycznej klawiatury dotknij maty. Ctrl+Z cofa, Ctrl+D powiela, a strzałki przesuwają zaznaczenie o 1 mm. Z klawiszem Shift krok wynosi 10 mm. Alt+1, Alt+2 i Alt+3 otwierają Projektowanie, Przygotowanie i Cięcie. F1 otwiera lekcję Skróty klawiaturowe.
+
 ## 08 Tekst układy i kreatory
 
 ### Edytuj tekst
+
+W menu Dodaj wybierz Tekst. Suwak Łuk wygina napis w górę albo w dół. Wyprostuj tekst przywraca kąt 0°. Szerokość (%) pokazuje rozmiar względem oryginalnego kroju. Zapisany łuk i szerokość zmienisz w Edytuj tekst.
+
+Wybierz Wczytaj font, aby dodać plik TTF lub OTF. Zapisane kroje znajdziesz w Moje fonty. Projekt zachowuje obrysy napisu. Jeśli chcesz edytować tekst na innym urządzeniu, zaimportuj ten sam font albo wybierz zamiennik.
 
 Wybierz jeden parametryczny napis.
 
@@ -236,13 +248,13 @@ Wybierz jeden napis i Edytuj tekst. Wysokość wielkich liter, szerokość, odst
 
 Zastosuj tworzy jeden krok cofania. Anuluj zachowuje oryginalny tekst, narzędzie i kontury.
 
-Otwórz Szczegóły, aby uzyskać dodatkowe wskazówki. Pomoc zawiera pełne lekcje i edytowalne przykłady.
-
 W krótkim oknie przewiń formularz do przycisków. Wpisywanie na klawiaturze zachowuje ten sam szkic.
 
 Przykład w pomocy: Edytuj tekst
 
 ### Rozmieszczanie i powtarzanie
+
+W Edycji otwórz Wyrównaj i rozmieść. Menu operacji obejmuje wyrównanie, równe odstępy, powtarzanie w siatce, układanie w rzędach i automatyczne rozmieszczanie. Domyślnym odniesieniem jest mata. Przy równych odstępach wybierz szerokość lub wysokość maty, bieżące zaznaczenie albo stały odstęp. Ikona celu centruje obie osie. Obejrzyj podgląd przed użyciem Zastosuj.
 
 Zaznacz grafikę i użyj ikony Wyrównaj obok Cofnij i Ponów. Pasek akcji mieści się w szerokości obszaru roboczego i zawija się przy braku miejsca.
 
@@ -296,6 +308,8 @@ Przykład w pomocy: Prezent z okienkiem
 
 ### Zachowaj własną kopię
 
+W menu Dodaj opcja Importuj rysunek otwiera bibliotekę obiektów. Wybierz zapisany rysunek albo użyj Importuj z telefonu. Przed dodaniem edytowalnych ścieżek Obróbka ścieżek pozwala zmniejszyć liczbę węzłów, wygładzić krzywe lub przygotować ścieżki dla plotera. Domyślnie wszystkie opcje są wyłączone. Jeśli używasz obróbki, porównaj Przed i Po. Polecenie Cofnij usuwa cały import.
+
 Edytowalny import rysunku zachowuje obsługiwane jednolite kolory, warstwy źródłowe i oryginalne kontury. Sprawdź przypisania w Warstwach i przygotuj zadania przed cięciem.
 
 PDF, EPS, zgodne pliki AI i CDR oferują edytowalne ścieżki, gdy można zachować całą wybraną stronę. Nieobsługiwany tekst, obrazy, przycinanie, gradienty lub efekty nadal można wstawić przez Renderuj do druku. Grubość obrysu nie jest odsunięciem ścieżki cięcia.
@@ -342,7 +356,7 @@ Przykład w pomocy: Małe podziękowanie
 
 Przygotuj płynniejsze ścieżki cięcia, zachowując oryginalną grafikę.
 
-W Przygotowaniu dotknij różdżki obok Podglądu produkcji. W Projektowaniu otwórz Edycję i wybierz Przygotuj dla plotera. Wybierz zaznaczenie lub uwzględnioną grafikę, ustaw maksymalne odchylenie i porównaj Przed z Po. Odzyskaj łuki kołowe zastępuje gęste obrysy kołowe łukami. Uprość proste odcinki usuwa zbędne punkty, zachowując narożniki i końce ścieżek.
+Zaznacz grafikę w Projektowaniu i wybierz Przygotuj dla plotera z menu Edycja albo menu przytrzymanego obiektu. Porównaj Przed i Po na macie, wybierz tolerancję i użyj ikon cyrkla oraz łamanej, aby ustawić odzyskiwanie łuków i upraszczanie prostych odcinków. Wartości z listy obejmują od 0,005 do 1 mm. Zastosuj zapisuje ustawienia dla kolejnych cięć.
 
 Granica odchylenia porównuje przygotowane ścieżki z oryginalną grafiką. Przybliżenie ścieżek i zaokrąglanie współrzędnych plotera dodają własny błąd. Bliskie detale i otwory są chronione; niepewne kontury pozostają bez zmian. Otwarte ścieżki pozostają otwarte, a powtórzone kontury są zachowane. Obrazy, prowadnice i próbki kalibracyjne są pomijane.
 
@@ -352,7 +366,7 @@ Przy zdjęciach użyj równomiernego światła i kontrastowego tła, a aparat us
 
 Podczas przygotowania podglądu obrysowywania widać postęp. Możesz anulować lub zmienić próg; wstawić można tylko najnowszy podgląd.
 
-Wektoryzacja zaczyna z wygładzaniem 300%. Zmień Siłę wygładzania lub wyłącz Wygładzaj obrysy; podgląd aktualizuje się przed dodaniem. Porównaj Obraz ze ścieżkami i sprawdź drobne szczegóły. Wygładzanie krzywych w Edycji zachowuje przypisane narzędzie, nacisk i prędkość.
+Przy imporcie obrazu wybierz Obrysuj zamiast tego. W oknie Wektoryzacja obrazu przełączaj obraz źródłowy, obraz ze ścieżkami i ścieżki wektorowe. Powiększ widok dwoma palcami. W sekcji Szczegółowość wektoryzacji ustaw wygładzanie obrysów, usuwanie drobin i rozdzielczość. Obróbka ścieżek działa na uzyskanych konturach. Sprawdź krawędzie i otwory przed użyciem Utwórz wektor.
 
 Obrysowanie obrazu wygładza schodki pikseli w ścieżki cięcia, zachowując narożniki, otwory i oddzielne kształty. Sprawdź podgląd przed wstawieniem; import tylko do druku zachowuje wygląd obrazu. Duże zdjęcia są automatycznie zmniejszane, aby zmieściły się w projekcie.
 
@@ -364,41 +378,21 @@ Aproksymacja krzywych w Ustawieniach aplikacji określa dokładność nowych okr
 
 Dodaj → Krzywa Béziera tworzy krzywą z punktów kontrolnych. Zachowaj kopię przed uproszczeniem lub wygładzeniem złożonego kształtu.
 
-Otwórz Szczegóły, aby uzyskać dodatkowe wskazówki. Pomoc zawiera pełne lekcje i edytowalne przykłady.
-
 Przykład w pomocy: Rozkwit
 
 ## 11 Przygotowanie i podgląd produkcji
 
-### Prowadzony
+W Projektowaniu dotknij ikony Układ produkcji obok rozmiaru maty. W Przygotowaniu otwórz Przygotuj zadania. Rozwiń Materiał lub Matę do cięcia, aby wyświetlić ich ustawienia.
 
-Narysuj prostokąt pisakiem, zmierz X i Y między środkami linii, a następnie wpisz oba pomiary. Ustaw skalowanie kontrolera na 100%. Użyj poprzedniej korekcji tylko wtedy, gdy zastosowano ją w tej próbie. Nowa korekcja = korekcja testu × wymiar zadany / zmierzony.
+### Układ produkcji
 
-Przygotowanie pokazuje zwarte ustawienia materiału, maty i plotera. Rozwiń Materiał lub Matę do cięcia, aby zobaczyć więcej ustawień. Otwórz bezpośrednio Podgląd produkcji, aby ustawić układ, zadania lub skorzystać z przewodnika.
+Ustaw liczbę kopii, orientację, marginesy i ramki do wybierania. Podgląd rezerwuje miejsce na ramki i znaczniki montażowe. Zastosuj zapisuje ustawienia produkcji. Zastosuj układ do projektu rozmieszcza grafikę na macie. Cofnij w Projektowaniu odwraca rozmieszczenie. Aby zapisać ustawienia domyślne, wybierz Resetuj układ, a potem Zastosuj.
 
-Wybierz grafikę do przygotowania. Projekt pozostaje edytowalny.
+W Przygotuj zadania sprawdź przypisanie obiektów i znaczniki. Ikona listy przy zadaniu otwiera Przypisz obiekty. Wybierz całe warstwy albo pojedyncze obiekty, a następnie Zastosuj i Zapisz zadania. Zadanie używa jednego materiału. Różne materiały z zaznaczonych warstw tworzą osobne zadania. Materiał jest ustawieniem warstwy.
 
-Wybierz materiał i sprawdź ustawienia narzędzia każdego obiektu. Przetestuj je na małym kawałku rzeczywistego materiału.
+Sprawdź granice ruchu, podgląd i ustawienia narzędzia na małej próbce materiału. W Cięciu wybierz zadanie i potwierdź zamontowany materiał, narzędzie oraz wyrównanie zgodnie z komunikatami. Po przerwaniu pracy na FilmCut wybierz Przywróć ploter do pracy i wykonaj kontrole przed ponownym startem.
 
-Ustaw liczbę kopii, orientację, marginesy i nacięcia do wybierania we wspólnym układzie produkcji.
-
-Sprawdź geometrię i obwiednię ruchów. Przegląd zadania zachowuje wszystkie kontrole gotowości i rejestracji.
-
-Przejrzyj zadanie, zmieniaj narzędzia zgodnie z komunikatami i uruchom je jawnie. Dalej nigdy nie rozpoczyna ruchu.
-
-W krótkim oknie przewiń formularz do przycisków. Wpisywanie na klawiaturze zachowuje ten sam szkic.
-
-Przykład w pomocy: Prowadzony
-
-### Podgląd produkcji
-
-Projekt pozostaje bez zmian, dopóki nie wybierzesz Zastosuj układ do projektu.
-
-Sprawdź drobne szczegóły, odległość od krawędzi i ustawienia narzędzi na próbce.
-
-Otwórz Szczegóły, aby uzyskać dodatkowe wskazówki. Pomoc zawiera pełne lekcje i edytowalne przykłady.
-
-Przykład w pomocy: Podgląd produkcji
+Przykład w pomocy: Układ produkcji
 
 ## 12 Warstwy materiały i zadania
 
@@ -416,7 +410,7 @@ Wstaw do drukowania zachowuje kolory i przezroczystość obrazu. Użyj opcji Obr
 
 Znaczniki montażowe to pomocnicze kwadraty cięcia, a nie optyczne znaczniki Print & Cut. Każda zmiana materiału wymaga potwierdzenia.
 
-Potwierdź lustrzaną orientację HTV.
+HTV automatycznie odbija zadanie. Wybierz je w Cięciu, aby obejrzeć końcową orientację i znaczniki montażowe.
 
 Kolejność montażu i cięcia są osobne. Użyj zapisanej odwrotnej transformacji arkusza, aby wyrównać warstwy.
 
@@ -424,9 +418,9 @@ Nowe warstwy otrzymują bieżący materiał. Materiał warstwy zmienisz w Edytuj
 
 Nowe projekty otrzymują bieżący materiał na warstwie Default. Brakujący materiał przypisz w Edytuj warstwę przed sprawdzeniem zadania.
 
-Zadania dziedziczą materiał swoich warstw. Materiał zmienisz w Edytuj warstwę.
+Otwórz listę przy zadaniu, aby przypisać całe warstwy albo pojedyncze obiekty. Wybierz Zastosuj i Zapisz zadania. Zadanie dziedziczy jeden materiał z warstw. Różne materiały tworzą osobne zadania.
 
-Przygotowanie pokazuje zwarte ustawienia materiału, maty i plotera. Rozwiń Materiał lub Matę do cięcia, aby zobaczyć więcej ustawień. Otwórz bezpośrednio Podgląd produkcji, aby ustawić układ, zadania lub skorzystać z przewodnika.
+W Projektowaniu dotknij ikony Układ produkcji obok rozmiaru maty. W Przygotowaniu otwórz Przygotuj zadania. Rozwiń Materiał lub Matę do cięcia, aby wyświetlić ich ustawienia.
 
 Zapisz ustawienia i sprawdź zadania w Przygotowaniu. W Cięciu wybierz zadanie produkcyjne i naciśnij Rozpocznij cięcie, a następnie potwierdź materiał, narzędzie oraz ustawienie maty.
 
@@ -443,8 +437,6 @@ Otwarcie właściwości zaznaczonego obiektu zachowuje bieżące zaznaczenie. Na
 Zwarty panel Warstwy pokazuje materiał po liczbie obiektów. Długie nazwy warstw i obiektów kończą się wielokropkiem; otwórz właściwości, aby przeczytać pełną nazwę. Przyciski zaznaczania i właściwości są obok każdego obiektu.
 
 Kolor projektu, materiał i zadanie produkcyjne są niezależne. Kilka warstw projektu może należeć do jednego zadania, a ten sam materiał można wykorzystać w osobnych zadaniach.
-
-Otwórz Szczegóły, aby uzyskać dodatkowe wskazówki. Pomoc zawiera pełne lekcje i edytowalne przykłady.
 
 W krótkim oknie przewiń formularz do przycisków. Wpisywanie na klawiaturze zachowuje ten sam szkic.
 
@@ -534,7 +526,7 @@ Sprawdź zadania w Przygotowaniu. W Cięciu wybierz zadanie, aby zobaczyć jego 
 
 O aplikacji pokazuje bieżący plan Free, Basic lub Pro. Informacja aktualizuje się, gdy aplikacja otrzyma zmianę zakupu lub subskrypcji.
 
-W Połączeniu z ploterem wybierz producenta, model i połączenie, a następnie urządzenie i Połącz. Listy urządzeń odświeżają się automatycznie, gdy ploter jest rozłączony, a aplikacja widoczna; Odśwież urządzenia rozpoczyna nowe wyszukiwanie. Udziel dostępu do Bluetooth, gdy pojawi się prośba. Dla USB wybierz Połącz i zezwól na dostęp w Androidzie; łączenie będzie kontynuowane automatycznie. Ustawienia protokołu i opcje połączenia FilmCut są zgrupowane poniżej. Rozłącz ploter przed jego zmianą. Połączono oznacza nawiązanie łącza, a nie zakończenie ruchu. Automatyczne łączenie działa dla FilmCut i Bluetooth VEVOR Smart; nigdy nie wznawia zadania.
+W Połączeniu z ploterem wybierz producenta, model i połączenie, a następnie urządzenie i Połącz. Listy urządzeń odświeżają się automatycznie, gdy ploter jest rozłączony, a aplikacja widoczna; Odśwież urządzenia rozpoczyna nowe wyszukiwanie. Udziel dostępu do Bluetooth, gdy pojawi się prośba. Dla USB wybierz Połącz i zezwól na dostęp w Androidzie; łączenie będzie kontynuowane automatycznie. Ustawienia protokołu i opcje połączenia FilmCut są zgrupowane poniżej. Rozłącz ploter przed jego zmianą. Połączono oznacza nawiązanie łącza, a nie zakończenie ruchu. Automatyczne łączenie używa ostatniego poprawnego połączenia dla wybranego plotera. USB wymaga zgody Androida i jednoznacznego rozpoznania urządzenia. Polecenie Rozłącz wstrzymuje ponawianie prób. Uruchomienie zadania wymaga odrębnego potwierdzenia.
 
 G-code zadania FilmCut dotyczy tylko FilmCut. Zapisany nagłówek i stopka pozostają dostępne po powrocie do FilmCut; inne plotery ich nie wysyłają.
 
@@ -570,13 +562,13 @@ Narysuj prostokąt pisakiem, zmierz X i Y między środkami linii, a następnie 
 
 Narysuj krzyżyk pisakiem w uchwycie tnącym. Bez przesuwania arkusza ani zmiany początku układu podnieś pisak i przesuń wskaźnik laserowy na środek krzyżyka. Po ruchu potwierdź bezruch. Zapisane przesunięcie wskaźnika jest używane wyłącznie przy ręcznym wyrównaniu laserem; zwykłe cięcia nie są przesuwane.
 
-W Połączeniu z ploterem wybierz producenta, model i połączenie, a następnie urządzenie i Połącz. Listy urządzeń odświeżają się automatycznie, gdy ploter jest rozłączony, a aplikacja widoczna; Odśwież urządzenia rozpoczyna nowe wyszukiwanie. Udziel dostępu do Bluetooth, gdy pojawi się prośba. Dla USB wybierz Połącz i zezwól na dostęp w Androidzie; łączenie będzie kontynuowane automatycznie. Ustawienia protokołu i opcje połączenia FilmCut są zgrupowane poniżej. Rozłącz ploter przed jego zmianą. Połączono oznacza nawiązanie łącza, a nie zakończenie ruchu. Automatyczne łączenie działa dla FilmCut i Bluetooth VEVOR Smart; nigdy nie wznawia zadania.
+W Połączeniu z ploterem wybierz producenta, model i połączenie, a następnie urządzenie i Połącz. Listy urządzeń odświeżają się automatycznie, gdy ploter jest rozłączony, a aplikacja widoczna; Odśwież urządzenia rozpoczyna nowe wyszukiwanie. Udziel dostępu do Bluetooth, gdy pojawi się prośba. Dla USB wybierz Połącz i zezwól na dostęp w Androidzie; łączenie będzie kontynuowane automatycznie. Ustawienia protokołu i opcje połączenia FilmCut są zgrupowane poniżej. Rozłącz ploter przed jego zmianą. Połączono oznacza nawiązanie łącza, a nie zakończenie ruchu. Automatyczne łączenie używa ostatniego poprawnego połączenia dla wybranego plotera. USB wymaga zgody Androida i jednoznacznego rozpoznania urządzenia. Polecenie Rozłącz wstrzymuje ponawianie prób. Uruchomienie zadania wymaga odrębnego potwierdzenia.
 
 Interfejs drukarki USB obsługuje jednokierunkowe i dwukierunkowe połączenia surowe. Połączenie jednokierunkowe wyłącza XON/XOFF i odpytywanie bufora. Jeśli urządzenie udostępnia kilka interfejsów, wybierz ten opisany w dokumentacji plotera. Dopasuj język poleceń; wykrycie USB nie rozpoznaje HPGL ani DMPL. IEEE 1284.4 jest niedostępne; interfejsy USB producenta są ograniczone do jawnie obsługiwanych urządzeń GCC. Dla adapterów szeregowych użyj USB–serial.
 
 Po połączeniu przez interfejs drukarki USB otwórz Informacje o urządzeniu USB, aby odczytać zgłoszony produkt, producenta, model i języki poleceń. Opcjonalne zapytanie IEEE 1284 Device ID może być niedostępne; połączenie nadal działa. Te dane nie identyfikują jednoznacznie egzemplarza ani nie potwierdzają języka plotera. Samodzielnie wybierz model i język.
 
-Dla CE LITE-50 wybierz jego profil Graphtec i połączenie USB. Na ploterze wybierz HPGL i początek LOWER LEFT. Pozostaw osie profilu: X do przodu, Y w prawo. Transmisja USB korzysta ze zgłaszanego przez ploter wolnego miejsca w buforze. Siłę i prędkość ustaw na panelu plotera. Obszar roboczy 498 mm obejmuje maksymalną szerokość cięcia; dostosuj długość do załadowanego materiału, maksymalnie 3000 mm.
+Dla CE LITE-50 wybierz profil Graphtec i USB. Ustaw GP-GL na ploterze i dopasuj jego krok do aplikacji. Nowe połączenia zaczynają od 0,100 mm. Zachowaj osie X do przodu i Y w prawo. Dopasuj matę do użytecznego obszaru załadowanego materiału. Gdy są włączone ustawienia aplikacji, określ prędkość, przyspieszenie i siłę w narzędziu lub Właściwościach obiektu oraz ustaw priorytet PROGRAM na ploterze. Jeśli profil oferuje zapisane warunki panelu, sprawdź narzędzie przypisane do wybranego warunku.
 
 Na CE LITE-50 zaznacz Wróć do punktu zerowego po cięciu w pierwszym oknie uruchamiania. Po ostatnim etapie ploter uniesie narzędzie i wróci do punktu zerowego zadania. Zanim potwierdzisz zakończenie, poczekaj na koniec tego ruchu.
 
@@ -610,7 +602,7 @@ Przykład w pomocy: Plotery HPGL / DMPL
 
 ### Pierwsze zadanie Silhouette Craft Robo
 
-W Połączeniu z ploterem wybierz producenta, model i połączenie, a następnie urządzenie i Połącz. Listy urządzeń odświeżają się automatycznie, gdy ploter jest rozłączony, a aplikacja widoczna; Odśwież urządzenia rozpoczyna nowe wyszukiwanie. Udziel dostępu do Bluetooth, gdy pojawi się prośba. Dla USB wybierz Połącz i zezwól na dostęp w Androidzie; łączenie będzie kontynuowane automatycznie. Ustawienia protokołu i opcje połączenia FilmCut są zgrupowane poniżej. Rozłącz ploter przed jego zmianą. Połączono oznacza nawiązanie łącza, a nie zakończenie ruchu. Automatyczne łączenie działa dla FilmCut i Bluetooth VEVOR Smart; nigdy nie wznawia zadania.
+W Połączeniu z ploterem wybierz producenta, model i połączenie, a następnie urządzenie i Połącz. Listy urządzeń odświeżają się automatycznie, gdy ploter jest rozłączony, a aplikacja widoczna; Odśwież urządzenia rozpoczyna nowe wyszukiwanie. Udziel dostępu do Bluetooth, gdy pojawi się prośba. Dla USB wybierz Połącz i zezwól na dostęp w Androidzie; łączenie będzie kontynuowane automatycznie. Ustawienia protokołu i opcje połączenia FilmCut są zgrupowane poniżej. Rozłącz ploter przed jego zmianą. Połączono oznacza nawiązanie łącza, a nie zakończenie ruchu. Automatyczne łączenie używa ostatniego poprawnego połączenia dla wybranego plotera. USB wymaga zgody Androida i jednoznacznego rozpoznania urządzenia. Polecenie Rozłącz wstrzymuje ponawianie prób. Uruchomienie zadania wymaga odrębnego potwierdzenia.
 
 Sterowanie maszyną używa tych samych strzałek dla wszystkich ploterów. Wybierz odległość przesunięcia: 0,1, 1, 5, 10, 50 lub 100 mm albo zapisaną wartość. Opcje odległości pozostają w jednym wierszu. Potwierdź pierwszą czynność ręczną, potem przesuwaj lub podnoś i opuszczaj narzędzie bez powtarzania tego potwierdzenia. Bazowanie FilmCut i zmiana początku pracy zawsze wymagają osobnego potwierdzenia. FilmCut używa nacisku PWM, VEVOR Smart gramów, Silhouette własnej skali siły, a plotery HPGL/DMPL ustawień panelu. W VEVOR Smart 1–4 początkowy nacisk w sterowaniu ręcznym wynosi 250 g i można go zmieniać w zakresie 250–500 g. W VEVOR Smart funkcja Narzędzie w górę zleca ruch karetki o 0,025 mm w lewo i o tyle samo w prawo. Zapewnij wolne miejsce po obu stronach karetki. W modelach VEVOR poza Smart przyciski narzędzia zlecają mały ruch karetki i powrót. Po opuszczeniu narzędzie może wrócić do góry podczas postoju; kolejne przesunięcia używają wybranego stanu narzędzia. Po ruchu z panelu tego plotera połącz go ponownie przed użyciem sterowania w aplikacji. Kolejne przesunięcia zachowują stan narzędzia. FilmCut i Silhouette czekają na gotowość kontrolera; VEVOR Smart i HPGL/DMPL wymagają potwierdzenia zatrzymania przy zamykaniu sterowania ręcznego. Po zatrzymaniu lub błędzie sprawdź ploter przed kontynuacją. Zatrzymanie wysyłania nie zatrzymuje ruchów HPGL/DMPL zapisanych w buforze. Załaduj materiał przy użyciu panelu plotera.
 
@@ -658,7 +650,7 @@ Smart4 może korzystać z Bluetooth SPP lub USB przez OTG. USB to osobne połąc
 
 W Cięciu otwórz Ustawienia zaawansowane, aby znaleźć Użyj nacisku i prędkości z aplikacji oraz Wysuń.
 
-W Połączeniu z ploterem wybierz producenta, model i połączenie, a następnie urządzenie i Połącz. Listy urządzeń odświeżają się automatycznie, gdy ploter jest rozłączony, a aplikacja widoczna; Odśwież urządzenia rozpoczyna nowe wyszukiwanie. Udziel dostępu do Bluetooth, gdy pojawi się prośba. Dla USB wybierz Połącz i zezwól na dostęp w Androidzie; łączenie będzie kontynuowane automatycznie. Ustawienia protokołu i opcje połączenia FilmCut są zgrupowane poniżej. Rozłącz ploter przed jego zmianą. Połączono oznacza nawiązanie łącza, a nie zakończenie ruchu. Automatyczne łączenie działa dla FilmCut i Bluetooth VEVOR Smart; nigdy nie wznawia zadania.
+W Połączeniu z ploterem wybierz producenta, model i połączenie, a następnie urządzenie i Połącz. Listy urządzeń odświeżają się automatycznie, gdy ploter jest rozłączony, a aplikacja widoczna; Odśwież urządzenia rozpoczyna nowe wyszukiwanie. Udziel dostępu do Bluetooth, gdy pojawi się prośba. Dla USB wybierz Połącz i zezwól na dostęp w Androidzie; łączenie będzie kontynuowane automatycznie. Ustawienia protokołu i opcje połączenia FilmCut są zgrupowane poniżej. Rozłącz ploter przed jego zmianą. Połączono oznacza nawiązanie łącza, a nie zakończenie ruchu. Automatyczne łączenie używa ostatniego poprawnego połączenia dla wybranego plotera. USB wymaga zgody Androida i jednoznacznego rozpoznania urządzenia. Polecenie Rozłącz wstrzymuje ponawianie prób. Uruchomienie zadania wymaga odrębnego potwierdzenia.
 
 Sterowanie maszyną używa tych samych strzałek dla wszystkich ploterów. Wybierz odległość przesunięcia: 0,1, 1, 5, 10, 50 lub 100 mm albo zapisaną wartość. Opcje odległości pozostają w jednym wierszu. Potwierdź pierwszą czynność ręczną, potem przesuwaj lub podnoś i opuszczaj narzędzie bez powtarzania tego potwierdzenia. Bazowanie FilmCut i zmiana początku pracy zawsze wymagają osobnego potwierdzenia. FilmCut używa nacisku PWM, VEVOR Smart gramów, Silhouette własnej skali siły, a plotery HPGL/DMPL ustawień panelu. W VEVOR Smart 1–4 początkowy nacisk w sterowaniu ręcznym wynosi 250 g i można go zmieniać w zakresie 250–500 g. W VEVOR Smart funkcja Narzędzie w górę zleca ruch karetki o 0,025 mm w lewo i o tyle samo w prawo. Zapewnij wolne miejsce po obu stronach karetki. W modelach VEVOR poza Smart przyciski narzędzia zlecają mały ruch karetki i powrót. Po opuszczeniu narzędzie może wrócić do góry podczas postoju; kolejne przesunięcia używają wybranego stanu narzędzia. Po ruchu z panelu tego plotera połącz go ponownie przed użyciem sterowania w aplikacji. Kolejne przesunięcia zachowują stan narzędzia. FilmCut i Silhouette czekają na gotowość kontrolera; VEVOR Smart i HPGL/DMPL wymagają potwierdzenia zatrzymania przy zamykaniu sterowania ręcznego. Po zatrzymaniu lub błędzie sprawdź ploter przed kontynuacją. Zatrzymanie wysyłania nie zatrzymuje ruchów HPGL/DMPL zapisanych w buforze. Załaduj materiał przy użyciu panelu plotera.
 

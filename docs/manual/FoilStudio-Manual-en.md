@@ -1,8 +1,8 @@
 # Foil Studio user manual
 
-Android 0.1.150 (171)  ·  22 November 2026
+Android 0.1.160 (202)  ·  29 November 2026
 
-Use this manual to take a project from editable artwork to cutting, pen drawing, passive engraving or scoring. It covers Foil Studio for Android 0.1.150 (171), including object settings, production layouts, Print & Cut and the current plotter connection workflows.
+Use this manual to take a project from editable artwork to cutting, pen drawing, passive engraving or scoring. It covers Foil Studio for Android 0.1.160 (202), including object settings, production layouts, Print & Cut and the current plotter connection workflows.
 
 ## 01 Your first project
 
@@ -222,9 +222,21 @@ Two fingers cancel an unfinished shape and pan or zoom the view. To cancel drawi
 
 Example in Help: Three shapes and a reference
 
+### Precision sketch and keyboard
+
+Open Shape tools in Design and choose Precision sketch. Tap to start or enter X and Y. In Exact dimensions, enter a line length and direction or an arc radius and sweep, then choose Add segment. Use Edit precision sketch to join endpoints, set corner angles and add fillets. Close the path before reviewing an outline for cutting.
+
+Use Spline to draw through points. In Edit points, move Bézier handles and use Smooth join to align tangents. When resizing, set a scale anchor to hold one point in place. Keep proportions when scaling circular arcs.
+
+With a physical keyboard, tap the mat first. Ctrl+Z undoes, Ctrl+D duplicates and the arrow keys move the selection by 1 mm. Add Shift for 10 mm. Alt+1, Alt+2 and Alt+3 open Design, Prepare and Cut. F1 opens the Keyboard shortcuts lesson.
+
 ## 08 Text layouts and wizards
 
 ### Edit text
+
+Choose Text under Add. Arc bends the text upward or downward. Straighten text returns the arc to 0°. Width (%) previews the width relative to the font. Open Edit text to change the saved arc or width.
+
+Choose Import font for a TTF or OTF file. Saved fonts appear under My fonts. Projects keep their outlines. To edit the text on another device, import the same font file or select a replacement.
 
 Choose one parametric text object.
 
@@ -236,13 +248,13 @@ Select one text object and choose Edit text. Capital height, width, cluster spac
 
 Apply creates one undo step. Cancel preserves the original text, tool and contours.
 
-Open Details for extra guidance. Help contains full lessons and editable examples.
-
 In a short window, scroll the form to reach its actions. Keyboard entry keeps the same draft.
 
 Example in Help: Edit text
 
 ### Arrange and repeat
+
+Open Align and distribute from Edit. The operation menu covers alignment, equal spacing, repeating on a grid, arranging in rows and auto-packing. The mat is the default reference. For equal gaps, choose the mat width or height, the current selection or a fixed gap. Select the target icon to centre both axes. Inspect the preview before choosing Apply.
 
 Select artwork, then use the Align icon beside Undo and Redo. The action bar stays within the canvas width and wraps when space is limited.
 
@@ -296,6 +308,8 @@ Example in Help: A gift with a window
 
 ### Keep your own copy
 
+In Add, Import drawing opens Artwork library. Choose a saved drawing or open Import from phone to select a file. Before adding editable paths, use Import cleanup to select Reduce nodes, Smooth curves or Prepare for plotter. All three start off. Compare Before and After when cleanup is selected. Undo removes the entire import.
+
 Editable drawing import keeps supported solid colors, source layers and original contours. Review the assignments in Layers and prepare the jobs before cutting.
 
 PDF, EPS, compatible AI and CDR offer editable paths when the whole selected page can be preserved. Unsupported text, images, clipping, gradients or effects keep Render for printing available. Stroke width is not a cutting offset.
@@ -342,7 +356,7 @@ Example in Help: A little thank you
 
 Prepare smoother cutting paths while keeping the original artwork.
 
-In Prepare, tap the wand beside Production preview. In Design, open Edit and choose Prepare for plotter. Choose the selection or included artwork, set the maximum deviation and compare Before with After. Recover circular arcs replaces dense circular outlines with arcs. Simplify straight sections removes redundant points while keeping corners and endpoints.
+Select artwork in Design and choose Prepare for plotter from Edit or the object's long-press menu. Compare Before and After on the mat, choose a tolerance and use the compass and polyline icons to control arc recovery and straight-section simplification. Presets range from 0.005 to 1 mm. Apply saves the preparation settings for future cuts.
 
 The deviation bound compares prepared paths with the original artwork. Plotter approximation and coordinate rounding add their own error. Nearby details and holes are protected; uncertain contours stay unchanged. Open paths stay open, and duplicate contours are retained. Images, guides and calibration samples are skipped.
 
@@ -352,7 +366,7 @@ For camera tracing, use even light, a contrasting background and face the design
 
 Tracing shows progress while preparing the preview. You can cancel or change the threshold; only the newest preview can be inserted.
 
-Trace starts with smoothing enabled at 300%. Change Smoothing strength or turn Smooth outlines off; the preview updates before insertion. Compare Image with paths and check small details. Smooth curves in Edit also keeps the assigned tool, force and speed.
+Choose Trace instead in image import. In Vectorize image, switch between the original image, the image with paths and the vector paths. Pinch to inspect detail. Open Trace detail for pixel smoothing, speck removal and resolution. Import cleanup options work on the resulting paths. Check the outline and any holes before choosing Create vector.
 
 Image tracing smooths pixel stair-steps into cutting paths while retaining corners, holes and separate shapes. Review the traced preview before inserting; use print-only import to keep the image appearance. Large photos are resized automatically to fit the project.
 
@@ -364,41 +378,21 @@ Curve approximation in Application settings controls new circles, ellipses and B
 
 Add → Bézier curve creates a curve from control points. Keep a copy before simplifying or smoothing a complex shape.
 
-Open Details for extra guidance. Help contains full lessons and editable examples.
-
 Example in Help: Bloom
 
 ## 11 Prepare and preview production
 
-### Guided
+In Design, tap Production layout beside Mat size. In Prepare, open Prepare jobs. Expand Material or Cutting mat for their settings.
 
-Draw a rectangle with a pen, measure X and Y between line centres, then enter both measurements. Keep controller scaling at 100%. Use the previous correction only if it was used for this test. New correction = test correction × requested / measured.
+### Production layout
 
-Prepare uses compact material, cutting mat and plotter controls. Expand Material or Cutting mat for more settings. Open Production preview directly for layout, jobs and guided preparation.
+Set total copies, orientation, margins and weeding. The preview reserves room for weeding frames and any assembly marks. Apply saves the production settings. Choose Apply layout to design to place the artwork on the mat. Undo in Design reverses the placement. Choose Reset layout followed by Apply to save the default settings.
 
-Choose the artwork to prepare. Your design remains editable.
+Open Prepare jobs to check artwork assignments and assembly marks. The checklist on a job opens Assign objects. Select entire layers or individual objects and choose Apply, then Save jobs. A job uses one material. If a selection contains several materials, the app splits it into jobs by material. The layer determines the material.
 
-Select a material and check each object’s tool settings. Test the setup on a small piece of the actual stock.
+Check the motion bounds, preview and tool settings on a small piece of stock. In Cut, select the job and confirm the installed material, tool and alignment when requested. For FilmCut, use Recover plotter after an interruption and complete the checks before starting again.
 
-Set total copies, orientation, margins and weed cuts in the shared production layout.
-
-Check geometry and motion bounds. Review job retains all existing readiness and registration checks.
-
-Review the job, change tools when prompted and start explicitly. Next never starts movement.
-
-In a short window, scroll the form to reach its actions. Keyboard entry keeps the same draft.
-
-Example in Help: Guided
-
-### Production preview
-
-Design remains unchanged until you choose Apply layout to design.
-
-Check small details, edge clearance and tool settings on a test piece.
-
-Open Details for extra guidance. Help contains full lessons and editable examples.
-
-Example in Help: Production preview
+Example in Help: Production layout
 
 ## 12 Layers materials and jobs
 
@@ -416,7 +410,7 @@ Insert for printing preserves image colors and transparency. Use Trace instead t
 
 Assembly marks are auxiliary cut squares, not optical Print & Cut marks. Each material change requires confirmation.
 
-Confirm the mirrored HTV orientation.
+HTV mirrors the job automatically. Select the job in Cut to inspect its final orientation and assembly marks.
 
 Assembly order and cut order are separate. Use the saved inverse sheet translation to align the layers.
 
@@ -424,9 +418,9 @@ New layers start with the current material. Change a layer material in Edit laye
 
 New projects start with the current material on the Default layer. Assign any missing material in Edit layer before reviewing the job.
 
-Jobs inherit material from their layers. Change the material in Edit layer.
+Tap the checklist on a job to assign whole layers or individual objects. Use Apply and Save jobs. A job uses one material, inherited from its layers. A mixed-material selection is split into separate jobs.
 
-Prepare uses compact material, cutting mat and plotter controls. Expand Material or Cutting mat for more settings. Open Production preview directly for layout, jobs and guided preparation.
+In Design, tap Production layout beside Mat size. In Prepare, open Prepare jobs. Expand Material or Cutting mat for their settings.
 
 Save settings and review jobs in Prepare. In Cut, choose a production job and press Start cutting, then confirm the material, tool and mat alignment.
 
@@ -443,8 +437,6 @@ Opening properties from a selected object keeps the current selection. Tool in s
 The compact Layers tree shows the material after the object count. Long layer and object names end with an ellipsis; open their properties to read the full name. Selection and properties controls sit beside each object.
 
 Artwork color, material and production job are independent. Several design layers can share a job, and the same material can be used in separate jobs.
-
-Open Details for extra guidance. Help contains full lessons and editable examples.
 
 In a short window, scroll the form to reach its actions. Keyboard entry keeps the same draft.
 
@@ -534,7 +526,7 @@ Review jobs in Prepare. Choose a job in Cut to preview its artwork and assembly 
 
 About application shows the current Free, Basic or Pro plan. This updates when the app receives a purchase or subscription change.
 
-In Plotter connection, choose vendor, model and connection, then select a device and Connect. Device lists refresh automatically while disconnected and the app is visible; Refresh devices starts another search. Grant Bluetooth access when requested. For USB, choose Connect and allow Android access; the connection continues automatically. Protocol settings and FilmCut connection options are grouped below. Disconnect before changing the plotter. Connected confirms the link, not completed movement. Auto-connect is available for FilmCut and VEVOR Smart Bluetooth and never resumes a job.
+In Plotter connection, choose vendor, model and connection, then select a device and Connect. Device lists refresh automatically while disconnected and the app is visible; Refresh devices starts another search. Grant Bluetooth access when requested. For USB, choose Connect and allow Android access; the connection continues automatically. Protocol settings and FilmCut connection options are grouped below. Disconnect before changing the plotter. Connected confirms the link, not completed movement. Auto-connect uses the last successful connection for the selected plotter. USB requires Android permission and a uniquely identified device. Disconnect pauses retries. A job requires an explicit start.
 
 FilmCut job G-code applies only to FilmCut. Saved Header and Footer commands remain available when you switch back; other plotters do not send them.
 
@@ -570,13 +562,13 @@ Draw a rectangle with a pen, measure X and Y between line centres, then enter bo
 
 Use a pen in the cutting holder to draw the cross. Without moving the sheet or changing the origin, raise the pen and move the laser pointer to the cross centre. Confirm standstill after moving. The saved pointer offset is used only for manual laser alignment; ordinary cuts are not shifted.
 
-In Plotter connection, choose vendor, model and connection, then select a device and Connect. Device lists refresh automatically while disconnected and the app is visible; Refresh devices starts another search. Grant Bluetooth access when requested. For USB, choose Connect and allow Android access; the connection continues automatically. Protocol settings and FilmCut connection options are grouped below. Disconnect before changing the plotter. Connected confirms the link, not completed movement. Auto-connect is available for FilmCut and VEVOR Smart Bluetooth and never resumes a job.
+In Plotter connection, choose vendor, model and connection, then select a device and Connect. Device lists refresh automatically while disconnected and the app is visible; Refresh devices starts another search. Grant Bluetooth access when requested. For USB, choose Connect and allow Android access; the connection continues automatically. Protocol settings and FilmCut connection options are grouped below. Disconnect before changing the plotter. Connected confirms the link, not completed movement. Auto-connect uses the last successful connection for the selected plotter. USB requires Android permission and a uniquely identified device. Disconnect pauses retries. A job requires an explicit start.
 
 USB printer interface supports one-way and two-way raw connections. One-way connections disable XON/XOFF and buffer queries. If a device offers several interfaces, select the one documented for the plotter. Match its language; USB detection does not identify HPGL or DMPL. IEEE 1284.4 is unavailable; vendor-specific USB is limited to explicitly supported GCC devices. Use USB–serial for serial adapters.
 
 After connecting through a USB printer interface, open USB device information to read the reported product, manufacturer, model and command languages. The optional IEEE 1284 Device ID query may be unavailable; the connection still works. These details do not uniquely identify a unit or verify its plotter language. Choose the model and language yourself.
 
-For CE LITE-50, choose its Graphtec profile and USB connection. Select HPGL and LOWER LEFT origin on the plotter. Keep the profile axes: X forward, Y right. USB transfer follows the free buffer space reported by the plotter. Set force and speed on its panel. Work area 498 mm covers the maximum cutting width; resize its length to match the loaded material, up to 3000 mm.
+For CE LITE-50, choose the Graphtec profile and USB. Set the plotter to GP-GL and match its step to the app. New connections default to 0.100 mm. Keep X forward and Y right. Match the design mat to the usable area of the loaded stock. With app settings enabled, set speed, acceleration and force in the tool record or Object properties and set condition priority to PROGRAM on the plotter. On profiles with saved panel conditions, check the tool assigned to the chosen condition.
 
 On CE LITE-50, select Return to plot origin after cutting in the first start dialog. After the last tool stage, the plotter lifts the tool and moves to the job’s starting origin. Wait until this move ends before confirming completion.
 
@@ -610,7 +602,7 @@ Example in Help: HPGL / DMPL plotters
 
 ### Silhouette Craft Robo first job
 
-In Plotter connection, choose vendor, model and connection, then select a device and Connect. Device lists refresh automatically while disconnected and the app is visible; Refresh devices starts another search. Grant Bluetooth access when requested. For USB, choose Connect and allow Android access; the connection continues automatically. Protocol settings and FilmCut connection options are grouped below. Disconnect before changing the plotter. Connected confirms the link, not completed movement. Auto-connect is available for FilmCut and VEVOR Smart Bluetooth and never resumes a job.
+In Plotter connection, choose vendor, model and connection, then select a device and Connect. Device lists refresh automatically while disconnected and the app is visible; Refresh devices starts another search. Grant Bluetooth access when requested. For USB, choose Connect and allow Android access; the connection continues automatically. Protocol settings and FilmCut connection options are grouped below. Disconnect before changing the plotter. Connected confirms the link, not completed movement. Auto-connect uses the last successful connection for the selected plotter. USB requires Android permission and a uniquely identified device. Disconnect pauses retries. A job requires an explicit start.
 
 Machine control uses the same arrow pad for all plotters. Choose a jog distance: 0.1, 1, 5, 10, 50 or 100 mm, or the saved distance. Distance options stay in one row. Confirm the first manual action, then jog or lift/lower the tool without repeating that confirmation. FilmCut homing and work-origin changes always require separate confirmation. FilmCut pressure uses PWM, VEVOR Smart uses grams, Silhouette uses its native force scale, and HPGL/DMPL plotters use their panel settings. Manual pressure for VEVOR Smart 1–4 starts at 250 g and is adjustable within 250–500 g. On VEVOR Smart, Tool up requests a 0.025 mm carriage step left and an equal step right. Keep clearance on both sides of the carriage. On VEVOR models other than Smart, tool buttons request a small carriage step and return. Tool down may lift again at rest; later jogs use the requested tool state. After moving this plotter from its panel, reconnect before using app controls. Later jogs retain the tool state. FilmCut and Silhouette wait for controller readiness; VEVOR Smart and HPGL/DMPL require standstill confirmation when leaving a manual session. After Stop or an error, check the plotter before continuing. Stop sending cannot stop buffered HPGL/DMPL motion. Load material using the plotter panel.
 
@@ -658,7 +650,7 @@ Smart4 can use Bluetooth SPP or USB with an OTG connection. USB is a separate ra
 
 In Cut, open Advanced settings for Use app force and speed and Unload mat.
 
-In Plotter connection, choose vendor, model and connection, then select a device and Connect. Device lists refresh automatically while disconnected and the app is visible; Refresh devices starts another search. Grant Bluetooth access when requested. For USB, choose Connect and allow Android access; the connection continues automatically. Protocol settings and FilmCut connection options are grouped below. Disconnect before changing the plotter. Connected confirms the link, not completed movement. Auto-connect is available for FilmCut and VEVOR Smart Bluetooth and never resumes a job.
+In Plotter connection, choose vendor, model and connection, then select a device and Connect. Device lists refresh automatically while disconnected and the app is visible; Refresh devices starts another search. Grant Bluetooth access when requested. For USB, choose Connect and allow Android access; the connection continues automatically. Protocol settings and FilmCut connection options are grouped below. Disconnect before changing the plotter. Connected confirms the link, not completed movement. Auto-connect uses the last successful connection for the selected plotter. USB requires Android permission and a uniquely identified device. Disconnect pauses retries. A job requires an explicit start.
 
 Machine control uses the same arrow pad for all plotters. Choose a jog distance: 0.1, 1, 5, 10, 50 or 100 mm, or the saved distance. Distance options stay in one row. Confirm the first manual action, then jog or lift/lower the tool without repeating that confirmation. FilmCut homing and work-origin changes always require separate confirmation. FilmCut pressure uses PWM, VEVOR Smart uses grams, Silhouette uses its native force scale, and HPGL/DMPL plotters use their panel settings. Manual pressure for VEVOR Smart 1–4 starts at 250 g and is adjustable within 250–500 g. On VEVOR Smart, Tool up requests a 0.025 mm carriage step left and an equal step right. Keep clearance on both sides of the carriage. On VEVOR models other than Smart, tool buttons request a small carriage step and return. Tool down may lift again at rest; later jogs use the requested tool state. After moving this plotter from its panel, reconnect before using app controls. Later jogs retain the tool state. FilmCut and Silhouette wait for controller readiness; VEVOR Smart and HPGL/DMPL require standstill confirmation when leaving a manual session. After Stop or an error, check the plotter before continuing. Stop sending cannot stop buffered HPGL/DMPL motion. Load material using the plotter panel.
 

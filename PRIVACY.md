@@ -1,6 +1,6 @@
 # Foil Studio privacy policy
 
-Effective 28 September 2026. Reviewed 29 November 2026 for Android version 0.1.160 and its Free, Basic and Pro access model. See the [version guide](docs/release-notes.md) for release status.
+Effective 28 September 2026. Reviewed 2 December 2026 for Android version 0.1.161 and its Free, Basic and Pro access model. See the [version guide](docs/release-notes.md) for release status.
 
 Publisher: **PAWEŁ RATAŃCZUK INTEGRATEIT**. Support and privacy contact: [pratanczuk@gmail.com](mailto:pratanczuk@gmail.com).
 
@@ -16,13 +16,13 @@ Named projects and reusable artwork can remain in the app's private local librar
 
 ## Plotter connections
 
-The app accesses device names/identifiers and connection endpoints including optional reported USB manufacturer, model and command-language information stored locally with connection settings, as needed to list, select, and communicate with supported Bluetooth or USB devices and TCP controllers. When you start a job or issue a machine command, it sends toolpaths derived from your artwork and machine-control commands to the controller you choose and receives status and error responses. Your chosen controller may process or retain these commands according to its firmware. These operations are not transfers to an application-operated analytics service.
+The app accesses device names/identifiers and connection endpoints including optional reported USB manufacturer, model and command-language information stored locally with connection settings, as needed to list, select, and communicate with supported Bluetooth and USB devices and local controllers that use TCP or HTTP. When you start a job or issue a machine command, it sends toolpaths derived from your artwork and machine-control commands to the controller you choose and receives status and error responses. Your chosen controller may process or retain these commands according to its firmware. These operations are not transfers to an application-operated analytics service.
 
 Demo mode uses only an in-memory virtual plotter; it does not connect to a device or transmit job commands over a network.
 
-Bluetooth access may require Android's Nearby devices permission. USB access requires permission for the selected device. Network permission enables TCP connections. Permission can be managed in Android settings, though disabling it may prevent the corresponding feature from working.
+Bluetooth access may require Android's Nearby devices permission. USB access requires permission for the selected device. Network permission enables local TCP and HTTP connections. Permission can be managed in Android settings, though disabling it may prevent the corresponding feature from working.
 
-TCP connections are not authenticated or encrypted. Use only a trusted local network. Do not embed personal or sensitive information in designs sent over this connection, and do not expose the controller port to the Internet.
+Raw TCP and the midTbot HTTP connection use plain, unauthenticated traffic. Use only a trusted local network. Do not embed personal or sensitive information in designs sent over this connection, and do not expose the controller port to the Internet.
 
 ## Purchases and external services
 

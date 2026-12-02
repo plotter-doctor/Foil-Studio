@@ -2,7 +2,7 @@
 
 ## 0.1.161
 
-Foil Studio **0.1.161 (216)** is the next release candidate. **0.1.160 (203)** remains the Google Play production version.
+Foil Studio **0.1.161 (216)** was submitted for Google Play production review. The release is set for a full rollout after approval. **0.1.160 (203)** is the version currently available on Google Play.
 
 [Four-language release details](releases/0.1.161.md) · [Manual downloads](manual/README.md) · [Reviewer guide](reviewer-guide.md)
 

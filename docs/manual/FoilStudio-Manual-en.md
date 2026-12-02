@@ -1,8 +1,8 @@
 # Foil Studio user manual
 
-Android 0.1.160 (203)  ·  29 November 2026
+Android 0.1.161 (216)  ·  2 December 2026
 
-Use this manual to take a project from editable artwork to cutting, pen drawing, passive engraving or scoring. It covers Foil Studio for Android 0.1.160 (203), including object settings, production layouts, Print & Cut and the current plotter connection workflows.
+Use this manual to take a project from editable artwork to cutting, pen drawing, passive engraving or scoring. It covers Foil Studio for Android 0.1.161 (216), including object settings, production layouts, Print & Cut and the current plotter connection workflows.
 
 ## 01 Your first project
 
@@ -229,6 +229,10 @@ Open Shape tools in Design and choose Precision sketch. Tap to start or enter X 
 Use Spline to draw through points. In Edit points, move Bézier handles and use Smooth join to align tangents. When resizing, set a scale anchor to hold one point in place. Keep proportions when scaling circular arcs.
 
 With a physical keyboard, tap the mat first. Ctrl+Z undoes, Ctrl+D duplicates and the arrow keys move the selection by 1 mm. Add Shift for 10 mm. Alt+1, Alt+2 and Alt+3 open Design, Prepare and Cut. F1 opens the Keyboard shortcuts lesson.
+
+### Editing and pen fills
+
+Select closed artwork and open Pen fill in Edit. Try Solid fill, Parallel lines or Crosshatch and review the strokes before applying. Assign a pen to the original outline if you want to draw it too. Round corner supports asymmetric settings, Split here divides an open path, and the Box Wizard offers more folding constructions.
 
 ## 08 Text layouts and wizards
 
@@ -545,6 +549,12 @@ Examples are learning designs, not calibrated material presets. Test a small scr
 Open Details for extra guidance. Help contains full lessons and editable examples.
 
 Example in Help: One more chapter
+
+### Roland CAMM-1 and DIY Plotters
+
+Under Connection, choose Roland and the exact CAMM-1 CM, CX or PNC model. All eleven PNC profiles support a USB–RS-232 adapter. Match the panel’s serial settings and select MODE2 where available. A PNC-1100 was observed running with a crossed RS-232 cable and MODE2. Enter the measured usable area for the PNC-1000, PNC-1100 and PNC-1800. Use the Roland panel to set cutting speed and force.
+
+For a midTbot ESP32, open DIY Plotters and select the installed Grbl_ESP32 or FluidNC firmware. Enter the measured drawing area and use the selected profile’s connection settings.
 
 ## 16 HPGL and DMPL setup and operation
 

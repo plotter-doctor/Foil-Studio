@@ -1,8 +1,8 @@
 # Foil Studio instrukcja obsługi
 
-Android 0.1.160 (203)  ·  29 listopada 2026
+Android 0.1.161 (216)  ·  2 grudnia 2026
 
-Ta instrukcja prowadzi od edytowalnego projektu do cięcia, rysowania pisakiem, grawerowania pasywnego i bigowania. Opisuje Foil Studio dla Androida 0.1.160 (203), w tym ustawienia obiektów, układy produkcyjne, Print & Cut oraz aktualne sposoby łączenia z ploterami.
+Ta instrukcja prowadzi od edytowalnego projektu do cięcia, rysowania pisakiem, grawerowania pasywnego i bigowania. Opisuje Foil Studio dla Androida 0.1.161 (216), w tym ustawienia obiektów, układy produkcyjne, Print & Cut oraz aktualne sposoby łączenia z ploterami.
 
 ## 01 Pierwszy projekt
 
@@ -229,6 +229,10 @@ W Projektowaniu otwórz Kształty i wybierz Szkic precyzyjny. Dotknij maty lub w
 Splajn prowadzi krzywą przez wskazane punkty. W Edycji punktów przesuń uchwyty Béziera i wyrównaj styczne opcją wygładzania połączenia. Przy zmianie rozmiaru ustaw kotwicę skali, aby utrzymać jeden punkt w miejscu. Przy skalowaniu łuków kołowych zachowaj proporcje.
 
 Przed użyciem fizycznej klawiatury dotknij maty. Ctrl+Z cofa, Ctrl+D powiela, a strzałki przesuwają zaznaczenie o 1 mm. Z klawiszem Shift krok wynosi 10 mm. Alt+1, Alt+2 i Alt+3 otwierają Projektowanie, Przygotowanie i Cięcie. F1 otwiera lekcję Skróty klawiaturowe.
+
+### Edycja i wypełnienia pisakiem
+
+Zaznacz zamknięty kształt i otwórz wypełnienie pisakiem w menu edycji. Sprawdź podgląd pełnego wypełnienia, równoległych linii lub kreskowania krzyżowego. Aby narysować także obrys, przypisz mu pisak. Zaokrąglanie narożników obsługuje ustawienia asymetryczne, otwartą ścieżkę można rozdzielić we wskazanym miejscu, a kreator pudełek oferuje więcej konstrukcji składanych.
 
 ## 08 Tekst układy i kreatory
 
@@ -545,6 +549,12 @@ Przykłady służą do nauki i nie są skalibrowanymi profilami materiału. Prze
 Otwórz Szczegóły, aby uzyskać dodatkowe wskazówki. Pomoc zawiera pełne lekcje i edytowalne przykłady.
 
 Przykład w pomocy: Jeszcze jeden rozdział
+
+### Roland CAMM-1 i DIY Plotters
+
+W ustawieniach połączenia wybierz Roland i dokładny model CAMM-1 z serii CM, CX lub PNC. Wszystkie jedenaście profili PNC obsługuje adapter USB–RS-232. Dopasuj ustawienia portu do ustawień plotera i wybierz MODE2, jeśli jest dostępny. Na PNC-1100 zadanie ruszyło przy połączeniu kablem krosowanym RS-232 i ustawieniu MODE2. Wpisz zmierzony obszar roboczy dla modeli PNC-1000, PNC-1100 i PNC-1800. Szybkość i nacisk ustaw na panelu plotera.
+
+Dla midTbot ESP32 otwórz DIY Plotters i wybierz zainstalowane oprogramowanie Grbl_ESP32 lub FluidNC. Wpisz zmierzony obszar rysowania i użyj ustawień połączenia wybranego profilu.
 
 ## 16 Konfiguracja i obsługa HPGL i DMPL
 

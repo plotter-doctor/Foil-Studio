@@ -1,8 +1,10 @@
 # Foil Studio setup and reviewer guide
 
-This guide describes Foil Studio 0.1.160 (203), available on Google Play. Google Play manages purchases and subscriptions.
+Google Play currently offers **0.1.160 (203)**. The documentation for **0.1.161 (216)** is available below. See the [version guide](release-notes.md) for rollout updates. Google Play manages purchases and subscriptions.
 
 ## English
+
+Under Connection, choose Roland and the exact CAMM-1 CM, CX or PNC model. All eleven PNC profiles support a USB–RS-232 adapter. Match the panel’s serial settings and select MODE2 where available. A PNC-1100 was observed running with a crossed RS-232 cable and MODE2. Enter the measured usable area for the PNC-1000, PNC-1100 and PNC-1800. Use the Roland panel to set cutting speed and force. For a midTbot ESP32, open DIY Plotters and select the installed Grbl_ESP32 or FluidNC firmware. Enter the measured drawing area and use the selected profile’s connection settings.
 
 1. Open **About application** to check the version and plan. Start in **Design** with a new project or an example from **Help & examples**.
 2. Try **Shape tools → Precision sketch** to draw a line or tangent arc with exact dimensions. Use **Add → Text** to preview arc text and font changes. For an editable drawing or traced image, use **Import cleanup** and review the result before adding it. Press F1 on a physical keyboard to open the **Keyboard shortcuts** lesson.
@@ -15,6 +17,8 @@ Under Connection, choose the exact plotter model and a compatible connection. Fo
 
 ## Polski
 
+W ustawieniach połączenia wybierz Roland i dokładny model CAMM-1 z serii CM, CX lub PNC. Wszystkie jedenaście profili PNC obsługuje adapter USB–RS-232. Dopasuj ustawienia portu do ustawień plotera i wybierz MODE2, jeśli jest dostępny. Na PNC-1100 zadanie ruszyło przy połączeniu kablem krosowanym RS-232 i ustawieniu MODE2. Wpisz zmierzony obszar roboczy dla modeli PNC-1000, PNC-1100 i PNC-1800. Szybkość i nacisk ustaw na panelu plotera. Dla midTbot ESP32 otwórz DIY Plotters i wybierz zainstalowane oprogramowanie Grbl_ESP32 lub FluidNC. Wpisz zmierzony obszar rysowania i użyj ustawień połączenia wybranego profilu.
+
 1. Otwórz **O aplikacji**, aby sprawdzić wersję i plan. W **Projektowaniu** utwórz nowy projekt lub otwórz przykład w sekcji **Pomoc i przykłady**.
 2. Wybierz **Kształty → Szkic precyzyjny**, aby narysować odcinek lub łuk styczny o dokładnych wymiarach. W **Dodaj → Tekst** obejrzyj podgląd tekstu na łuku i zmień font. Przy imporcie edytowalnego rysunku lub wektoryzacji obrazu wybierz opcję w sekcji **Obróbka ścieżek** i sprawdź wynik przed dodaniem. F1 na fizycznej klawiaturze otwiera lekcję **Skróty klawiaturowe**.
 3. W Projektowaniu otwórz **Układ produkcji** obok ikony **Rozmiar maty**. Sprawdź podgląd i wybierz **Zastosuj**, aby zapisać ustawienia produkcji. W **Przygotowaniu** wybierz materiał, matę i model. Otwórz **Przygotuj zadania**, przypisz warstwy lub obiekty i zapisz zadania.
@@ -26,6 +30,8 @@ W Połączeniu wybierz dokładny model i zgodny interfejs. W GCC Puma II sprawd�
 
 ## Deutsch
 
+Wähle unter Verbindung zuerst Roland und dann das genaue CAMM-1-Modell der Reihe CM, CX oder PNC. Alle elf PNC-Profile unterstützen USB-zu-RS-232-Adapter. Gleiche die seriellen Einstellungen mit dem Bedienfeld ab und wähle MODE2, wenn verfügbar. Auf einem PNC-1100 lief ein Auftrag mit gekreuztem RS-232-Kabel und MODE2. Gib für PNC-1000, PNC-1100 und PNC-1800 die gemessene Arbeitsfläche ein. Geschwindigkeit und Kraft stellst du am Bedienfeld ein. Wähle für den midTbot ESP32 unter DIY Plotters die installierte Firmware Grbl_ESP32 oder FluidNC. Gib die gemessene Zeichenfläche ein und nutze die Verbindungseinstellungen des gewählten Profils.
+
 1. Prüfe unter **Über die Anwendung** die Version und den Tarif. Beginne unter **Gestalten** mit einem neuen Projekt oder einem Beispiel aus **Hilfe und Beispiele**.
 2. Zeichne unter **Formwerkzeuge → Präzisionsskizze** eine Linie oder einen Tangentialbogen mit exakten Maßen. Unter **Hinzufügen → Text** kannst du gebogenen Text und Schriftänderungen in der Vorschau prüfen. Nutze beim Import bearbeitbarer Zeichnungen oder beim Nachzeichnen die **Importaufbereitung** und prüfe das Ergebnis vor dem Einfügen. F1 auf einer physischen Tastatur öffnet **Tastenkürzel**.
 3. Öffne unter Gestalten **Produktionslayout** neben **Mattengröße**. Prüfe die Vorschau und speichere die Produktionseinstellungen mit **Anwenden**. Wähle unter **Vorbereiten** Material, Schneidematte und Modell. Öffne **Aufträge vorbereiten**, weise Ebenen oder Objekte zu und speichere die Aufträge.
@@ -36,6 +42,8 @@ Free umfasst Gestaltung, Import, Bearbeitung und Vorschauen. Der einmalige Kauf 
 Wähle unter Verbindung das genaue Modell und einen kompatiblen Anschluss. Prüfe beim GCC Puma II die Richtung mit angehobenem Werkzeug. Der CE LITE-50 kann optional mit angehobenem Werkzeug zum vorbereiteten Ursprung zurückkehren. Schneiden warnt bei einer für das Profil zu breiten Matte. Unter Mehr kannst du einen optionalen Plotterbericht erstellen.
 
 ## Español
+
+En Conexión selecciona Roland y el modelo CAMM-1 exacto de las series CM, CX o PNC. Los once perfiles PNC admiten adaptadores USB a RS-232. Configura el puerto con los mismos valores que el panel y selecciona MODE2 cuando esté disponible. Se observó un trabajo en curso en un PNC-1100 con cable cruzado RS-232 y MODE2. Introduce el área útil medida en los modelos PNC-1000, PNC-1100 y PNC-1800. Ajusta la velocidad y la fuerza en el panel. Para midTbot ESP32 abre DIY Plotters y selecciona el firmware instalado, Grbl_ESP32 o FluidNC. Introduce el área de dibujo medida y usa los ajustes de conexión del perfil seleccionado.
 
 1. Consulta la versión y el plan vigente en **Acerca de la aplicación**. Empieza en **Diseñar** con un proyecto nuevo o un ejemplo de **Ayuda y ejemplos**.
 2. En **Herramientas de formas → Boceto de precisión**, dibuja una línea o un arco tangente con medidas exactas. En **Añadir → Texto**, previsualiza el texto en arco y los cambios de fuente. Para importar un dibujo editable o trazar una imagen, usa **Ajustar rutas al importar** y comprueba el resultado antes de añadirlo. F1 en un teclado físico abre **Atajos de teclado**.

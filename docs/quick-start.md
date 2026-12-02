@@ -1,8 +1,10 @@
 # Foil Studio quick start
 
-Foil Studio **0.1.160 (203)** has been available on Google Play since 29 November 2026. See the [version guide](release-notes.md), [English workflow guide](user-manual.md) and [full manuals in four languages](manual/README.md).
+Google Play currently offers **0.1.160 (203)**. The documentation for **0.1.161 (216)** is available below. See the [version guide](release-notes.md) for rollout updates. [Workflow guide](user-manual.md) · [Manual downloads](manual/README.md)
 
 ## English
+
+Under Connection, choose Roland and the exact CAMM-1 CM, CX or PNC model. All eleven PNC profiles support a USB–RS-232 adapter. Match the panel’s serial settings and select MODE2 where available. A PNC-1100 was observed running with a crossed RS-232 cable and MODE2. Enter the measured usable area for the PNC-1000, PNC-1100 and PNC-1800. Use the Roland panel to set cutting speed and force. For a midTbot ESP32, open DIY Plotters and select the installed Grbl_ESP32 or FluidNC firmware. Enter the measured drawing area and use the selected profile’s connection settings.
 
 1. In **Design**, choose **Project → New** and draw a square. Default starts with the current material. Vinyl is the initial default. Change stock in **Edit → Layers → Edit layer → Material**. Objects inherit their layer's material.
 2. Tap **Production layout** next to **Mat size** in Design. Check copies, margins and weeding in the preview. **Apply** saves production settings. **Apply layout to design** places the arranged artwork on the mat.
@@ -29,6 +31,8 @@ Session diagnostics can include the model, transfer progress and USB–serial mo
 
 ## Polski
 
+W ustawieniach połączenia wybierz Roland i dokładny model CAMM-1 z serii CM, CX lub PNC. Wszystkie jedenaście profili PNC obsługuje adapter USB–RS-232. Dopasuj ustawienia portu do ustawień plotera i wybierz MODE2, jeśli jest dostępny. Na PNC-1100 zadanie ruszyło przy połączeniu kablem krosowanym RS-232 i ustawieniu MODE2. Wpisz zmierzony obszar roboczy dla modeli PNC-1000, PNC-1100 i PNC-1800. Szybkość i nacisk ustaw na panelu plotera. Dla midTbot ESP32 otwórz DIY Plotters i wybierz zainstalowane oprogramowanie Grbl_ESP32 lub FluidNC. Wpisz zmierzony obszar rysowania i użyj ustawień połączenia wybranego profilu.
+
 1. W **Projektowaniu** wybierz **Projekt → Nowy** i narysuj kwadrat. Warstwa Default otrzymuje bieżący materiał. Początkowo jest to Vinyl. Materiał zmienisz w **Edytuj → Warstwy → Edytuj warstwę → Materiał**. Obiekty dziedziczą materiał warstwy.
 2. W Projektowaniu stuknij **Układ produkcji** obok ikony **Rozmiar maty**. Sprawdź w podglądzie kopie, marginesy i linie wybierania. **Zastosuj** zapisuje ustawienia produkcji. **Zastosuj układ do projektu** rozmieszcza grafikę na macie.
 3. W **Przygotowaniu** sprawdź **Materiał**, matę i dokładny model plotera. Otwórz **Przygotuj zadania**. Stuknij ikonę listy z ptaszkiem przy zadaniu, wybierz warstwę lub obiekty, a następnie **Zastosuj** i **Zapisz zadania**. Obiekty z warstw o różnych materiałach są rozdzielane według materiału. Przypisz brakujący materiał w Warstwach, a następnie wybierz **Sprawdź zadanie**.
@@ -54,6 +58,8 @@ Diagnostyka sesji może obejmować model, postęp transmisji i stan wejść USB�
 
 ## Deutsch
 
+Wähle unter Verbindung zuerst Roland und dann das genaue CAMM-1-Modell der Reihe CM, CX oder PNC. Alle elf PNC-Profile unterstützen USB-zu-RS-232-Adapter. Gleiche die seriellen Einstellungen mit dem Bedienfeld ab und wähle MODE2, wenn verfügbar. Auf einem PNC-1100 lief ein Auftrag mit gekreuztem RS-232-Kabel und MODE2. Gib für PNC-1000, PNC-1100 und PNC-1800 die gemessene Arbeitsfläche ein. Geschwindigkeit und Kraft stellst du am Bedienfeld ein. Wähle für den midTbot ESP32 unter DIY Plotters die installierte Firmware Grbl_ESP32 oder FluidNC. Gib die gemessene Zeichenfläche ein und nutze die Verbindungseinstellungen des gewählten Profils.
+
 1. Wähle unter **Gestalten** **Projekt → Neu** und zeichne ein Quadrat. Default übernimmt das aktuelle Material. Anfangs ist dies Vinyl. Ändere das Material unter **Bearbeiten → Ebenen → Ebene bearbeiten → Material**. Objekte übernehmen das Material ihrer Ebene.
 2. Tippe unter Gestalten auf **Produktionslayout** neben **Mattengröße**. Prüfe Kopien, Ränder und Entgitterung in der Vorschau. **Anwenden** speichert die Produktionseinstellungen. **Layout auf Entwurf anwenden** platziert die Anordnung auf der Matte.
 3. Prüfe unter **Vorbereiten** **Material**, **Schneidematte** und das genaue Modell. Öffne **Aufträge vorbereiten**. Tippe neben einem Auftrag auf das Checklistensymbol, wähle eine Ebene oder Objekte und tippe auf **Anwenden** und **Aufträge speichern**. Objekte aus Ebenen mit verschiedenen Materialien werden nach Material aufgeteilt. Weise fehlendes Material unter Ebenen zu und tippe auf **Auftrag prüfen**.
@@ -78,6 +84,8 @@ GCC Puma II Profile bieten direkte USB-Ausgabe und passende Standardachsen. Grap
 Die Diagnose kann Modell, Fortschritt und USB-Seriellsignale wie CTS beim Öffnen des Ports enthalten. Geräteadressen, Rohdaten der Verbindung und Motive bleiben außen vor.
 
 ## Español
+
+En Conexión selecciona Roland y el modelo CAMM-1 exacto de las series CM, CX o PNC. Los once perfiles PNC admiten adaptadores USB a RS-232. Configura el puerto con los mismos valores que el panel y selecciona MODE2 cuando esté disponible. Se observó un trabajo en curso en un PNC-1100 con cable cruzado RS-232 y MODE2. Introduce el área útil medida en los modelos PNC-1000, PNC-1100 y PNC-1800. Ajusta la velocidad y la fuerza en el panel. Para midTbot ESP32 abre DIY Plotters y selecciona el firmware instalado, Grbl_ESP32 o FluidNC. Introduce el área de dibujo medida y usa los ajustes de conexión del perfil seleccionado.
 
 1. En **Diseñar**, elige **Proyecto → Nuevo** y dibuja un cuadrado. Default recibe el material actual. El inicial es Vinyl. Cambia el material en **Editar → Capas → Editar capa → Material**. Los objetos heredan el material de su capa.
 2. En Diseñar pulsa **Disposición de producción** junto a **Tamaño del tapete**. Comprueba copias, márgenes y pelado en la vista previa. **Aplicar** guarda los ajustes de producción. **Aplicar disposición al diseño** coloca los objetos en el tapete.

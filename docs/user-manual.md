@@ -1,12 +1,12 @@
 # Foil Studio user manual
 
-English · Updated 29 November 2026 · Version 0.1.160 (203)
+English · Updated 2 December 2026 · Version 0.1.161 (216)
 
 [Home](../README.md) · [Release notes](release-notes.md) · [Four-language quick start](quick-start.md) · [Download PDF](manual/FoilStudio-User-Manual.pdf) · [Download Word](manual/FoilStudio-User-Manual.docx)
 
 ## Versions covered
 
-This manual covers 0.1.160 (203). Check the [version guide](release-notes.md) for Google Play submission, approval and rollout status, and check the version installed on your device. Earlier versioned release records retain their original context.
+This manual covers 0.1.161 (216). Check the [version guide](release-notes.md) for Google Play submission, approval and rollout status, and check the version installed on your device. Earlier versioned release records retain their original context.
 
 ## First project
 
@@ -51,6 +51,10 @@ With a physical keyboard, tap the mat first. Ctrl+Z undoes, Ctrl+D duplicates an
 Choose Text under Add. Arc bends the text upward or downward. Straighten text returns the arc to 0°. Width (%) previews the width relative to the font. Open Edit text to change the saved arc or width.
 
 Choose Import font for a TTF or OTF file. Saved fonts appear under My fonts. Projects keep their outlines. To edit the text on another device, import the same font file or select a replacement.
+
+### Editing and pen fills
+
+Select closed artwork and open Pen fill in Edit. Try Solid fill, Parallel lines or Crosshatch and review the strokes before applying. Assign a pen to the original outline if you want to draw it too. Round corner supports asymmetric settings, Split here divides an open path, and the Box Wizard offers more folding constructions.
 
 ## Layers materials and production jobs
 
@@ -163,6 +167,12 @@ TCP endpoints must match the actual controller or transparent bridge. Use a trus
 
 Load and unload actions are model/firmware dependent. Some machines require panel operations or explicit completion confirmation. On VEVOR Smart, manual Tool up includes a short left-and-return carriage movement; clear the area before using it. The manual pressure control uses its displayed range, independently of object cutting settings. Check the material position and working origin before alignment confirmation. Do not infer motion completion solely from a connection or command acknowledgement.
 
+
+### Roland CAMM-1 and DIY Plotters
+
+Under Connection, choose Roland and the exact CAMM-1 CM, CX or PNC model. All eleven PNC profiles support a USB–RS-232 adapter. Match the panel’s serial settings and select MODE2 where available. A PNC-1100 was observed running with a crossed RS-232 cable and MODE2. Enter the measured usable area for the PNC-1000, PNC-1100 and PNC-1800. Use the Roland panel to set cutting speed and force.
+
+For a midTbot ESP32, open DIY Plotters and select the installed Grbl_ESP32 or FluidNC firmware. Enter the measured drawing area and use the selected profile’s connection settings.
 
 ## Manual control and device information
 

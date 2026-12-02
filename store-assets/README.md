@@ -1,6 +1,6 @@
 # Google Play assets
 
-Original vector artwork prepared 28 September 2026. Captions reviewed 29 November 2026 for 0.1.160 (203). Google Play offers version 0.1.160 (203), published 29 November 2026. The icon uses the teal-and-white launcher mark. The feature graphic shows illustrative cutting paths. See the [version guide](../docs/release-notes.md).
+Original vector artwork prepared 28 September 2026. Captions reviewed 2 December 2026 for 0.1.161 (216). Google Play currently offers 0.1.160 (203). The icon uses the teal-and-white launcher mark. The feature graphic shows illustrative cutting paths. See the [version guide](../docs/release-notes.md).
 
 - `icon-512.png`: 512 × 512, RGBA PNG; store icon.
 - `feature-1024x500.png`: 1024 × 500, RGB PNG; feature graphic.
@@ -42,3 +42,7 @@ The retained 0.1.129 images still illustrate Design, Prepare, Cut and layers. Th
 ## 0.1.160 caption review
 
 The retained images keep their original capture version. The current guide shows where to find Production layout in Design, Prepare jobs in Prepare and the import cleanup and vectorization previews. Captions on the versioned captures preserve their original workflow and date. [Current workflow guide](../docs/user-manual.md).
+
+## 0.1.161 caption review
+
+The retained images show their original versions. For current capture captions, label Roland CAMM-1 and midTbot connections with the exact model and interface. Use DIY Plotters in vendor-menu captions. Show the Pen fill preview, Box Wizard construction selector or a closed clipart outline when describing those workflows.

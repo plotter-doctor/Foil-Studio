@@ -1,8 +1,8 @@
 # Foil Studio Benutzerhandbuch
 
-Android 0.1.160 (203)  ·  29 November 2026
+Android 0.1.161 (216)  ·  2. Dezember 2026
 
-Dieses Handbuch führt vom bearbeitbaren Entwurf zum Schneiden, Zeichnen mit Stift, passiven Gravieren und Falzen. Es beschreibt Foil Studio für Android 0.1.160 (203), einschließlich Objekteinstellungen, Produktionslayouts, Print & Cut und der aktuellen Verbindungsabläufe für Plotter.
+Dieses Handbuch führt vom bearbeitbaren Entwurf zum Schneiden, Zeichnen mit Stift, passiven Gravieren und Falzen. Es beschreibt Foil Studio für Android 0.1.161 (216), einschließlich Objekteinstellungen, Produktionslayouts, Print & Cut und der aktuellen Verbindungsabläufe für Plotter.
 
 ## 01 Dein erstes Projekt
 
@@ -229,6 +229,10 @@ Beispiel in der Hilfe: Drei Formen und eine Referenz
 Mit einem Spline zeichnest du eine Kurve durch Punkte. Verschiebe beim Bearbeiten der Punkte die Bézier-Griffe und glätte Übergänge, um die Tangenten auszurichten. Ein Skalierungsanker hält beim Ändern der Größe einen Punkt fest. Behalte beim Skalieren von Kreisbögen die Proportionen bei.
 
 Tippe zur Nutzung einer physischen Tastatur zuerst auf die Matte. Strg+Z macht eine Änderung rückgängig. Strg+D dupliziert und die Pfeiltasten verschieben die Auswahl um 1 mm. Mit Umschalt sind es 10 mm. Alt+1, Alt+2 und Alt+3 öffnen Gestalten, Vorbereiten und Schneiden. F1 öffnet die Lektion Tastenkürzel.
+
+### Bearbeitung und Stiftfüllungen
+
+Wähle geschlossene Formen und öffne die Stiftfüllung im Bearbeitungsmenü. Prüfe Vollfüllung, parallele Linien oder Kreuzschraffur in der Vorschau. Weise der Kontur ebenfalls einen Stift zu, wenn sie mitgezeichnet werden soll. Ecken lassen sich asymmetrisch runden, offene Pfade an einem gewählten Punkt teilen und weitere Faltschachteln im Assistenten erstellen.
 
 ## 08 Text Layouts und Assistenten
 
@@ -545,6 +549,12 @@ Beispiele dienen zum Lernen und sind keine kalibrierten Materialprofile. Teste e
 Öffne Details für weitere Hinweise. Die Hilfe enthält vollständige Anleitungen und bearbeitbare Beispiele.
 
 Beispiel in der Hilfe: Noch ein Kapitel
+
+### Roland CAMM-1 und DIY Plotters
+
+Wähle unter Verbindung zuerst Roland und dann das genaue CAMM-1-Modell der Reihe CM, CX oder PNC. Alle elf PNC-Profile unterstützen USB-zu-RS-232-Adapter. Gleiche die seriellen Einstellungen mit dem Bedienfeld ab und wähle MODE2, wenn verfügbar. Auf einem PNC-1100 lief ein Auftrag mit gekreuztem RS-232-Kabel und MODE2. Gib für PNC-1000, PNC-1100 und PNC-1800 die gemessene Arbeitsfläche ein. Geschwindigkeit und Kraft stellst du am Bedienfeld ein.
+
+Wähle für den midTbot ESP32 unter DIY Plotters die installierte Firmware Grbl_ESP32 oder FluidNC. Gib die gemessene Zeichenfläche ein und nutze die Verbindungseinstellungen des gewählten Profils.
 
 ## 16 HPGL und DMPL einrichten und bedienen
 

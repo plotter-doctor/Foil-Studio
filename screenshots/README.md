@@ -1,6 +1,6 @@
 # Android screenshot versions
 
-Reviewed 29 November 2026 for 0.1.160 (203). This version is available on Google Play. See the [version guide](../docs/release-notes.md).
+Google Play currently offers **0.1.160 (203)**. The documentation for **0.1.161 (216)** is available below. See the [version guide](../docs/release-notes.md) for rollout updates.
 
 ## Retained 0.1.129 samples
 
@@ -52,3 +52,7 @@ The retained 0.1.129 images still illustrate Design, Prepare, Cut and layers. Th
 ## 0.1.160 caption review
 
 The retained images keep their original capture version. The current guide shows where to find Production layout in Design, Prepare jobs in Prepare and the import cleanup and vectorization previews. Captions on the versioned captures preserve their original workflow and date. [Current workflow guide](../docs/user-manual.md).
+
+## 0.1.161 caption review
+
+The retained images show their original versions. For current capture captions, label Roland CAMM-1 and midTbot connections with the exact model and interface. Use DIY Plotters in vendor-menu captions. Show the Pen fill preview, Box Wizard construction selector or a closed clipart outline when describing those workflows.

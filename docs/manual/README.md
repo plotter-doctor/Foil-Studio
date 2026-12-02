@@ -1,6 +1,6 @@
 # Foil Studio manuals
 
-These manuals cover **0.1.160 (203)**, available on Google Play since 29 November 2026. Check your installed version against the [version guide](../release-notes.md).
+Google Play currently offers **0.1.160 (203)**. The documentation for **0.1.161 (216)** is available below. See the [version guide](../release-notes.md) for rollout updates.
 
 ## Complete manuals in four languages
 

@@ -1,8 +1,8 @@
 # Foil Studio user manual
 
-Android 0.1.161 (216)  ·  2 December 2026
+Android 0.1.162 (225)  ·  3 December 2026
 
-Use this manual to take a project from editable artwork to cutting, pen drawing, passive engraving or scoring. It covers Foil Studio for Android 0.1.161 (216), including object settings, production layouts, Print & Cut and the current plotter connection workflows.
+Use this manual to take a project from editable artwork to cutting, pen drawing, passive engraving or scoring. It covers Foil Studio for Android 0.1.162 (225), including object settings, production layouts, Print & Cut and the current plotter connection workflows.
 
 ## 01 Your first project
 
@@ -126,7 +126,7 @@ Objects use their assigned tool settings where supported by the selected model. 
 
 Objects keep their assigned tool snapshot. After editing a library tool, select its updated record in Object properties.
 
-On a tablet or wide screen, expand a layer in the Layers tree. Tap an object to select it; its selection button adds or removes it. Layer and object menus open properties. Use Add layer or Move to layer. Hold the object name to drag it onto a layer. Moving uses the destination layer material.
+Open Layers from the mat icon or from Edit. On a wide screen the tree can stay beside the mat. Expand a layer to select artwork, including objects hidden behind others. Hold an object name and drag it to the destination layer to use that layer’s material.
 
 Opening properties from a selected object keeps the current selection. Tool in selection edits only objects using that tool. To replace different assigned tools together, choose Assign one tool to selection and a compatible tool, then Save. The list distinguishes library tools from tools saved in selected objects and shows their geometry settings. Compare these details when names match. Cancel discards the complete draft.
 
@@ -184,7 +184,7 @@ New configurations use a visible 1 mm line grid, stronger lines, slim rulers and
 
 Open Shape tools with the small tab on the left frame: tap it or swipe right from it. Compact icons fit the mat height. On short screens, scroll the tool list; the close arrow stays at the top. Swipe left or tap the arrow to close the panel.
 
-On a tablet or wide screen, expand a layer in the Layers tree. Tap an object to select it; its selection button adds or removes it. Layer and object menus open properties. Use Add layer or Move to layer. Hold the object name to drag it onto a layer. Moving uses the destination layer material.
+Open Layers from the mat icon or from Edit. On a wide screen the tree can stay beside the mat. Expand a layer to select artwork, including objects hidden behind others. Hold an object name and drag it to the destination layer to use that layer’s material.
 
 Opening properties from a selected object keeps the current selection. Tool in selection edits only objects using that tool. To replace different assigned tools together, choose Assign one tool to selection and a compatible tool, then Save. The list distinguishes library tools from tools saved in selected objects and shows their geometry settings. Compare these details when names match. Cancel discards the complete draft.
 
@@ -434,7 +434,13 @@ Review jobs in Prepare. Choose a job in Cut to preview its artwork and assembly 
 
 Layers keeps artwork organization and material assignments together. Open Edit layer for material assignment. Prepare jobs controls assembly marks, job order and sheet placement.
 
-On a tablet or wide screen, expand a layer in the Layers tree. Tap an object to select it; its selection button adds or removes it. Layer and object menus open properties. Use Add layer or Move to layer. Hold the object name to drag it onto a layer. Moving uses the destination layer material.
+Open Layers from the mat icon or from Edit. On a wide screen the tree can stay beside the mat. Expand a layer to select artwork, including objects hidden behind others. Hold an object name and drag it to the destination layer to use that layer’s material.
+
+### Editing overlapping artwork
+
+Select an object in Layers and choose Isolate selection. The surrounding artwork is dimmed while you edit. End isolation to work on the whole drawing again. Use the eye when you want to hide artwork on the mat and omit it from the preview and plotter jobs. In Object properties, the eye and the colour swatch sit beside the object count. Tap the swatch for presets or hue, saturation and brightness. Apply the colour, then save the object.
+
+For a pen drawing, choose Project → Create pen version. Enter the tip diameter in millimetres and preview the colours. Save the copy to keep the cutting original. In Edit, Outline stroke makes closed outlines at the chosen width. Match height scales selected objects proportionally to a reference.
 
 Opening properties from a selected object keeps the current selection. Tool in selection edits only objects using that tool. To replace different assigned tools together, choose Assign one tool to selection and a compatible tool, then Save. The list distinguishes library tools from tools saved in selected objects and shows their geometry settings. Compare these details when names match. Cancel discards the complete draft.
 

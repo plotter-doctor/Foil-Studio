@@ -1,12 +1,12 @@
 # Foil Studio user manual
 
-English · Updated 2 December 2026 · Version 0.1.161 (216)
+English · Updated 3 December 2026 · Version 0.1.162 (225)
 
 [Home](../README.md) · [Release notes](release-notes.md) · [Four-language quick start](quick-start.md) · [Download PDF](manual/FoilStudio-User-Manual.pdf) · [Download Word](manual/FoilStudio-User-Manual.docx)
 
 ## Versions covered
 
-This manual covers 0.1.161 (216). Check the [version guide](release-notes.md) for Google Play submission, approval and rollout status, and check the version installed on your device. Earlier versioned release records retain their original context.
+This manual covers 0.1.162 (225). Check the [version guide](release-notes.md) for Google Play submission, approval and rollout status, and check the version installed on your device. Earlier versioned release records retain their original context.
 
 ## First project
 
@@ -68,7 +68,13 @@ Material records contain stock identity, thickness and notes. Assigning a materi
 
 Layer inclusion and visibility affect production eligibility. Excluded or print-only artwork does not become a cut merely because it belongs to a job. Review again after changing membership, tools, geometry or settings.
 
-On a tablet or wide screen, the Design inspector shows a layer/object tree. Expand a layer to find its objects. Layer and object menus open their properties; Add layer creates a group, and Move to layer changes membership. Hold an object name and drag it onto the destination layer, or use the explicit move action. Undo and Redo retain the normal editing workflow.
+Open Layers from the mat icon or from Edit. On a wide screen the tree can stay beside the mat. Expand a layer to select artwork, including objects hidden behind others. Hold an object name and drag it to the destination layer to use that layer’s material.
+
+### Editing overlapping artwork
+
+Select an object in Layers and choose Isolate selection. The surrounding artwork is dimmed while you edit. End isolation to work on the whole drawing again. Use the eye when you want to hide artwork on the mat and omit it from the preview and plotter jobs. In Object properties, the eye and the colour swatch sit beside the object count. Tap the swatch for presets or hue, saturation and brightness. Apply the colour, then save the object.
+
+For a pen drawing, choose Project → Create pen version. Enter the tip diameter in millimetres and preview the colours. Save the copy to keep the cutting original. In Edit, Outline stroke makes closed outlines at the chosen width. Match height scales selected objects proportionally to a reference.
 
 ## Prepare jobs and assembly marks
 

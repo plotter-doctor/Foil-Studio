@@ -1,8 +1,8 @@
 # Foil Studio Benutzerhandbuch
 
-Android 0.1.161 (216)  ·  2. Dezember 2026
+Android 0.1.162 (225)  ·  3. Dezember 2026
 
-Dieses Handbuch führt vom bearbeitbaren Entwurf zum Schneiden, Zeichnen mit Stift, passiven Gravieren und Falzen. Es beschreibt Foil Studio für Android 0.1.161 (216), einschließlich Objekteinstellungen, Produktionslayouts, Print & Cut und der aktuellen Verbindungsabläufe für Plotter.
+Dieses Handbuch führt vom bearbeitbaren Entwurf zum Schneiden, Zeichnen mit Stift, passiven Gravieren und Falzen. Es beschreibt Foil Studio für Android 0.1.162 (225), einschließlich Objekteinstellungen, Produktionslayouts, Print & Cut und der aktuellen Verbindungsabläufe für Plotter.
 
 ## 01 Dein erstes Projekt
 
@@ -126,7 +126,7 @@ Objekte verwenden die Einstellungen ihres Werkzeugs, soweit das gewählte Modell
 
 Objekte behalten ihre zugewiesenen Werkzeugeinstellungen. Wähle nach dem Bearbeiten eines Bibliothekswerkzeugs dessen aktualisierten Eintrag unter Objekteigenschaften.
 
-Klappe auf einem Tablet oder breiten Bildschirm eine Ebene im Ebenenbaum auf. Tippe auf ein Objekt, um es auszuwählen; seine Auswahltaste fügt es hinzu oder entfernt es. Ebenen- und Objektmenüs öffnen Eigenschaften. Nutze Ebene hinzufügen oder Auf Ebene verschieben. Halte den Objektnamen gedrückt, um ihn auf eine Ebene zu ziehen. Beim Verschieben übernimmt das Objekt das Material der Zielebene.
+Öffne Ebenen über das Symbol auf der Matte oder im Bearbeitungsmenü. Auf breiten Bildschirmen kann der Baum neben der Matte stehen. Klappe eine Ebene auf, um auch verdeckte Objekte auszuwählen. Halte den Objektnamen gedrückt und ziehe ihn auf die Zielebene. Das Objekt übernimmt deren Material.
 
 Beim Öffnen der Eigenschaften eines ausgewählten Objekts bleibt die aktuelle Auswahl erhalten. Werkzeug der Auswahl bearbeitet nur Objekte mit diesem Werkzeug. Um unterschiedliche zugewiesene Werkzeuge gemeinsam zu ersetzen, wähle Ein Werkzeug für Auswahl zuweisen und ein kompatibles Werkzeug, dann Speichern. Die Liste unterscheidet Bibliothekswerkzeuge von Werkzeugen aus ausgewählten Objekten und zeigt ihre Geometrieeinstellungen. Vergleiche diese Angaben bei gleichen Namen. Abbrechen verwirft alle ungespeicherten Änderungen.
 
@@ -184,7 +184,7 @@ Neue Konfigurationen verwenden ein sichtbares 1-mm-Linienraster, stärkere Linie
 
 Öffne die Formwerkzeuge mit der kleinen Lasche am linken Rahmen: tippe darauf oder wische von dort nach rechts. Kompakte Symbole passen sich der Mattenhöhe an. Scrolle in kurzen Fenstern die Werkzeugliste; der Schließpfeil bleibt oben. Wische nach links oder tippe auf den Pfeil, um das Panel zu schließen.
 
-Klappe auf einem Tablet oder breiten Bildschirm eine Ebene im Ebenenbaum auf. Tippe auf ein Objekt, um es auszuwählen; seine Auswahltaste fügt es hinzu oder entfernt es. Ebenen- und Objektmenüs öffnen Eigenschaften. Nutze Ebene hinzufügen oder Auf Ebene verschieben. Halte den Objektnamen gedrückt, um ihn auf eine Ebene zu ziehen. Beim Verschieben übernimmt das Objekt das Material der Zielebene.
+Öffne Ebenen über das Symbol auf der Matte oder im Bearbeitungsmenü. Auf breiten Bildschirmen kann der Baum neben der Matte stehen. Klappe eine Ebene auf, um auch verdeckte Objekte auszuwählen. Halte den Objektnamen gedrückt und ziehe ihn auf die Zielebene. Das Objekt übernimmt deren Material.
 
 Beim Öffnen der Eigenschaften eines ausgewählten Objekts bleibt die aktuelle Auswahl erhalten. Werkzeug der Auswahl bearbeitet nur Objekte mit diesem Werkzeug. Um unterschiedliche zugewiesene Werkzeuge gemeinsam zu ersetzen, wähle Ein Werkzeug für Auswahl zuweisen und ein kompatibles Werkzeug, dann Speichern. Die Liste unterscheidet Bibliothekswerkzeuge von Werkzeugen aus ausgewählten Objekten und zeigt ihre Geometrieeinstellungen. Vergleiche diese Angaben bei gleichen Namen. Abbrechen verwirft alle ungespeicherten Änderungen.
 
@@ -434,7 +434,13 @@ Prüfe Aufträge unter Vorbereiten. Wähle unter Schneiden einen Auftrag, um sei
 
 Ebenen vereint die Organisation der Gestaltung und Materialzuweisungen. Öffne Ebene bearbeiten, um Material zuzuweisen. Unter Aufträge vorbereiten legst du Montagemarkierungen, Auftragsreihenfolge und Platzierung auf dem Blatt fest.
 
-Klappe auf einem Tablet oder breiten Bildschirm eine Ebene im Ebenenbaum auf. Tippe auf ein Objekt, um es auszuwählen; seine Auswahltaste fügt es hinzu oder entfernt es. Ebenen- und Objektmenüs öffnen Eigenschaften. Nutze Ebene hinzufügen oder Auf Ebene verschieben. Halte den Objektnamen gedrückt, um ihn auf eine Ebene zu ziehen. Beim Verschieben übernimmt das Objekt das Material der Zielebene.
+Öffne Ebenen über das Symbol auf der Matte oder im Bearbeitungsmenü. Auf breiten Bildschirmen kann der Baum neben der Matte stehen. Klappe eine Ebene auf, um auch verdeckte Objekte auszuwählen. Halte den Objektnamen gedrückt und ziehe ihn auf die Zielebene. Das Objekt übernimmt deren Material.
+
+### Überlappende Objekte bearbeiten
+
+Wähle ein Objekt im Ebenenbaum aus und isoliere die Auswahl. Die übrigen Objekte erscheinen beim Bearbeiten abgeblendet. Beende die Isolation, um wieder mit der gesamten Zeichnung zu arbeiten. Das Auge blendet ein Objekt auf der Matte und in der Vorschau aus und schließt es von Plotteraufträgen aus. In den Objekteigenschaften stehen Auge und Farbfeld neben der Objektanzahl. Tippe auf das Farbfeld für Farbvorgaben, Farbton, Sättigung und Helligkeit. Übernimm die Farbe und speichere die Eigenschaften.
+
+Erstelle im Projektmenü eine separate Stiftversion. Gib den Spitzendurchmesser in Millimetern ein, prüfe die Farben und speichere die Kopie. Im Bearbeitungsmenü kannst du einen Strich mit der gewählten Breite in eine geschlossene Kontur umwandeln oder die Höhe mehrerer Objekte proportional an eine Referenz anpassen.
 
 Beim Öffnen der Eigenschaften eines ausgewählten Objekts bleibt die aktuelle Auswahl erhalten. Werkzeug der Auswahl bearbeitet nur Objekte mit diesem Werkzeug. Um unterschiedliche zugewiesene Werkzeuge gemeinsam zu ersetzen, wähle Ein Werkzeug für Auswahl zuweisen und ein kompatibles Werkzeug, dann Speichern. Die Liste unterscheidet Bibliothekswerkzeuge von Werkzeugen aus ausgewählten Objekten und zeigt ihre Geometrieeinstellungen. Vergleiche diese Angaben bei gleichen Namen. Abbrechen verwirft alle ungespeicherten Änderungen.
 

@@ -15,7 +15,7 @@ Create artwork, prepare material jobs and send them to a compatible plotter in t
 
 ## Versions
 
-Google Play currently offers **0.1.160 (203)**. The documentation for **0.1.161 (216)** is available below. See the [version guide](docs/release-notes.md) for rollout updates.
+Google Play currently offers **0.1.161 (216)**. These guides also cover **0.1.162 (225)**, the next production candidate. See the [version guide](docs/release-notes.md) for rollout updates.
 
 ## Artwork, materials and jobs
 
@@ -26,6 +26,8 @@ Open Production layout beside Mat size in Design to preview copies, margins and 
 The active project is saved on this device for background return and app restart. After restarting, review and confirm the physical stock and mat again. Export important work as a separate backup. [The guide](docs/user-manual.md#projects-languages-and-purchases) explains migration from versions that did not record the active project.
 
 Supported SVG/DXF and eligible PDF/EPS/AI/CDR inputs preserve supported original paths, solid colours and source layers. Use Import cleanup to reduce nodes, smooth curves or prepare paths for the plotter when importing an editable drawing or tracing an image. The larger vectorization preview offers the source image, overlay and vector views. PSD offers supported aligned pixel layers. Review the import preview and reported limitations. Knife calibration uses the selected stock, asks when a choice is needed, and leaves the source unchanged on cancellation.
+
+In 0.1.162, open Layers from the mat or Edit to select artwork hidden behind another shape. Isolate it while editing, or use the eye to control its presence in preview and plotter jobs. The Project menu can create a separate pen drawing for a chosen tip diameter.
 
 ## Prepare paths and calibrate the knife
 

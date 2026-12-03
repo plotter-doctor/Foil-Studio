@@ -1,8 +1,8 @@
 # Foil Studio instrukcja obsługi
 
-Android 0.1.161 (216)  ·  2 grudnia 2026
+Android 0.1.162 (225)  ·  3 grudnia 2026
 
-Ta instrukcja prowadzi od edytowalnego projektu do cięcia, rysowania pisakiem, grawerowania pasywnego i bigowania. Opisuje Foil Studio dla Androida 0.1.161 (216), w tym ustawienia obiektów, układy produkcyjne, Print & Cut oraz aktualne sposoby łączenia z ploterami.
+Ta instrukcja prowadzi od edytowalnego projektu do cięcia, rysowania pisakiem, grawerowania pasywnego i bigowania. Opisuje Foil Studio dla Androida 0.1.162 (225), w tym ustawienia obiektów, układy produkcyjne, Print & Cut oraz aktualne sposoby łączenia z ploterami.
 
 ## 01 Pierwszy projekt
 
@@ -126,7 +126,7 @@ Obiekty używają ustawień przypisanego narzędzia w zakresie obsługiwanym prz
 
 Obiekty zachowują przypisaną kopię ustawień narzędzia. Po edycji narzędzia w bibliotece wybierz jego zaktualizowany wpis we Właściwościach obiektu.
 
-Na tablecie lub szerokim ekranie rozwiń warstwę w drzewie Warstwy. Dotknij obiektu, aby go zaznaczyć; przycisk zaznaczenia dodaje go lub usuwa z zaznaczenia. Menu warstwy i obiektu otwierają właściwości. Użyj Dodaj warstwę lub Przenieś do warstwy. Przytrzymaj nazwę obiektu, aby przeciągnąć go na warstwę. Po przeniesieniu obiekt otrzymuje materiał warstwy docelowej.
+Otwórz Warstwy ikoną na macie lub z menu Edycja. Na szerokim ekranie drzewo może być widoczne obok maty. Rozwiń warstwę, aby wybrać także zasłonięty obiekt. Przytrzymaj jego nazwę i przeciągnij na warstwę docelową. Obiekt przejmie jej materiał.
 
 Otwarcie właściwości zaznaczonego obiektu zachowuje bieżące zaznaczenie. Narzędzie zaznaczenia edytuje tylko obiekty używające tego narzędzia. Aby razem zastąpić różne przypisane narzędzia, wybierz Przypisz jedno narzędzie do zaznaczenia i zgodne narzędzie, a następnie Zapisz. Lista odróżnia narzędzia z biblioteki od narzędzi zapisanych w zaznaczonych obiektach i pokazuje ich ustawienia geometrii. Porównaj te dane, gdy nazwy są takie same. Anuluj odrzuca cały szkic zmian.
 
@@ -184,7 +184,7 @@ Nowe konfiguracje używają widocznej siatki liniowej co 1 mm, mocniejszych lini
 
 Otwórz Kształty małą zakładką na lewej ramce: dotknij jej lub przesuń od niej w prawo. Kompaktowe ikony dopasowują się do wysokości maty. Na krótkim ekranie przewijaj listę narzędzi; strzałka zamykania pozostaje u góry. Przesuń w lewo lub dotknij strzałki, aby zamknąć panel.
 
-Na tablecie lub szerokim ekranie rozwiń warstwę w drzewie Warstwy. Dotknij obiektu, aby go zaznaczyć; przycisk zaznaczenia dodaje go lub usuwa z zaznaczenia. Menu warstwy i obiektu otwierają właściwości. Użyj Dodaj warstwę lub Przenieś do warstwy. Przytrzymaj nazwę obiektu, aby przeciągnąć go na warstwę. Po przeniesieniu obiekt otrzymuje materiał warstwy docelowej.
+Otwórz Warstwy ikoną na macie lub z menu Edycja. Na szerokim ekranie drzewo może być widoczne obok maty. Rozwiń warstwę, aby wybrać także zasłonięty obiekt. Przytrzymaj jego nazwę i przeciągnij na warstwę docelową. Obiekt przejmie jej materiał.
 
 Otwarcie właściwości zaznaczonego obiektu zachowuje bieżące zaznaczenie. Narzędzie zaznaczenia edytuje tylko obiekty używające tego narzędzia. Aby razem zastąpić różne przypisane narzędzia, wybierz Przypisz jedno narzędzie do zaznaczenia i zgodne narzędzie, a następnie Zapisz. Lista odróżnia narzędzia z biblioteki od narzędzi zapisanych w zaznaczonych obiektach i pokazuje ich ustawienia geometrii. Porównaj te dane, gdy nazwy są takie same. Anuluj odrzuca cały szkic zmian.
 
@@ -434,7 +434,13 @@ Sprawdź zadania w Przygotowaniu. W Cięciu wybierz zadanie, aby zobaczyć jego 
 
 Warstwy łączą organizację projektu z przypisaniami materiałów. Otwórz Edytuj warstwę, aby przypisać materiał. Przygotuj zadania pozwala ustawić znaczniki montażowe, kolejność zadań i położenie na arkuszu.
 
-Na tablecie lub szerokim ekranie rozwiń warstwę w drzewie Warstwy. Dotknij obiektu, aby go zaznaczyć; przycisk zaznaczenia dodaje go lub usuwa z zaznaczenia. Menu warstwy i obiektu otwierają właściwości. Użyj Dodaj warstwę lub Przenieś do warstwy. Przytrzymaj nazwę obiektu, aby przeciągnąć go na warstwę. Po przeniesieniu obiekt otrzymuje materiał warstwy docelowej.
+Otwórz Warstwy ikoną na macie lub z menu Edycja. Na szerokim ekranie drzewo może być widoczne obok maty. Rozwiń warstwę, aby wybrać także zasłonięty obiekt. Przytrzymaj jego nazwę i przeciągnij na warstwę docelową. Obiekt przejmie jej materiał.
+
+### Edycja nakładających się obiektów
+
+Wybierz obiekt w drzewie warstw i użyj polecenia Izoluj zaznaczenie. Na czas edycji pozostałe elementy są wyszarzone. Zakończ izolację, aby wrócić do całego rysunku. Ikona oka ukrywa obiekt na macie oraz wyłącza go z podglądu i zadań plotera. We właściwościach obiektu obok liczby obiektów znajdziesz oko i próbkę koloru. Dotknij próbki, aby wybrać kolor albo zmienić odcień, nasycenie i jasność. Zastosuj kolor i zapisz właściwości.
+
+W menu Projekt utwórz osobną wersję do rysowania pisakiem. Podaj średnicę końcówki w milimetrach, sprawdź kolory i zapisz kopię. W menu Edycja możesz zamienić kreskę na zamknięty obrys o podanej szerokości lub proporcjonalnie dopasować wysokość obiektów do wskazanego wzorca.
 
 Otwarcie właściwości zaznaczonego obiektu zachowuje bieżące zaznaczenie. Narzędzie zaznaczenia edytuje tylko obiekty używające tego narzędzia. Aby razem zastąpić różne przypisane narzędzia, wybierz Przypisz jedno narzędzie do zaznaczenia i zgodne narzędzie, a następnie Zapisz. Lista odróżnia narzędzia z biblioteki od narzędzi zapisanych w zaznaczonych obiektach i pokazuje ich ustawienia geometrii. Porównaj te dane, gdy nazwy są takie same. Anuluj odrzuca cały szkic zmian.
 

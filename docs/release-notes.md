@@ -1,8 +1,14 @@
 # Foil Studio release notes
 
+## 0.1.162
+
+**0.1.162 (225)** is being prepared for Google Play. It includes selection isolation, layer visibility and drag-and-drop, compact object properties and separate pen projects.
+
+[Four-language release details](releases/0.1.162.md) · [Manual downloads](manual/README.md)
+
 ## 0.1.161
 
-Foil Studio **0.1.161 (216)** was submitted for Google Play production review. The release is set for a full rollout after approval. **0.1.160 (203)** is the version currently available on Google Play.
+Google Play confirmed production availability for **0.1.161 (216)** on 3 December 2026 with a 100% rollout.
 
 [Four-language release details](releases/0.1.161.md) · [Manual downloads](manual/README.md) · [Reviewer guide](reviewer-guide.md)
 
@@ -14,6 +20,7 @@ Foil Studio **0.1.160 (203)** was published on Google Play on 29 November 2026. 
 
 ## Versioned release records
 
+- [0.1.162](releases/0.1.162.md)
 - [0.1.161](releases/0.1.161.md)
 - [0.1.160](releases/0.1.160.md)
 - [0.1.150](releases/0.1.150.md) became available on 22 November 2026.

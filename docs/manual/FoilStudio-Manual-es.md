@@ -1,8 +1,8 @@
 # Foil Studio manual de usuario
 
-Android 0.1.161 (216)  ·  2 de diciembre de 2026
+Android 0.1.162 (225)  ·  3 de diciembre de 2026
 
-Este manual te guía desde un diseño editable hasta el corte, el dibujo con bolígrafo, el grabado pasivo y el hendido. Describe Foil Studio para Android 0.1.161 (216), incluidos los ajustes de objetos, las composiciones de producción, Print & Cut y los procedimientos actuales de conexión de plóteres.
+Este manual te guía desde un diseño editable hasta el corte, el dibujo con bolígrafo, el grabado pasivo y el hendido. Describe Foil Studio para Android 0.1.162 (225), incluidos los ajustes de objetos, las composiciones de producción, Print & Cut y los procedimientos actuales de conexión de plóteres.
 
 ## 01 Tu primer proyecto
 
@@ -126,7 +126,7 @@ Los objetos usan los ajustes de su herramienta que admite el modelo seleccionado
 
 Los objetos conservan la copia asignada de los ajustes de herramienta. Tras editar una herramienta de la biblioteca, selecciona su registro actualizado en Propiedades del objeto.
 
-En una tableta o pantalla ancha, despliega una capa en el árbol Capas. Toca un objeto para seleccionarlo; su botón de selección lo añade o quita. Los menús de capa y objeto abren propiedades. Usa Añadir capa o Mover a capa. Mantén pulsado el nombre del objeto para arrastrarlo a una capa. Al moverlo hereda el material de la capa de destino.
+Abre Capas desde el icono del tapete o desde el menú de edición. En una pantalla ancha, el árbol puede quedar junto al tapete. Despliega una capa para seleccionar incluso un objeto tapado por otro. Mantén pulsado el nombre y arrástralo a la capa de destino. El objeto adopta su material.
 
 Abrir las propiedades de un objeto seleccionado conserva la selección actual. Herramienta de la selección edita solo los objetos que usan esa herramienta. Para sustituir juntas distintas herramientas asignadas, elige Asignar una herramienta a la selección, una herramienta compatible y Guardar. La lista distingue las herramientas de la biblioteca de las guardadas en los objetos seleccionados y muestra sus ajustes de geometría. Compara estos datos si los nombres coinciden. Cancelar descarta todos los cambios del borrador.
 
@@ -184,7 +184,7 @@ Las configuraciones nuevas usan una cuadrícula visible de líneas de 1 mm, lín
 
 Abre las herramientas de formas con la pequeña pestaña del marco izquierdo: tócala o desliza desde ella hacia la derecha. Los iconos compactos se adaptan a la altura de la base. En pantallas bajas, desplaza la lista; la flecha de cierre permanece arriba. Desliza hacia la izquierda o toca la flecha para cerrar el panel.
 
-En una tableta o pantalla ancha, despliega una capa en el árbol Capas. Toca un objeto para seleccionarlo; su botón de selección lo añade o quita. Los menús de capa y objeto abren propiedades. Usa Añadir capa o Mover a capa. Mantén pulsado el nombre del objeto para arrastrarlo a una capa. Al moverlo hereda el material de la capa de destino.
+Abre Capas desde el icono del tapete o desde el menú de edición. En una pantalla ancha, el árbol puede quedar junto al tapete. Despliega una capa para seleccionar incluso un objeto tapado por otro. Mantén pulsado el nombre y arrástralo a la capa de destino. El objeto adopta su material.
 
 Abrir las propiedades de un objeto seleccionado conserva la selección actual. Herramienta de la selección edita solo los objetos que usan esa herramienta. Para sustituir juntas distintas herramientas asignadas, elige Asignar una herramienta a la selección, una herramienta compatible y Guardar. La lista distingue las herramientas de la biblioteca de las guardadas en los objetos seleccionados y muestra sus ajustes de geometría. Compara estos datos si los nombres coinciden. Cancelar descarta todos los cambios del borrador.
 
@@ -434,7 +434,13 @@ Revisa los trabajos en Preparar. Elige un trabajo en Cortar para ver su diseño 
 
 Capas reúne la organización del diseño y las asignaciones de material. Abre Editar capa para asignar material. Preparar trabajos permite configurar las marcas de montaje, el orden de los trabajos y su posición en la hoja.
 
-En una tableta o pantalla ancha, despliega una capa en el árbol Capas. Toca un objeto para seleccionarlo; su botón de selección lo añade o quita. Los menús de capa y objeto abren propiedades. Usa Añadir capa o Mover a capa. Mantén pulsado el nombre del objeto para arrastrarlo a una capa. Al moverlo hereda el material de la capa de destino.
+Abre Capas desde el icono del tapete o desde el menú de edición. En una pantalla ancha, el árbol puede quedar junto al tapete. Despliega una capa para seleccionar incluso un objeto tapado por otro. Mantén pulsado el nombre y arrástralo a la capa de destino. El objeto adopta su material.
+
+### Editar objetos superpuestos
+
+Selecciona un objeto en Capas y aísla la selección. Los demás objetos se atenúan durante la edición. Sal del aislamiento para volver a trabajar con el dibujo completo. El ojo oculta el objeto en el tapete y lo excluye de la vista previa y de los trabajos del plóter. En las propiedades del objeto, el ojo y la muestra de color están junto al número de objetos. Toca la muestra para elegir un color o ajustar tono, saturación y brillo. Aplica el color y guarda las propiedades.
+
+En el menú Proyecto, crea una versión aparte para bolígrafo. Introduce el diámetro de la punta en milímetros, comprueba los colores y guarda la copia. Desde el menú de edición puedes convertir un trazo en un contorno cerrado del ancho elegido o igualar la altura de los objetos conservando sus proporciones.
 
 Abrir las propiedades de un objeto seleccionado conserva la selección actual. Herramienta de la selección edita solo los objetos que usan esa herramienta. Para sustituir juntas distintas herramientas asignadas, elige Asignar una herramienta a la selección, una herramienta compatible y Guardar. La lista distingue las herramientas de la biblioteca de las guardadas en los objetos seleccionados y muestra sus ajustes de geometría. Compara estos datos si los nombres coinciden. Cancelar descarta todos los cambios del borrador.
 

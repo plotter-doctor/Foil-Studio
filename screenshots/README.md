@@ -1,6 +1,6 @@
 # Android screenshot versions
 
-Google Play currently offers **0.1.160 (203)**. The documentation for **0.1.161 (216)** is available below. See the [version guide](../docs/release-notes.md) for rollout updates.
+Google Play currently offers **0.1.161 (216)**. These guides also cover **0.1.162 (225)**, the next production candidate. See the [version guide](../docs/release-notes.md) for rollout updates.
 
 ## Retained 0.1.129 samples
 
@@ -56,3 +56,7 @@ The retained images keep their original capture version. The current guide shows
 ## 0.1.161 caption review
 
 The retained images show their original versions. For current capture captions, label Roland CAMM-1 and midTbot connections with the exact model and interface. Use DIY Plotters in vendor-menu captions. Show the Pen fill preview, Box Wizard construction selector or a closed clipart outline when describing those workflows.
+
+## 0.1.162 caption review
+
+The archived images show the versions identified in their captions. In 0.1.162 the phone mat and Edit both open the Layers tree. Object properties puts the visibility eye and colour swatch beside the selected-object count.

@@ -15,7 +15,7 @@ Create artwork, prepare material jobs and send them to a compatible plotter in t
 
 ## Versions
 
-Google Play currently offers **0.1.161 (216)**. These guides also cover **0.1.162 (225)**, the next production candidate. See the [version guide](docs/release-notes.md) for rollout updates.
+Google Play currently offers **0.1.161 (216)**. Version **0.1.162 (225)** has been submitted for production review. See the [version guide](docs/release-notes.md) for rollout updates.
 
 ## Artwork, materials and jobs
 

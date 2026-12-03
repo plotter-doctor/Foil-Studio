@@ -2,7 +2,7 @@
 
 ## 0.1.162
 
-**0.1.162 (225)** is being prepared for Google Play. It includes selection isolation, layer visibility and drag-and-drop, compact object properties and separate pen projects.
+**0.1.162 (225)** has been submitted for Google Play production review. It includes selection isolation, layer visibility and drag-and-drop, compact object properties and separate pen projects.
 
 [Four-language release details](releases/0.1.162.md) · [Manual downloads](manual/README.md)
 

@@ -1,6 +1,6 @@
 # Foil Studio manuals
 
-Google Play currently offers **0.1.162 (225)**. The update to **0.1.163 (230)** is in preparation. See the [version guide](../release-notes.md) for rollout updates.
+Google Play currently offers **0.1.162 (225)**. Google Play is reviewing **0.1.163 (230)** for production. See the [version guide](../release-notes.md) for rollout updates.
 
 ## Complete manuals in four languages
 

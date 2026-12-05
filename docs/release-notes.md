@@ -2,7 +2,7 @@
 
 ## 0.1.163
 
-**0.1.163 (230)** is in preparation. It adds Generic FluidNC, a motion timeline in Prepare, a knife-setting position selector and layer visibility controls.
+**0.1.163 (230)** was submitted for Google Play production review. It adds Generic FluidNC, a motion timeline in Prepare, a knife-setting position selector and layer visibility controls.
 
 [Four-language release details](releases/0.1.163.md) · [Manual downloads](manual/README.md)
 

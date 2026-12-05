@@ -1,6 +1,6 @@
 # Google Play assets
 
-Original vector artwork prepared 28 September 2026. Captions reviewed 3 December 2026 for 0.1.162 (225). Google Play currently offers 0.1.161 (216). The icon uses the teal-and-white launcher mark. The feature graphic shows illustrative cutting paths. See the [version guide](../docs/release-notes.md).
+Original vector artwork prepared 28 September 2026. Captions reviewed 3 December 2026 for 0.1.162 (225). Google Play currently offers 0.1.162 (225). The icon uses the teal-and-white launcher mark. The feature graphic shows illustrative cutting paths. See the [version guide](../docs/release-notes.md).
 
 - `icon-512.png`: 512 × 512, RGBA PNG; store icon.
 - `feature-1024x500.png`: 1024 × 500, RGB PNG; feature graphic.
@@ -50,3 +50,7 @@ The retained images show their original versions. For current capture captions, 
 ## 0.1.162 caption review
 
 The archived images show the versions identified in their captions. In 0.1.162 the phone mat and Edit both open the Layers tree. Object properties puts the visibility eye and colour swatch beside the selected-object count.
+
+## 0.1.163 caption review
+
+Use the full model name Generic FluidNC when showing the Z drive selector under DIY Plotters. Prepare captures can identify the motion timeline and blade-position control. Layers captions can point to the visibility eye. Retained screenshots keep their original version labels.

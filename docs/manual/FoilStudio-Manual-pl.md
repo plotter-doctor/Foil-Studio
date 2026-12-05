@@ -1,8 +1,8 @@
 # Foil Studio instrukcja obsługi
 
-Android 0.1.162 (225)  ·  3 grudnia 2026
+Android 0.1.163 (230)  ·  5 grudnia 2026
 
-Ta instrukcja prowadzi od edytowalnego projektu do cięcia, rysowania pisakiem, grawerowania pasywnego i bigowania. Opisuje Foil Studio dla Androida 0.1.162 (225), w tym ustawienia obiektów, układy produkcyjne, Print & Cut oraz aktualne sposoby łączenia z ploterami.
+Ta instrukcja prowadzi od edytowalnego projektu do cięcia, rysowania pisakiem, grawerowania pasywnego i bigowania. Opisuje Foil Studio dla Androida 0.1.163 (230), w tym ustawienia obiektów, układy produkcyjne, Print & Cut oraz aktualne sposoby łączenia z ploterami.
 
 ## 01 Pierwszy projekt
 
@@ -561,6 +561,10 @@ Przykład w pomocy: Jeszcze jeden rozdział
 W ustawieniach połączenia wybierz Roland i dokładny model CAMM-1 z serii CM, CX lub PNC. Wszystkie jedenaście profili PNC obsługuje adapter USB–RS-232. Dopasuj ustawienia portu do ustawień plotera i wybierz MODE2, jeśli jest dostępny. Na PNC-1100 zadanie ruszyło przy połączeniu kablem krosowanym RS-232 i ustawieniu MODE2. Wpisz zmierzony obszar roboczy dla modeli PNC-1000, PNC-1100 i PNC-1800. Szybkość i nacisk ustaw na panelu plotera.
 
 Dla midTbot ESP32 otwórz DIY Plotters i wybierz zainstalowane oprogramowanie Grbl_ESP32 lub FluidNC. Wpisz zmierzony obszar rysowania i użyj ustawień połączenia wybranego profilu.
+
+Dla własnej konstrukcji wybierz **Plotery DIY → Generic FluidNC**. Wybierz napęd osi Z zgodny z FluidNC i ustaw pozycje maszynowe podniesionego i opuszczonego narzędzia w milimetrach. Dla elektromagnesu ustaw czas przełączenia, a dla silnika krokowego posuw Z. Wpisz zmierzony rozmiar maty i sprawdź podnoszenie przed pierwszym zadaniem.
+
+W **Przygotowaniu** otwórz podgląd ruchu, by przewijać etapy i sprawdzać kolory pisaków oraz powtórzenia. Wybierz **Ostrze**, aby ustawić pozycję ostrza. W **Warstwach** użyj ikony oka, aby pokazać lub ukryć warstwę.
 
 ## 16 Konfiguracja i obsługa HPGL i DMPL
 

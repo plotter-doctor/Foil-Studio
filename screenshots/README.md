@@ -1,6 +1,6 @@
 # Android screenshot versions
 
-Google Play currently offers **0.1.161 (216)**. Version **0.1.162 (225)** has been submitted for production review. See the [version guide](../docs/release-notes.md) for rollout updates.
+Google Play currently offers **0.1.162 (225)**. The update to **0.1.163 (230)** is in preparation. See the [version guide](../docs/release-notes.md) for rollout updates.
 
 ## Retained 0.1.129 samples
 
@@ -60,3 +60,7 @@ The retained images show their original versions. For current capture captions, 
 ## 0.1.162 caption review
 
 The archived images show the versions identified in their captions. In 0.1.162 the phone mat and Edit both open the Layers tree. Object properties puts the visibility eye and colour swatch beside the selected-object count.
+
+## 0.1.163 caption review
+
+Use the full model name Generic FluidNC when showing the Z drive selector under DIY Plotters. Prepare captures can identify the motion timeline and blade-position control. Layers captions can point to the visibility eye. Retained screenshots keep their original version labels.

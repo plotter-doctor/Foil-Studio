@@ -1,8 +1,8 @@
 # Foil Studio manual de usuario
 
-Android 0.1.162 (225)  ·  3 de diciembre de 2026
+Android 0.1.163 (230)  ·  5 de diciembre de 2026
 
-Este manual te guía desde un diseño editable hasta el corte, el dibujo con bolígrafo, el grabado pasivo y el hendido. Describe Foil Studio para Android 0.1.162 (225), incluidos los ajustes de objetos, las composiciones de producción, Print & Cut y los procedimientos actuales de conexión de plóteres.
+Este manual te guía desde un diseño editable hasta el corte, el dibujo con bolígrafo, el grabado pasivo y el hendido. Describe Foil Studio para Android 0.1.163 (230), incluidos los ajustes de objetos, las composiciones de producción, Print & Cut y los procedimientos actuales de conexión de plóteres.
 
 ## 01 Tu primer proyecto
 
@@ -561,6 +561,10 @@ Ejemplo en la ayuda: Un capítulo más
 En Conexión selecciona Roland y el modelo CAMM-1 exacto de las series CM, CX o PNC. Los once perfiles PNC admiten adaptadores USB a RS-232. Configura el puerto con los mismos valores que el panel y selecciona MODE2 cuando esté disponible. Se observó un trabajo en curso en un PNC-1100 con cable cruzado RS-232 y MODE2. Introduce el área útil medida en los modelos PNC-1000, PNC-1100 y PNC-1800. Ajusta la velocidad y la fuerza en el panel.
 
 Para midTbot ESP32 abre DIY Plotters y selecciona el firmware instalado, Grbl_ESP32 o FluidNC. Introduce el área de dibujo medida y usa los ajustes de conexión del perfil seleccionado.
+
+Para una máquina propia, selecciona **Plóteres DIY → Generic FluidNC**. Elige el accionamiento Z configurado en FluidNC e introduce en milímetros las posiciones de máquina de la herramienta elevada y bajada. Ajusta el tiempo de estabilización del electroimán o el avance Z del motor paso a paso. Introduce el área medida del tapete y comprueba la elevación antes del primer trabajo.
+
+En **Preparar**, abre la vista de movimiento para recorrer las etapas y comprobar los colores y las pasadas repetidas. Usa **Cuchilla** para elegir la posición de ajuste. En **Capas**, usa el icono del ojo para mostrar u ocultar una capa.
 
 ## 16 Configurar y manejar HPGL y DMPL
 

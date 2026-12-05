@@ -1,8 +1,8 @@
 # Foil Studio Benutzerhandbuch
 
-Android 0.1.162 (225)  ·  3. Dezember 2026
+Android 0.1.163 (230)  ·  5. Dezember 2026
 
-Dieses Handbuch führt vom bearbeitbaren Entwurf zum Schneiden, Zeichnen mit Stift, passiven Gravieren und Falzen. Es beschreibt Foil Studio für Android 0.1.162 (225), einschließlich Objekteinstellungen, Produktionslayouts, Print & Cut und der aktuellen Verbindungsabläufe für Plotter.
+Dieses Handbuch führt vom bearbeitbaren Entwurf zum Schneiden, Zeichnen mit Stift, passiven Gravieren und Falzen. Es beschreibt Foil Studio für Android 0.1.163 (230), einschließlich Objekteinstellungen, Produktionslayouts, Print & Cut und der aktuellen Verbindungsabläufe für Plotter.
 
 ## 01 Dein erstes Projekt
 
@@ -561,6 +561,10 @@ Beispiel in der Hilfe: Noch ein Kapitel
 Wähle unter Verbindung zuerst Roland und dann das genaue CAMM-1-Modell der Reihe CM, CX oder PNC. Alle elf PNC-Profile unterstützen USB-zu-RS-232-Adapter. Gleiche die seriellen Einstellungen mit dem Bedienfeld ab und wähle MODE2, wenn verfügbar. Auf einem PNC-1100 lief ein Auftrag mit gekreuztem RS-232-Kabel und MODE2. Gib für PNC-1000, PNC-1100 und PNC-1800 die gemessene Arbeitsfläche ein. Geschwindigkeit und Kraft stellst du am Bedienfeld ein.
 
 Wähle für den midTbot ESP32 unter DIY Plotters die installierte Firmware Grbl_ESP32 oder FluidNC. Gib die gemessene Zeichenfläche ein und nutze die Verbindungseinstellungen des gewählten Profils.
+
+Wähle für einen Eigenbau **DIY-Plotter → Generic FluidNC**. Wähle den in FluidNC konfigurierten Z-Antrieb und gib die Maschinenpositionen des angehobenen und abgesenkten Werkzeugs in Millimetern ein. Stelle beim Hubmagneten die Wartezeit und beim Schrittmotor den Z-Vorschub ein. Gib die gemessene Mattenfläche ein und prüfe den Werkzeughub vor dem ersten Auftrag.
+
+Öffne unter **Vorbereiten** die Bewegungsvorschau, um in den Werkzeugphasen zu springen und Stiftfarben sowie Wiederholungen zu prüfen. Unter **Messer** wählst du die Einstellposition. Das Augensymbol unter **Ebenen** blendet eine Ebene ein oder aus.
 
 ## 16 HPGL und DMPL einrichten und bedienen
 

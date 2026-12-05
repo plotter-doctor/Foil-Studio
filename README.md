@@ -15,7 +15,9 @@ Create artwork, prepare material jobs and send them to a compatible plotter in t
 
 ## Versions
 
-Google Play currently offers **0.1.161 (216)**. Version **0.1.162 (225)** has been submitted for production review. See the [version guide](docs/release-notes.md) for rollout updates.
+Google Play currently offers **0.1.162 (225)**. The update to **0.1.163 (230)** is in preparation. See the [version guide](docs/release-notes.md) for rollout updates.
+
+Version 0.1.163 adds Generic FluidNC, the Prepare motion timeline and layer visibility. The [release notes](docs/releases/0.1.163.md) describe the update in four languages.
 
 ## Artwork, materials and jobs
 

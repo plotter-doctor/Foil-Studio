@@ -15,7 +15,7 @@ Create artwork, prepare material jobs and send them to a compatible plotter in t
 
 ## Versions
 
-**0.1.194 (262)** is prepared for Google Play. The latest confirmed production release is **0.1.163 (230)**. See the [version guide](docs/release-notes.md) for rollout updates.
+**0.1.194 (262)** has been submitted to Google Play for production review. The latest confirmed production release is **0.1.163 (230)**. See the [version guide](docs/release-notes.md) for rollout updates.
 
 Try the [first sticker sheet](docs/first-sheet.md) in 0.1.194. Start with the Sunshine project, check the printed artwork against its outline and fit six copies on the sheet. Add frames and split lines to peel away the spare vinyl in small sections.
 

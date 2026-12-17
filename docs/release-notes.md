@@ -2,7 +2,7 @@
 
 ## 0.1.194
 
-**0.1.194 (262)** is prepared for Google Play. The latest confirmed production release is **0.1.163 (230)**.
+**0.1.194 (262)** has been submitted to Google Play for production review. The latest confirmed production release is **0.1.163 (230)**.
 
 Make a sticker sheet with frames and split lines, fill a spare space with a single duplicate and start manual alignment from Cut. Opening a Foil Studio project from the artwork picker offers a separate project copy. Review jobs and tool changes whenever you switch machines.
 

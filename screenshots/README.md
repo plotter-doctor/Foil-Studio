@@ -1,6 +1,6 @@
 # Android screenshot versions
 
-**0.1.194 (262)** is prepared for Google Play. The latest confirmed production release is **0.1.163 (230)**. See the [version guide](../docs/release-notes.md) for rollout updates.
+**0.1.194 (262)** has been submitted to Google Play for production review. The latest confirmed production release is **0.1.163 (230)**. See the [version guide](../docs/release-notes.md) for rollout updates.
 
 ## Sticker sheet in 0.1.194
 

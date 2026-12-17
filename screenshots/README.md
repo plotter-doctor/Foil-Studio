@@ -1,10 +1,16 @@
 # Android screenshot versions
 
-Google Play currently offers **0.1.162 (225)**. Google Play is reviewing **0.1.163 (230)** for production. See the [version guide](../docs/release-notes.md) for rollout updates.
+**0.1.194 (262)** is prepared for Google Play. The latest confirmed production release is **0.1.163 (230)**. See the [version guide](../docs/release-notes.md) for rollout updates.
+
+## Sticker sheet in 0.1.194
+
+The [illustrated manuals](../docs/manual/README.md) show Sunshine in the project gallery, the selected design, six copies on the sheet and the Cut screen. The plotter is disconnected in these examples. The manual alignment shortcut opens setup. The pictures do not show a completed physical cut.
+
+[English](../store-assets/0.1.194/en-US.md) · [Polski](../store-assets/0.1.194/pl-PL.md) · [Deutsch](../store-assets/0.1.194/de-DE.md) · [Español](../store-assets/0.1.194/es-ES.md)
 
 ## Retained 0.1.129 samples
 
-The [current store set](../store-assets/0.1.129/README.md) contains four 1080 × 1920 phone captures and four 2880 × 1620 tablet captures, all RGB with text scale 1.15. Fresh disconnected renders show independent stars and a circular accent, with no user data or hardware qualification claim.
+The [archived store set](../store-assets/0.1.129/README.md) contains four 1080 × 1920 phone captures and four 2880 × 1620 tablet captures, all RGB with text scale 1.15. Fresh disconnected renders show independent stars and a circular accent, with no user data or hardware qualification claim.
 
 | Screen | Caption | Image |
 | --- | --- | --- |

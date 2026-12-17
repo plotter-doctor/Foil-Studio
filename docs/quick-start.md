@@ -1,8 +1,16 @@
 # Foil Studio quick start
 
-Google Play currently offers **0.1.162 (225)**. Google Play is reviewing **0.1.163 (230)** for production. See the [version guide](release-notes.md) for rollout updates. [Workflow guide](user-manual.md) · [Manual downloads](manual/README.md)
+Android 0.1.194 (262). See the [version guide](release-notes.md) for published versions.
 
 ## English
+
+Follow one design from the screen to the sheet. Explore the previews before connecting a plotter.
+
+Try Sunshine in the project gallery. Compare Print only with Cut only before you use any material. Open Sheet. If you want more copies, try a smaller design first. In Advanced settings, choose a frame for the sheet or each sticker. Split lines break the waste into smaller pieces. In Check, compare Print only and Cut only. Apply the stickers. Select a whole sticker, copy it once and paste it into a gap. Leave room around the outline.
+
+Open Cut → Manual Print & Cut or Prepare → Print & Cut. Check the four targets, sheet ID and paper margins. Print at 100%. The frames and split lines belong only in the cut. Match the paper code to the current session. If you reopen manual setup, print the new sheet. Remove the tool. Sight through the empty holder or use a laser calibrated for it. Jog to A, then follow B, D and C. Automatic travel to A is optional where available. Wait for a complete stop before recording each position.
+
+Export a Foil Studio project to retain the layers, tools and jobs. An SVG shares the drawing.
 
 Select an object in Layers and choose Isolate selection. The surrounding artwork is dimmed while you edit. End isolation to work on the whole drawing again. Use the eye when you want to hide artwork on the mat and omit it from the preview and plotter jobs. In Object properties, the eye and the colour swatch sit beside the object count. Tap the swatch for presets or hue, saturation and brightness. Apply the colour, then save the object.
 
@@ -11,7 +19,7 @@ Under Connection, choose Roland and the exact CAMM-1 CM, CX or PNC model. All el
 For a custom FluidNC build, select **DIY Plotters → Generic FluidNC**. Choose the Z drive configured in FluidNC and set the raised and lowered machine positions in millimetres. Set the settling time for a solenoid or the Z feed for a stepper. Use the measured area of your own mat and check the lift before running the first job. In **Prepare**, open the motion preview to seek through each stage, see pen colours and check repeated passes. Use **Blade** to choose the knife-setting position. In **Layers**, tap the eye to show or hide a layer.
 
 1. In **Design**, choose **Project → New** and draw a square. Default starts with the current material. Vinyl is the initial default. Change stock in **Edit → Layers → Edit layer → Material**. Objects inherit their layer's material.
-2. Tap **Production layout** next to **Mat size** in Design. Check copies, margins and weeding in the preview. **Apply** saves production settings. **Apply layout to design** places the arranged artwork on the mat.
+2. Tap **Sheet layout** next to **Mat size** in Design. Check copies, margins and weeding in the preview. **Apply** saves production settings. **Apply layout to design** places the arranged artwork on the mat.
 3. In **Prepare**, check **Material**, **Cutting mat** and the exact plotter. Open **Prepare jobs**. Tap the checklist icon next to a job, select a layer or objects, then choose **Apply** and **Save jobs**. Artwork from layers with different materials is split by material. Assign any missing material in Layers, then choose **Review job**.
 4. In **Cut**, choose the job and check its artwork and assembly marks. **HTV** mirrors that job automatically. Inspect its final orientation. Load the stock, then press **Start cutting** and complete the material, mat and tool checks.
 5. The active design is retained on this device when returning from the background or after app restart. After restart, review the job and confirm the installed stock and alignment again. Keep an exported backup.
@@ -35,6 +43,14 @@ Session diagnostics can include the model, transfer progress and USB–serial mo
 
 ## Polski
 
+Prześledź drogę jednego motywu od ekranu do gotowego arkusza. Podglądy możesz wypróbować bez plotera.
+
+Otwórz Słoneczko w galerii projektów. Zanim sięgniesz po materiał, porównaj widoki Tylko druk i Tylko cięcie. Otwórz zakładkę Arkusz. Jeśli chcesz zmieścić więcej kopii, najpierw zmniejsz motyw. W ustawieniach zaawansowanych dodaj ramkę wokół arkusza lub każdej naklejki. Linie podziału dzielą odpad na mniejsze części. W zakładce Sprawdzenie porównaj Tylko druk i Tylko cięcie. Zastosuj naklejki. Zaznacz jedną razem z obrysem, skopiuj ją i wklej w wolne miejsce. Zostaw odstęp wokół obrysu.
+
+Wybierz Cięcie → Ręczne Print & Cut lub Przygotowanie → Druk i cięcie. Sprawdź cztery znaczniki, kod arkusza i marginesy. Drukuj w skali 100%. Ramki i linie podziału powinny być widoczne tylko w podglądzie cięcia. Porównaj kod na papierze z kodem bieżącej sesji. Po ponownym otwarciu pasowania wydrukuj nowy arkusz. Wyjmij narzędzie. Celuj środkiem pustego uchwytu lub skalibrowanym dla niego laserem. Strzałkami dojedź do A, następnie do B, D i C. Automatyczny dojazd do A jest opcjonalny, jeśli ploter go obsługuje. Zapisuj pozycje dopiero po zatrzymaniu plotera.
+
+Wyeksportuj projekt Foil Studio, by zachować warstwy, narzędzia i zadania. Do udostępnienia rysunku wybierz SVG.
+
 Wybierz obiekt w drzewie warstw i użyj polecenia Izoluj zaznaczenie. Na czas edycji pozostałe elementy są wyszarzone. Zakończ izolację, aby wrócić do całego rysunku. Ikona oka ukrywa obiekt na macie oraz wyłącza go z podglądu i zadań plotera. We właściwościach obiektu obok liczby obiektów znajdziesz oko i próbkę koloru. Dotknij próbki, aby wybrać kolor albo zmienić odcień, nasycenie i jasność. Zastosuj kolor i zapisz właściwości.
 
 W ustawieniach połączenia wybierz Roland i dokładny model CAMM-1 z serii CM, CX lub PNC. Wszystkie jedenaście profili PNC obsługuje adapter USB–RS-232. Dopasuj ustawienia portu do ustawień plotera i wybierz MODE2, jeśli jest dostępny. Na PNC-1100 zadanie ruszyło przy połączeniu kablem krosowanym RS-232 i ustawieniu MODE2. Wpisz zmierzony obszar roboczy dla modeli PNC-1000, PNC-1100 i PNC-1800. Szybkość i nacisk ustaw na panelu plotera. Dla midTbot ESP32 otwórz DIY Plotters i wybierz zainstalowane oprogramowanie Grbl_ESP32 lub FluidNC. Wpisz zmierzony obszar rysowania i użyj ustawień połączenia wybranego profilu.
@@ -42,7 +58,7 @@ W ustawieniach połączenia wybierz Roland i dokładny model CAMM-1 z serii CM, 
 Dla własnej konstrukcji wybierz **Plotery DIY → Generic FluidNC**. Wybierz napęd osi Z zgodny z FluidNC i ustaw pozycje maszynowe podniesionego i opuszczonego narzędzia w milimetrach. Dla elektromagnesu ustaw czas przełączenia, a dla silnika krokowego posuw Z. Wpisz zmierzony rozmiar maty i sprawdź podnoszenie przed pierwszym zadaniem. W **Przygotowaniu** otwórz podgląd ruchu, by przewijać etapy i sprawdzać kolory pisaków oraz powtórzenia. Wybierz **Ostrze**, aby ustawić pozycję ostrza. W **Warstwach** użyj ikony oka, aby pokazać lub ukryć warstwę.
 
 1. W **Projektowaniu** wybierz **Projekt → Nowy** i narysuj kwadrat. Warstwa Default otrzymuje bieżący materiał. Początkowo jest to Vinyl. Materiał zmienisz w **Edytuj → Warstwy → Edytuj warstwę → Materiał**. Obiekty dziedziczą materiał warstwy.
-2. W Projektowaniu stuknij **Układ produkcji** obok ikony **Rozmiar maty**. Sprawdź w podglądzie kopie, marginesy i linie wybierania. **Zastosuj** zapisuje ustawienia produkcji. **Zastosuj układ do projektu** rozmieszcza grafikę na macie.
+2. W Projektowaniu stuknij **Układ na arkuszu** obok ikony **Rozmiar maty**. Sprawdź w podglądzie kopie, marginesy i linie wybierania. **Zastosuj** zapisuje ustawienia produkcji. **Zastosuj układ do projektu** rozmieszcza grafikę na macie.
 3. W **Przygotowaniu** sprawdź **Materiał**, matę i dokładny model plotera. Otwórz **Przygotuj zadania**. Stuknij ikonę listy z ptaszkiem przy zadaniu, wybierz warstwę lub obiekty, a następnie **Zastosuj** i **Zapisz zadania**. Obiekty z warstw o różnych materiałach są rozdzielane według materiału. Przypisz brakujący materiał w Warstwach, a następnie wybierz **Sprawdź zadanie**.
 4. W **Cięciu** wybierz zadanie i sprawdź jego obiekty oraz znaczniki montażowe. **HTV** automatycznie odbija zadanie w lustrze. Sprawdź końcową orientację. Załaduj materiał, wybierz **Rozpocznij cięcie** i potwierdź materiał, matę oraz narzędzie.
 5. Bieżący projekt pozostaje na urządzeniu po powrocie z tła i ponownym uruchomieniu aplikacji. Po restarcie ponownie sprawdź zadanie i potwierdź materiał oraz wyrównanie maty. Zachowaj wyeksportowaną kopię zapasową.
@@ -66,6 +82,14 @@ Diagnostyka sesji może obejmować model, postęp transmisji i stan wejść USB�
 
 ## Deutsch
 
+Begleite ein Motiv vom Entwurf bis zum fertigen Bogen. Die Vorschau kannst du ohne Plotter ausprobieren.
+
+Öffne Sonnenschein in der Projektgalerie. Vergleiche Nur Druck und Nur Schnitt, bevor du Material einlegst. Öffne Blatt. Für mehr Kopien kannst du das Motiv zuerst verkleinern. Unter Erweiterte Einstellungen kannst du das ganze Blatt oder jeden Aufkleber einzeln einrahmen. Trennlinien teilen die Restfolie in kleinere Stücke. Vergleiche unter Prüfung die Ansichten Nur Druck und Nur Schnitt. Übernimm die Aufkleber. Kopiere einen ganzen Aufkleber samt Kontur und füge ihn in eine Lücke ein. Lass rundherum Platz.
+
+Öffne Schneiden → Manuelles Print & Cut oder Vorbereiten → Drucken und Schneiden. Prüfe alle vier Marken, die Blatt-ID und die Ränder. Drucke mit 100 %. Rahmen und Trennlinien gehören nur in die Schnittvorschau. Vergleiche den Code auf dem Ausdruck mit der aktuellen Blatt-ID. Wenn du die Einrichtung erneut öffnest, drucke das neue Blatt. Nimm das Werkzeug heraus. Ziele mit der Mitte des leeren Halters oder mit einem dafür kalibrierten Laser. Fahre mit den Pfeiltasten A, B, D und C an. Die automatische Anfahrt von A ist optional, sofern verfügbar. Warte vor jeder Erfassung auf den Stillstand.
+
+Exportiere ein Foil Studio-Projekt für Ebenen, Werkzeuge und Aufträge. Gib die Zeichnung als SVG weiter.
+
 Wähle ein Objekt im Ebenenbaum aus und isoliere die Auswahl. Die übrigen Objekte erscheinen beim Bearbeiten abgeblendet. Beende die Isolation, um wieder mit der gesamten Zeichnung zu arbeiten. Das Auge blendet ein Objekt auf der Matte und in der Vorschau aus und schließt es von Plotteraufträgen aus. In den Objekteigenschaften stehen Auge und Farbfeld neben der Objektanzahl. Tippe auf das Farbfeld für Farbvorgaben, Farbton, Sättigung und Helligkeit. Übernimm die Farbe und speichere die Eigenschaften.
 
 Wähle unter Verbindung zuerst Roland und dann das genaue CAMM-1-Modell der Reihe CM, CX oder PNC. Alle elf PNC-Profile unterstützen USB-zu-RS-232-Adapter. Gleiche die seriellen Einstellungen mit dem Bedienfeld ab und wähle MODE2, wenn verfügbar. Auf einem PNC-1100 lief ein Auftrag mit gekreuztem RS-232-Kabel und MODE2. Gib für PNC-1000, PNC-1100 und PNC-1800 die gemessene Arbeitsfläche ein. Geschwindigkeit und Kraft stellst du am Bedienfeld ein. Wähle für den midTbot ESP32 unter DIY Plotters die installierte Firmware Grbl_ESP32 oder FluidNC. Gib die gemessene Zeichenfläche ein und nutze die Verbindungseinstellungen des gewählten Profils.
@@ -73,7 +97,7 @@ Wähle unter Verbindung zuerst Roland und dann das genaue CAMM-1-Modell der Reih
 Wähle für einen Eigenbau **DIY-Plotter → Generic FluidNC**. Wähle den in FluidNC konfigurierten Z-Antrieb und gib die Maschinenpositionen des angehobenen und abgesenkten Werkzeugs in Millimetern ein. Stelle beim Hubmagneten die Wartezeit und beim Schrittmotor den Z-Vorschub ein. Gib die gemessene Mattenfläche ein und prüfe den Werkzeughub vor dem ersten Auftrag. Öffne unter **Vorbereiten** die Bewegungsvorschau, um in den Werkzeugphasen zu springen und Stiftfarben sowie Wiederholungen zu prüfen. Unter **Messer** wählst du die Einstellposition. Das Augensymbol unter **Ebenen** blendet eine Ebene ein oder aus.
 
 1. Wähle unter **Gestalten** **Projekt → Neu** und zeichne ein Quadrat. Default übernimmt das aktuelle Material. Anfangs ist dies Vinyl. Ändere das Material unter **Bearbeiten → Ebenen → Ebene bearbeiten → Material**. Objekte übernehmen das Material ihrer Ebene.
-2. Tippe unter Gestalten auf **Produktionslayout** neben **Mattengröße**. Prüfe Kopien, Ränder und Entgitterung in der Vorschau. **Anwenden** speichert die Produktionseinstellungen. **Layout auf Entwurf anwenden** platziert die Anordnung auf der Matte.
+2. Tippe unter Gestalten auf **Bogenaufteilung** neben **Mattengröße**. Prüfe Kopien, Ränder und Entgitterung in der Vorschau. **Anwenden** speichert die Produktionseinstellungen. **Layout auf Entwurf anwenden** platziert die Anordnung auf der Matte.
 3. Prüfe unter **Vorbereiten** **Material**, **Schneidematte** und das genaue Modell. Öffne **Aufträge vorbereiten**. Tippe neben einem Auftrag auf das Checklistensymbol, wähle eine Ebene oder Objekte und tippe auf **Anwenden** und **Aufträge speichern**. Objekte aus Ebenen mit verschiedenen Materialien werden nach Material aufgeteilt. Weise fehlendes Material unter Ebenen zu und tippe auf **Auftrag prüfen**.
 4. Wähle den Auftrag unter **Schneiden** und prüfe die Objekte und Montagemarkierungen. **HTV** spiegelt den Auftrag automatisch. Prüfe die endgültige Ausrichtung. Lege das Material ein, tippe auf **Schneiden starten** und bestätige Material, Matte und Werkzeug.
 5. Die aktuelle Gestaltung bleibt auf dem Gerät erhalten, wenn du aus dem Hintergrund zurückkehrst oder die App neu startet. Prüfe nach einem Neustart den Auftrag und bestätige Material und Mattenausrichtung erneut. Bewahre eine exportierte Sicherung auf.
@@ -97,6 +121,14 @@ Die Diagnose kann Modell, Fortschritt und USB-Seriellsignale wie CTS beim Öffne
 
 ## Español
 
+Sigue un diseño desde la pantalla hasta la hoja terminada. Prueba las vistas previas sin conectar el plóter.
+
+Abre Solecito en la galería de proyectos. Compara Solo impresión y Solo corte antes de gastar material. Abre Hoja. Si quieres que quepan más copias, reduce primero el diseño. En Ajustes avanzados, añade un marco alrededor de la hoja o de cada pegatina. Las líneas de separación dividen el sobrante en trozos pequeños. En Comprobación, compara Solo impresión y Solo corte. Aplica las pegatinas. Copia una pegatina entera con su contorno y pégala en un hueco. Deja espacio a su alrededor.
+
+Abre Cortar → Print & Cut manual o Preparar → Imprimir y cortar. Comprueba las cuatro marcas, el código de la hoja y los márgenes. Imprime al 100 %. Los marcos y las líneas de separación solo deben aparecer en la vista de corte. Compara el código impreso con el de la sesión actual. Si vuelves a abrir la configuración manual, imprime la nueva hoja. Retira la herramienta. Apunta con el centro del soporte vacío o con un láser calibrado para ese soporte. Usa las flechas para llegar a A, B, D y C. El avance automático a A es opcional cuando está disponible. Espera a que el plóter se detenga antes de registrar cada posición.
+
+Exporta el proyecto de Foil Studio para conservar capas, herramientas y trabajos. Para compartir el dibujo, elige SVG.
+
 Selecciona un objeto en Capas y aísla la selección. Los demás objetos se atenúan durante la edición. Sal del aislamiento para volver a trabajar con el dibujo completo. El ojo oculta el objeto en el tapete y lo excluye de la vista previa y de los trabajos del plóter. En las propiedades del objeto, el ojo y la muestra de color están junto al número de objetos. Toca la muestra para elegir un color o ajustar tono, saturación y brillo. Aplica el color y guarda las propiedades.
 
 En Conexión selecciona Roland y el modelo CAMM-1 exacto de las series CM, CX o PNC. Los once perfiles PNC admiten adaptadores USB a RS-232. Configura el puerto con los mismos valores que el panel y selecciona MODE2 cuando esté disponible. Se observó un trabajo en curso en un PNC-1100 con cable cruzado RS-232 y MODE2. Introduce el área útil medida en los modelos PNC-1000, PNC-1100 y PNC-1800. Ajusta la velocidad y la fuerza en el panel. Para midTbot ESP32 abre DIY Plotters y selecciona el firmware instalado, Grbl_ESP32 o FluidNC. Introduce el área de dibujo medida y usa los ajustes de conexión del perfil seleccionado.
@@ -104,7 +136,7 @@ En Conexión selecciona Roland y el modelo CAMM-1 exacto de las series CM, CX o 
 Para una máquina propia, selecciona **Plóteres DIY → Generic FluidNC**. Elige el accionamiento Z configurado en FluidNC e introduce en milímetros las posiciones de máquina de la herramienta elevada y bajada. Ajusta el tiempo de estabilización del electroimán o el avance Z del motor paso a paso. Introduce el área medida del tapete y comprueba la elevación antes del primer trabajo. En **Preparar**, abre la vista de movimiento para recorrer las etapas y comprobar los colores y las pasadas repetidas. Usa **Cuchilla** para elegir la posición de ajuste. En **Capas**, usa el icono del ojo para mostrar u ocultar una capa.
 
 1. En **Diseñar**, elige **Proyecto → Nuevo** y dibuja un cuadrado. Default recibe el material actual. El inicial es Vinyl. Cambia el material en **Editar → Capas → Editar capa → Material**. Los objetos heredan el material de su capa.
-2. En Diseñar pulsa **Disposición de producción** junto a **Tamaño del tapete**. Comprueba copias, márgenes y pelado en la vista previa. **Aplicar** guarda los ajustes de producción. **Aplicar disposición al diseño** coloca los objetos en el tapete.
+2. En Diseñar pulsa **Distribución en la hoja** junto a **Tamaño del tapete**. Comprueba copias, márgenes y pelado en la vista previa. **Aplicar** guarda los ajustes de producción. **Aplicar disposición al diseño** coloca los objetos en el tapete.
 3. En **Preparar**, comprueba **Material**, **Tapete de corte** y el modelo exacto. Abre **Preparar trabajos**. Pulsa el icono de lista con marcas junto a un trabajo, elige una capa u objetos y pulsa **Aplicar** y **Guardar trabajos**. Los objetos de capas con materiales distintos se separan según su material. Asigna en Capas el material que falte y pulsa **Revisar trabajo**.
 4. En **Cortar**, elige un trabajo y revisa sus objetos y marcas de montaje. **HTV** refleja el trabajo automáticamente. Comprueba la orientación final. Coloca el material, pulsa **Iniciar corte** y confirma el material, el tapete y la herramienta.
 5. El diseño activo permanece en el dispositivo al volver del segundo plano o reiniciar la aplicación. Después de reiniciar, revisa el trabajo y confirma de nuevo el material y la alineación. Conserva una copia exportada.
@@ -125,3 +157,5 @@ Elige el modelo GCC exacto y comprueba los ejes con un movimiento corto con la h
 Los perfiles GCC Puma II ofrecen salida USB directa y ejes predeterminados del modelo. Graphtec CE LITE-50 puede volver al origen preparado con la herramienta levantada al terminar.
 
 El diagnóstico de la sesión puede incluir el modelo, el progreso y señales USB–serie como CTS al abrir el puerto. Excluye direcciones de dispositivos, tráfico sin procesar y diseños.
+
+[Sticker sheet walkthrough in four languages](first-sheet.md)

@@ -1,18 +1,24 @@
 # Foil Studio user manual
 
-English · Updated 5 December 2026 · Version 0.1.163 (230)
+English, 17 December 2026. Android 0.1.194 (262).
 
-[Home](../README.md) · [Release notes](release-notes.md) · [Four-language quick start](quick-start.md) · [Download PDF](manual/FoilStudio-User-Manual.pdf) · [Download Word](manual/FoilStudio-User-Manual.docx)
+[Manuals](manual/README.md) · [Release notes](release-notes.md) · [Four-language quick start](quick-start.md) · [Download PDF](manual/FoilStudio-User-Manual.pdf) · [Download Word](manual/FoilStudio-User-Manual.docx)
 
 ## Versions covered
 
-This manual covers 0.1.163 (230). Check the [version guide](release-notes.md) for Google Play submission, approval and rollout status, and check the version installed on your device. Earlier versioned release records retain their original context.
+Follow one design from the screen to the sheet. Explore the previews before connecting a plotter.
+
+## From one design to six stickers
+
+Choose Sticker on the start screen, then open Sunshine. Select the whole sun. For a six-copy exercise, resize it to 69 × 69 mm on a 210 × 300 mm mat. Choose Set contour and try a 2 mm offset. Set up the sheet, check margins and compare the previews before applying. The number that fits depends on the gaps, frames, registration marks and geometry. Reduce the size or count if the preview rejects the layout.
+
+To add a seventh sticker, leave enough room for it first. Select one entire sticker, copy it with Edit → Copy, paste and move the copy into the gap. Inspect the printed designs and cut outlines together. Try Undo and Redo before saving. For another design use Add → Make a sticker.
 
 ## First project
 
 1. In Design, choose Project → New and draw a small rectangle, or open an example from Help and examples. A new project's Default layer starts with the current material; Vinyl is the initial default.
 2. Open Edit → Layers → Edit layer to check or change that layer's material. Objects inherit their layer's stock. Position the artwork on the mat and keep an exported backup of important work.
-3. In Prepare, check Material, Cutting mat and the exact plotter model. Expand a card for its options. Open Prepare jobs for assignments and assembly marks. In Design, Production layout is beside Mat size.
+3. In Prepare, check Material, Cutting mat and the exact plotter model. Expand a card for its options. Open Prepare jobs for assignments and assembly marks. In Design, Sheet layout is beside Mat size.
 4. Open Connection setup. Use demo mode to practise without hardware, or explicitly connect your compatible plotter.
 5. Review jobs in Prepare. Included cutting artwork needs an assigned layer material; otherwise a warning offers Layers and keeps you in Prepare. Choose the intended Job in Cut to preview only its artwork and assembly marks.
 6. Inspect the preview, then press Start cutting. Complete the requested material, tool and mat checks. Check the final orientation of HTV jobs in the preview. Edit tools and pass counts in Object properties or Tool library.
@@ -78,7 +84,7 @@ For a pen drawing, choose Project → Create pen version. Enter the tip diameter
 
 ## Prepare jobs and assembly marks
 
-In Design, tap Production layout beside Mat size. In Prepare, open Prepare jobs. Expand Material or Cutting mat for their settings.
+In Design, tap Sheet layout beside Mat size. In Prepare, open Prepare jobs. Expand Material or Cutting mat for their settings.
 
 Set total copies, orientation, margins and weeding. The preview reserves room for weeding frames and any assembly marks. Apply saves the production settings. Choose Apply layout to design to place the artwork on the mat. Undo in Design reverses the placement. Choose Reset layout followed by Apply to save the default settings.
 
@@ -89,6 +95,10 @@ Assembly marks are auxiliary cut squares repeated on the material jobs. Use them
 Assembly order describes how pieces are combined. Cut order controls preparation order. Sheet translation moves a job on the cutting sheet; the saved inverse translation relates it back to the assembly position. Review copies, weeding paths and marks together.
 
 HTV mirrors the job automatically. Select the job in Cut to inspect its final orientation and assembly marks.
+
+Saving jobs keeps a registered sticker sheet together. Use ordinary cutting for separate material jobs. A frame belongs to a job only when the artwork inside belongs to that job. Confirm stock again after a profile change and review the tools on the selected plotter.
+
+For a simple test, assign a two-pass pen to lettering and a knife to the outline. Check both passes in the motion preview. Review the job again after switching plotters. Wait until all motion stops before changing tools and follow the confirmation for each stage.
 
 ## Choose and run a job in Cut
 
@@ -130,6 +140,12 @@ Nearby details and holes are protected; uncertain contours stay unchanged. Open 
 
 The displayed error bound compares prepared geometry with the original artwork. Device coordinate rounding and curve approximation add their own error. Supported native-arc outputs can reduce command counts; other protocols approximate arcs for their device grid. With knife compensation enabled, eligible recovered circular paths use continuous holder motion while real corners keep their swivels. These software bounds do not measure blade exposure, actual force or physical cutting quality.
 
+## Project or artwork?
+
+Import file accepts drawings, photos and Foil Studio projects. If the Android picker returns a .foil or .foil.json project through an artwork route, Open saves a separate copy in My projects. Cancel keeps the current work. A damaged file should leave the project unchanged. For a named save, export or print, check that Basic or Pro is active.
+
+Export a project to preserve tools, layers, sticker links and job assignments. Use SVG to share visible drawing geometry. Reopen the project copy and check the artwork and jobs before deleting anything.
+
 ## Import artwork
 
 | Input | Available result | What to check |
@@ -157,7 +173,11 @@ Placement lets you retain original coordinates or fit artwork to the selected ar
 
 Printer objects retain appearance for printing. Cutting contours must be explicitly provided or created; an image's white region does not automatically identify a removable background. Sticker offsets are cutting margins, not white ink.
 
-Prepare the sheet at actual size and verify printer margins. Print the artwork and registration marks at 100 percent scale. Manual Print & Cut uses the supported four-mark workflow for FilmCut, Smart, the included Silhouette/Craft Robo profiles and compatible raw profiles, including GCC, with a calibrated pointer. Optical registration, AutoBlade and available tool stages depend on the exact model.
+On a registered sheet choose Cut → Manual Print & Cut or Prepare → Print & Cut. The manual workflow supports FilmCut, Smart, supported Silhouette profiles and compatible raw profiles including GCC. Use an empty holder or a calibrated laser pointer. A separate optical workflow is available on selected models.
+
+In Check, compare Print only and Cut only. Weeding frames and split lines cut the waste. Keep them out of the print. In Android preview check one sheet, four targets, margins and 100% scale. Compare the printed ID with the current screen before confirming. Reopening manual setup generates a new ID and requires a fresh print.
+
+Remove the tool before positioning. Start with small jogs to mark A. Where available, automatic approach to A is optional. Verify the starting point and travel first. Follow B, D and C after A, recording each mark only at standstill. Only the laser uses its saved offset. Verify the fourth mark, then fit the tool without shifting the sheet. A different holder offset needs a new alignment.
 
 Use the app's registration workflow for the current sheet. Changing artwork, job, tool settings or the printed sheet invalidates earlier approvals. Assembly marks used for layered vinyl do not substitute for these registration checks.
 
@@ -206,7 +226,7 @@ GCC jobs use separate stages for different tools. Install and confirm each tool 
 
 Read material bounds is an optional idle query, available once per connection. It reports command-axis X and Y spans, not head position. Compare them with your selected coordinate axes and loaded mat; the query never changes the project. If the plotter does not reply, enter the usable mat size manually.
 
-GCC uses manual Print & Cut with a calibrated pointer. Automatic AAS marks, segment scanning, automatic dual-holder switching, cut-off and hardware reset are not available. i-Craft and Nautilus use distinct command framing. These profiles still need a physical raised-tool check on your machine. A completed transfer does not confirm stopped motion.
+GCC supports manual alignment through the empty holder or with a laser calibrated for that holder. Automatic AAS marks, segment scanning, automatic dual-holder switching, cut-off and hardware reset are not available. i-Craft and Nautilus use distinct command framing. These profiles still need a physical raised-tool check on your machine. A completed transfer does not confirm stopped motion.
 
 ## Machine geometry calibration
 
@@ -263,7 +283,7 @@ Foil Studio keeps the Android screen on during a plotter job. Keep the app open.
 | Start is disabled | Connection, controller state, selected job, material confirmation, review, entitlement and alignment |
 | Review warns that material is missing | Open Layers → Edit layer → Material for the included cutting artwork; older or explicitly cleared assignments are not guessed |
 | App returned to an empty workspace | After upgrading from a version without active-project restoration, open the intended saved project once; active-project restoration applies to subsequent sessions. Check any recovery warning before starting New |
-| Job or assembly mark is outside the sheet | Mat dimensions, marks, translation, copies and production layout |
+| Job or assembly mark is outside the sheet | Mat dimensions, marks, translation, copies and sheet layout |
 | Editable import is unavailable | Use supported original content or Render for printing; inspect the reported limitation |
 | Bluetooth or USB device is missing | Exact model, supported transport, permissions and cable/adapter |
 | Command was sent but completion is uncertain | Inspect the machine and use its recovery/completion workflow |

@@ -1,8 +1,14 @@
 # Foil Studio setup and reviewer guide
 
-Google Play currently offers **0.1.162 (225)**. Google Play is reviewing **0.1.163 (230)** for production. See the [version guide](release-notes.md) for rollout updates. Google Play manages purchases and subscriptions.
+Android 0.1.194 (262). See the [version guide](release-notes.md) for published versions. Google Play manages purchases and subscriptions.
 
 ## English
+
+Use the preview or demo and stop before sending output. Cancelling the project offer must keep the original open.
+
+Try Sunshine in the project gallery. Compare Print only with Cut only before you use any material. In Check, compare Print only and Cut only. Apply the stickers. Select a whole sticker, copy it once and paste it into a gap. Leave room around the outline.
+
+Build a sticker sheet, add weeding frames and split lines, then copy one sticker into a free space. Reach Manual Print & Cut from Cut and align with an empty holder or a calibrated laser. Opening a .foil or .foil.json file from the artwork picker now offers to save a separate project. Check tool stages again after switching plotters.
 
 Select an object in Layers and choose Isolate selection. The surrounding artwork is dimmed while you edit. End isolation to work on the whole drawing again. Use the eye when you want to hide artwork on the mat and omit it from the preview and plotter jobs. In Object properties, the eye and the colour swatch sit beside the object count. Tap the swatch for presets or hue, saturation and brightness. Apply the colour, then save the object.
 
@@ -12,7 +18,7 @@ For a custom FluidNC build, select **DIY Plotters → Generic FluidNC**. Choose 
 
 1. Open **About application** to check the version and plan. Start in **Design** with a new project or an example from **Help & examples**.
 2. Try **Shape tools → Precision sketch** to draw a line or tangent arc with exact dimensions. Use **Add → Text** to preview arc text and font changes. For an editable drawing or traced image, use **Import cleanup** and review the result before adding it. Press F1 on a physical keyboard to open the **Keyboard shortcuts** lesson.
-3. In Design, open **Production layout** beside **Mat size**. Compare the preview and choose **Apply** to save production settings. In **Prepare**, choose the material, cutting mat and model, then open **Prepare jobs** to assign layers or objects and save the jobs.
+3. In Design, open **Sheet layout** beside **Mat size**. Compare the preview and choose **Apply** to save production settings. In **Prepare**, choose the material, cutting mat and model, then open **Prepare jobs** to assign layers or objects and save the jobs.
 4. For a hardware-free review, choose **FilmCut** in **Connection setup** and select **Start demo mode**. Use **Review job**, then open **Cut** to inspect the job and follow the demo prompts. With hardware, choose the exact compatible model and connection, check the loaded material and tool, and supervise the job.
 
 Free includes design, imports, editing and previews. Basic is a one-time purchase for named saves, export, printing and physical production. The Pro subscription includes Basic while active and adds Box and Craft wizard creation and regeneration. Open **Foil Studio plans** and use **Restore purchases** with the Google Play account used for the purchase. **Manage subscriptions** opens Google Play.
@@ -20,6 +26,12 @@ Free includes design, imports, editing and previews. Basic is a one-time purchas
 Under Connection, choose the exact plotter model and a compatible connection. For GCC Puma II, check direction with the tool raised. On CE LITE-50, the optional return moves to the prepared origin with the tool raised. Cut warns if the mat is wider than allowed by the selected profile. More includes the optional plotter support report.
 
 ## Polski
+
+Użyj podglądu lub trybu demonstracyjnego. Zakończ próbę przed wysłaniem zadania. Po anulowaniu otwarcia kopii powinien pozostać otwarty pierwotny projekt.
+
+Otwórz Słoneczko w galerii projektów. Zanim sięgniesz po materiał, porównaj widoki Tylko druk i Tylko cięcie. W zakładce Sprawdzenie porównaj Tylko druk i Tylko cięcie. Zastosuj naklejki. Zaznacz jedną razem z obrysem, skopiuj ją i wklej w wolne miejsce. Zostaw odstęp wokół obrysu.
+
+Przygotuj arkusz naklejek z ramkami i liniami podziału odpadu. Wklej dodatkową naklejkę w wolne miejsce. W zakładce Cięcie otwórz Ręczne Print & Cut i ustaw znaczniki za pomocą pustego uchwytu lub skalibrowanego lasera. Po wybraniu pliku .foil lub .foil.json podczas importu grafiki możesz otworzyć osobną kopię projektu. Po zmianie plotera sprawdź kolejność narzędzi.
 
 Wybierz obiekt w drzewie warstw i użyj polecenia Izoluj zaznaczenie. Na czas edycji pozostałe elementy są wyszarzone. Zakończ izolację, aby wrócić do całego rysunku. Ikona oka ukrywa obiekt na macie oraz wyłącza go z podglądu i zadań plotera. We właściwościach obiektu obok liczby obiektów znajdziesz oko i próbkę koloru. Dotknij próbki, aby wybrać kolor albo zmienić odcień, nasycenie i jasność. Zastosuj kolor i zapisz właściwości.
 
@@ -29,7 +41,7 @@ Dla własnej konstrukcji wybierz **Plotery DIY → Generic FluidNC**. Wybierz na
 
 1. Otwórz **O aplikacji**, aby sprawdzić wersję i plan. W **Projektowaniu** utwórz nowy projekt lub otwórz przykład w sekcji **Pomoc i przykłady**.
 2. Wybierz **Kształty → Szkic precyzyjny**, aby narysować odcinek lub łuk styczny o dokładnych wymiarach. W **Dodaj → Tekst** obejrzyj podgląd tekstu na łuku i zmień font. Przy imporcie edytowalnego rysunku lub wektoryzacji obrazu wybierz opcję w sekcji **Obróbka ścieżek** i sprawdź wynik przed dodaniem. F1 na fizycznej klawiaturze otwiera lekcję **Skróty klawiaturowe**.
-3. W Projektowaniu otwórz **Układ produkcji** obok ikony **Rozmiar maty**. Sprawdź podgląd i wybierz **Zastosuj**, aby zapisać ustawienia produkcji. W **Przygotowaniu** wybierz materiał, matę i model. Otwórz **Przygotuj zadania**, przypisz warstwy lub obiekty i zapisz zadania.
+3. W Projektowaniu otwórz **Układ na arkuszu** obok ikony **Rozmiar maty**. Sprawdź podgląd i wybierz **Zastosuj**, aby zapisać ustawienia produkcji. W **Przygotowaniu** wybierz materiał, matę i model. Otwórz **Przygotuj zadania**, przypisz warstwy lub obiekty i zapisz zadania.
 4. Do próby bez urządzenia otwórz **Konfiguracja połączenia**, wybierz **FilmCut**, a potem **Uruchom tryb demo**. Użyj **Sprawdź zadanie**, a potem w **Cięciu** obejrzyj zadanie i postępuj zgodnie z komunikatami demonstracji. Przy pracy z urządzeniem wybierz dokładny zgodny model i połączenie, sprawdź załadowany materiał i narzędzie oraz nadzoruj zadanie.
 
 Free obejmuje projektowanie, import, edycję i podglądy. Basic to jednorazowy zakup, który udostępnia zapis nazwanych projektów, eksport, druk i zadania na ploterze. Aktywna subskrypcja Pro obejmuje Basic oraz tworzenie i ponowne generowanie projektów za pomocą kreatorów pudełek i rękodzieła. Otwórz **Plany Foil Studio** i wybierz **Przywróć zakupy** na koncie Google Play użytym do zakupu. **Zarządzaj subskrypcjami** otwiera Google Play.
@@ -37,6 +49,12 @@ Free obejmuje projektowanie, import, edycję i podglądy. Basic to jednorazowy z
 W Połączeniu wybierz dokładny model i zgodny interfejs. W GCC Puma II sprawdź kierunek z podniesionym narzędziem. CE LITE-50 może opcjonalnie wrócić do ustawionego początku z podniesionym narzędziem. W Cięciu aplikacja ostrzega, gdy mata jest szersza, niż pozwala profil. W menu Więcej można przygotować opcjonalne zgłoszenie dotyczące plotera.
 
 ## Deutsch
+
+Nutze die Vorschau oder den Demomodus. Beende den Test vor der Ausgabe. Beim Abbrechen muss das ursprüngliche Projekt geöffnet bleiben.
+
+Öffne Sonnenschein in der Projektgalerie. Vergleiche Nur Druck und Nur Schnitt, bevor du Material einlegst. Vergleiche unter Prüfung die Ansichten Nur Druck und Nur Schnitt. Übernimm die Aufkleber. Kopiere einen ganzen Aufkleber samt Kontur und füge ihn in eine Lücke ein. Lass rundherum Platz.
+
+Erstelle Aufkleberbögen mit Entgitterrahmen und Trennlinien. Füge einzelne Aufkleber in Lücken ein. Unter Schneiden erreichst du Manuelles Print & Cut mit leerem Halter oder kalibriertem Laser. Wählst du beim Grafikimport eine .foil- oder .foil.json-Datei, kannst du eine Projektkopie öffnen. Prüfe nach einem Plotterwechsel die Werkzeugfolge erneut.
 
 Wähle ein Objekt im Ebenenbaum aus und isoliere die Auswahl. Die übrigen Objekte erscheinen beim Bearbeiten abgeblendet. Beende die Isolation, um wieder mit der gesamten Zeichnung zu arbeiten. Das Auge blendet ein Objekt auf der Matte und in der Vorschau aus und schließt es von Plotteraufträgen aus. In den Objekteigenschaften stehen Auge und Farbfeld neben der Objektanzahl. Tippe auf das Farbfeld für Farbvorgaben, Farbton, Sättigung und Helligkeit. Übernimm die Farbe und speichere die Eigenschaften.
 
@@ -46,7 +64,7 @@ Wähle für einen Eigenbau **DIY-Plotter → Generic FluidNC**. Wähle den in Fl
 
 1. Prüfe unter **Über die Anwendung** die Version und den Tarif. Beginne unter **Gestalten** mit einem neuen Projekt oder einem Beispiel aus **Hilfe und Beispiele**.
 2. Zeichne unter **Formwerkzeuge → Präzisionsskizze** eine Linie oder einen Tangentialbogen mit exakten Maßen. Unter **Hinzufügen → Text** kannst du gebogenen Text und Schriftänderungen in der Vorschau prüfen. Nutze beim Import bearbeitbarer Zeichnungen oder beim Nachzeichnen die **Importaufbereitung** und prüfe das Ergebnis vor dem Einfügen. F1 auf einer physischen Tastatur öffnet **Tastenkürzel**.
-3. Öffne unter Gestalten **Produktionslayout** neben **Mattengröße**. Prüfe die Vorschau und speichere die Produktionseinstellungen mit **Anwenden**. Wähle unter **Vorbereiten** Material, Schneidematte und Modell. Öffne **Aufträge vorbereiten**, weise Ebenen oder Objekte zu und speichere die Aufträge.
+3. Öffne unter Gestalten **Bogenaufteilung** neben **Mattengröße**. Prüfe die Vorschau und speichere die Produktionseinstellungen mit **Anwenden**. Wähle unter **Vorbereiten** Material, Schneidematte und Modell. Öffne **Aufträge vorbereiten**, weise Ebenen oder Objekte zu und speichere die Aufträge.
 4. Wähle für eine Prüfung ohne Gerät **FilmCut** unter **Verbindung einrichten** und tippe auf **Demomodus starten**. Tippe auf **Auftrag prüfen** und prüfe den Auftrag unter **Schneiden** anhand der Demo-Hinweise. Wähle bei der Arbeit am Gerät das genaue kompatible Modell und den passenden Anschluss. Prüfe das eingelegte Material und das Werkzeug. Beaufsichtige den Auftrag.
 
 Free umfasst Gestaltung, Import, Bearbeitung und Vorschauen. Der einmalige Kauf von Basic ermöglicht das Speichern benannter Projekte, Export, Druck und Aufträge am Gerät. Ein aktives Pro-Abonnement enthält Basic sowie die Erstellung und erneute Generierung mit den Schachtel- und Bastelassistenten. Öffne **Foil-Studio-Tarife** und wähle **Käufe wiederherstellen** mit dem beim Kauf verwendeten Google-Play-Konto. **Abonnements verwalten** öffnet Google Play.
@@ -54,6 +72,12 @@ Free umfasst Gestaltung, Import, Bearbeitung und Vorschauen. Der einmalige Kauf 
 Wähle unter Verbindung das genaue Modell und einen kompatiblen Anschluss. Prüfe beim GCC Puma II die Richtung mit angehobenem Werkzeug. Der CE LITE-50 kann optional mit angehobenem Werkzeug zum vorbereiteten Ursprung zurückkehren. Schneiden warnt bei einer für das Profil zu breiten Matte. Unter Mehr kannst du einen optionalen Plotterbericht erstellen.
 
 ## Español
+
+Usa la vista previa o el modo de demostración y detente antes de enviar el trabajo. Si cancelas la apertura de la copia, el proyecto original debe seguir abierto.
+
+Abre Solecito en la galería de proyectos. Compara Solo impresión y Solo corte antes de gastar material. En Comprobación, compara Solo impresión y Solo corte. Aplica las pegatinas. Copia una pegatina entera con su contorno y pégala en un hueco. Deja espacio a su alrededor.
+
+Crea hojas de pegatinas con marcos y líneas para retirar el sobrante. Pega una copia en un hueco. Abre Print & Cut manual desde Cortar y alinea la hoja con el soporte vacío o un láser calibrado. Al elegir un archivo .foil o .foil.json durante la importación de gráficos puedes abrir una copia del proyecto. Revisa las herramientas si cambias de plóter.
 
 Selecciona un objeto en Capas y aísla la selección. Los demás objetos se atenúan durante la edición. Sal del aislamiento para volver a trabajar con el dibujo completo. El ojo oculta el objeto en el tapete y lo excluye de la vista previa y de los trabajos del plóter. En las propiedades del objeto, el ojo y la muestra de color están junto al número de objetos. Toca la muestra para elegir un color o ajustar tono, saturación y brillo. Aplica el color y guarda las propiedades.
 
@@ -63,11 +87,13 @@ Para una máquina propia, selecciona **Plóteres DIY → Generic FluidNC**. Elig
 
 1. Consulta la versión y el plan vigente en **Acerca de la aplicación**. Empieza en **Diseñar** con un proyecto nuevo o un ejemplo de **Ayuda y ejemplos**.
 2. En **Herramientas de formas → Boceto de precisión**, dibuja una línea o un arco tangente con medidas exactas. En **Añadir → Texto**, previsualiza el texto en arco y los cambios de fuente. Para importar un dibujo editable o trazar una imagen, usa **Ajustar rutas al importar** y comprueba el resultado antes de añadirlo. F1 en un teclado físico abre **Atajos de teclado**.
-3. En Diseñar, abre **Disposición de producción** junto a **Tamaño del tapete**. Comprueba la vista previa y guarda los ajustes con **Aplicar**. En **Preparar**, elige material, tapete y modelo. Abre **Preparar trabajos** para asignar capas u objetos y guardar los trabajos.
+3. En Diseñar, abre **Distribución en la hoja** junto a **Tamaño del tapete**. Comprueba la vista previa y guarda los ajustes con **Aplicar**. En **Preparar**, elige material, tapete y modelo. Abre **Preparar trabajos** para asignar capas u objetos y guardar los trabajos.
 4. Para revisar sin equipo, elige **FilmCut** en **Configurar conexión** y pulsa **Iniciar modo demo**. Usa **Revisar trabajo**, comprueba el trabajo en **Cortar** y sigue las indicaciones de la demostración. Con un plóter, selecciona el modelo exacto compatible y la conexión adecuada, comprueba el material y la herramienta, y supervisa el trabajo.
 
 Free ofrece diseño, importación, edición y vistas previas. Basic es una compra única que añade proyectos guardados con nombre, exportación, impresión y producción con el plóter. Una suscripción Pro activa incluye Basic y permite crear y regenerar diseños con los asistentes de cajas y manualidades. Abre **Planes de Foil Studio** y elige **Restaurar compras** con la cuenta de Google Play utilizada para comprar. **Gestionar suscripciones** abre Google Play.
 
 En Conexión, selecciona el modelo exacto y una conexión compatible. En GCC Puma II, comprueba el sentido con la herramienta levantada. CE LITE-50 puede volver al origen preparado con la herramienta levantada. Cortar avisa si el tapete supera la anchura del perfil. En Más puedes preparar un informe opcional del plóter.
 
-[User guide](user-manual.md) · [Manual downloads](manual/README.md) · [Release status](release-notes.md)
+[User guide](user-manual.md) · [Manual downloads](manual/README.md) · [Release notes](release-notes.md)
+
+[Sticker sheet walkthrough in four languages](reviewer-walkthrough.md)

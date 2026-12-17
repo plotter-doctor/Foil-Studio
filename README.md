@@ -15,21 +15,23 @@ Create artwork, prepare material jobs and send them to a compatible plotter in t
 
 ## Versions
 
-Google Play currently offers **0.1.162 (225)**. Google Play is reviewing **0.1.163 (230)** for production. See the [version guide](docs/release-notes.md) for rollout updates.
+**0.1.194 (262)** is prepared for Google Play. The latest confirmed production release is **0.1.163 (230)**. See the [version guide](docs/release-notes.md) for rollout updates.
 
-Version 0.1.163 adds Generic FluidNC, the Prepare motion timeline and layer visibility. The [release notes](docs/releases/0.1.163.md) describe the update in four languages.
+Try the [first sticker sheet](docs/first-sheet.md) in 0.1.194. Start with the Sunshine project, check the printed artwork against its outline and fit six copies on the sheet. Add frames and split lines to peel away the spare vinyl in small sections.
+
+From Cut, open Manual Print & Cut and align the four marks with the empty tool holder or a calibrated laser. Check the tool sequence again if you change plotters. Read the [release notes in four languages](docs/releases/0.1.194.md).
 
 ## Artwork, materials and jobs
 
 Assign stock in **Layers → Edit layer → Material**. Objects inherit their layer's material; moving an object to another layer uses the destination stock. Materials remain reusable stock presets, while Object properties holds tool and process settings. New projects seed Default with the current material. Review warns when included cutting artwork has no material.
 
-Open Production layout beside Mat size in Design to preview copies, margins and weeding. In Prepare, open Prepare jobs and use the checklist beside each job to assign layers or objects. The layer material determines the jobs. In Cut, inspect the selected job with its assembly marks and complete the installed-stock, tool and mat checks before starting.
+In 0.1.194, open **Sheet layout** beside **Mat size** in Design to review copies, margins and weeding. You can also arrange copies while making stickers. In Prepare, open Prepare jobs and use the checklist beside each job to assign layers or objects. The layer material determines the jobs. In Cut, inspect the selected job with its assembly marks and complete the installed-stock, tool and mat checks before starting.
 
 The active project is saved on this device for background return and app restart. After restarting, review and confirm the physical stock and mat again. Export important work as a separate backup. [The guide](docs/user-manual.md#projects-languages-and-purchases) explains migration from versions that did not record the active project.
 
 Supported SVG/DXF and eligible PDF/EPS/AI/CDR inputs preserve supported original paths, solid colours and source layers. Use Import cleanup to reduce nodes, smooth curves or prepare paths for the plotter when importing an editable drawing or tracing an image. The larger vectorization preview offers the source image, overlay and vector views. PSD offers supported aligned pixel layers. Review the import preview and reported limitations. Knife calibration uses the selected stock, asks when a choice is needed, and leaves the source unchanged on cancellation.
 
-In 0.1.162, open Layers from the mat or Edit to select artwork hidden behind another shape. Isolate it while editing, or use the eye to control its presence in preview and plotter jobs. The Project menu can create a separate pen drawing for a chosen tip diameter.
+Open Layers from the mat or Edit to select artwork hidden behind another shape. Isolate it while editing, or use the eye to control its presence in preview and plotter jobs. The Project menu can create a separate pen drawing for a chosen tip diameter.
 
 ## Prepare paths and calibrate the knife
 

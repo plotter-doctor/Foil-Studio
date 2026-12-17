@@ -1,6 +1,6 @@
 # Google Play assets
 
-Original vector artwork prepared 28 September 2026. Captions reviewed 3 December 2026 for 0.1.162 (225). Google Play currently offers 0.1.162 (225). The icon uses the teal-and-white launcher mark. The feature graphic shows illustrative cutting paths. See the [version guide](../docs/release-notes.md).
+Original vector artwork prepared 28 September 2026. Captions reviewed 3 December 2026 for 0.1.162 (225). The icon uses the teal-and-white launcher mark. The feature graphic shows illustrative cutting paths. See the [version guide](../docs/release-notes.md).
 
 - `icon-512.png`: 512 × 512, RGBA PNG; store icon.
 - `feature-1024x500.png`: 1024 × 500, RGB PNG; feature graphic.
@@ -41,7 +41,7 @@ The retained 0.1.129 images still illustrate Design, Prepare, Cut and layers. Th
 
 ## 0.1.160 caption review
 
-The retained images keep their original capture version. The current guide shows where to find Production layout in Design, Prepare jobs in Prepare and the import cleanup and vectorization previews. Captions on the versioned captures preserve their original workflow and date. [Current workflow guide](../docs/user-manual.md).
+The retained images keep their original capture version. The 0.1.160 guide shows where to find Production layout in Design, Prepare jobs in Prepare and the import cleanup and vectorization previews. Captions on the versioned captures preserve their original workflow and date. [Current workflow guide](../docs/user-manual.md).
 
 ## 0.1.161 caption review
 
@@ -54,3 +54,9 @@ The archived images show the versions identified in their captions. In 0.1.162 t
 ## 0.1.163 caption review
 
 Use the full model name Generic FluidNC when showing the Z drive selector under DIY Plotters. Prepare captures can identify the motion timeline and blade-position control. Layers captions can point to the visibility eye. Retained screenshots keep their original version labels.
+
+## Sticker sheet in 0.1.194
+
+The [illustrated manuals](../docs/manual/README.md) show Sunshine in the project gallery, the selected design, six copies on the sheet and the Cut screen. The plotter is disconnected in these examples. The manual alignment shortcut opens setup. The pictures do not show a completed physical cut.
+
+[English](../store-assets/0.1.194/en-US.md) · [Polski](../store-assets/0.1.194/pl-PL.md) · [Deutsch](../store-assets/0.1.194/de-DE.md) · [Español](../store-assets/0.1.194/es-ES.md)

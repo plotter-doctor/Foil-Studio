@@ -1,8 +1,16 @@
 # Foil Studio release notes
 
+## 0.1.194
+
+**0.1.194 (262)** is prepared for Google Play. The latest confirmed production release is **0.1.163 (230)**.
+
+Make a sticker sheet with frames and split lines, fill a spare space with a single duplicate and start manual alignment from Cut. Opening a Foil Studio project from the artwork picker offers a separate project copy. Review jobs and tool changes whenever you switch machines.
+
+[Four-language release details](releases/0.1.194.md) · [First sheet](first-sheet.md) · [Manual downloads](manual/README.md)
+
 ## 0.1.163
 
-**0.1.163 (230)** was submitted for Google Play production review. It adds Generic FluidNC, a motion timeline in Prepare, a knife-setting position selector and layer visibility controls.
+**0.1.163 (230)** was published on Google Play on 5 December 2026. It adds Generic FluidNC, a motion timeline in Prepare, a knife-setting position selector and layer visibility controls.
 
 [Four-language release details](releases/0.1.163.md) · [Manual downloads](manual/README.md)
 

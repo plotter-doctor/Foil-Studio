@@ -1,6 +1,6 @@
 # Foil Studio
 
-User manual   /   Android 0.1.194 (262)
+User manual   /   Android 0.1.214 (282)
 
 Follow one design from the screen to the sheet. Explore the previews before connecting a plotter.
 
@@ -12,9 +12,9 @@ Follow one design from the screen to the sheet. Explore the previews before conn
 
 3.  In Check, compare Print only and Cut only. Apply the stickers. Select a whole sticker, copy it once and paste it into a gap. Leave room around the outline.
 
-4.  Open Cut → Manual Print & Cut or Prepare → Print & Cut. Check the four targets, sheet ID and paper margins. Print at 100%. The frames and split lines belong only in the cut. Match the paper code to the current session. If you reopen manual setup, print the new sheet.
+4.  In Prepare, choose Print & Cut, then manual alignment or a compatible USB camera. Check the four targets, sheet ID and paper margins. Print at 100%. A built-in sensor uses a different sheet.
 
-5.  Remove the tool. Sight through the empty holder or use a laser calibrated for it. Jog to A, then follow B, D and C. Automatic travel to A is optional where available. Wait for a complete stop before recording each position.
+5.  Remove the tool. Sight through the empty holder or use a laser calibrated for it. Jog to A, then follow B, C and D. Automatic travel to A is optional where available. Wait for a complete stop before recording each position.
 
 6.  Export a Foil Studio project to retain the layers, tools and jobs. An SVG shares the drawing.
 
@@ -54,7 +54,7 @@ Free includes design, import, editing, previews and one automatic recovery draft
 
 Restore purchases with the original Google Play account. If you bought the earlier paid app, email pratanczuk@gmail.com with your original Play order number before buying Basic again. After verification you can receive Basic at no extra cost.
 
-### See the workflow
+### See the workflow (screens from 0.1.194)
 
 - Gallery of stickers, flowers and mountains
 
@@ -318,7 +318,7 @@ Image tracing smooths pixel stair-steps into cutting paths while retaining corne
 
 Select editable artwork and choose Edit points. Drag a node to adjust the contour; zoom in for precise changes.
 
-Curve approximation in Application settings controls new circles, ellipses and Bézier curves, and arc-to-line conversion for plotters. Default: 0.01 mm; smaller values produce more segments. Exact FilmCut arcs and existing line drawings stay unchanged. Changing accuracy requires reviewing the job again. Device rounding adds its own error.
+Curve approximation in Application settings controls sampling and how arcs are sent as lines. The default is 0.01 mm. Smaller values add segments. The planner can follow a smooth series of short edges as an arc before knife compensation. It keeps sharp corners and the saved drawing. Device rounding adds its own error. Review the job after changing accuracy.
 
 Add → Bézier curve creates a curve from control points. Keep a copy before simplifying or smoothing a complex shape.
 
@@ -360,7 +360,9 @@ If Save does not close the editor, correct the highlighted pressure field. Its r
 
 Pressure units remain selectable for FilmCut and VEVOR. Changing units does not convert the number; check the force before saving.
 
-Objects use their assigned tool settings where supported by the selected model. Turn off Use tool defaults in Object properties to override them. Other models keep their saved values. HPGL/DMPL profiles use force and speed from the plotter panel; Object properties hides these values and the switch. Inspect or change assigned tool settings in Object properties.
+Objects inherit settings from their assigned tool. Turn off Use tool defaults in Object properties to set values for the selected plotter. Each model keeps its own values. For options unavailable in the app, use the plotter panel.
+
+If the Summa profile offers speed or pressure controls, enable them in Tool library. Otherwise use the plotter panel. In Object properties, turn off Use tool defaults to set them for that object. Speed applies to travel and cutting in steps of 10 mm/s. Pressure is in grams. Review each stage before starting. The plotter can keep a previous value when a switch is off. Job commands may leave the panel display unchanged.
 
 Objects keep their assigned tool snapshot. After editing a library tool, select its updated record in Object properties.
 
@@ -492,9 +494,11 @@ The red line shows where the knife will cut. Offset sets the space around the ar
 
 Paper size and margins carry over to Prepare. Check the margins again when you change printers. Print at 100% scale.
 
-Print artwork and alignment marks, then use the existing manual Print & Cut registration. Preview never starts a cut.
+Open Print & Cut in Prepare or on a prepared sheet in Cut. Choose the alignment method before printing. Foil Studio remembers it for each plotter profile.
 
-Choose the centre of the empty holder or a laser pointer calibrated for that holder. Only the laser uses the saved pointer offset.
+Choose the built-in sensor where supported. USB camera and manual alignment use the same four circles. Switch between them under the selected method during alignment. A sensor sheet needs a separate print.
+
+Choose the centre of the empty holder, a calibrated laser pointer or a compatible USB camera. Only the laser uses the saved pointer offset.
 
 Artwork and Contour show one sticker up close. Choose a cut shape and offset. For a silhouette, choose whether to cut internal holes.
 
@@ -542,7 +546,7 @@ The sheet capacity is based on size and spacing. An individual cut plan also has
 
 Check geometry and motion bounds. Review job retains all existing readiness and registration checks.
 
-The small crosshair in Design, the motion preview and Cut marks the plotter start point for the selected axes. With the default Puma II axes, it sits at the bottom right of the mat.
+The crosshair in Design, motion preview and Cut shows the sheet reference corner. Puma II defaults to the bottom right. Smart 1–4 use the top left of the grid. For manual Print & Cut, check marks A–D and the feed arrow before printing.
 
 Check small details, edge clearance and tool settings on a test piece.
 
@@ -574,17 +578,79 @@ Check that the code on the paper matches the sheet ID on screen. Reopening manua
 
 Draw a rectangle with a pen, measure X and Y between line centres, then enter both measurements. Keep controller scaling at 100%. Use the previous correction only if it was used for this test. New correction = test correction × requested / measured.
 
-For a prepared sticker sheet, choose Manual Print & Cut in Cut or Print & Cut in Prepare. Print and align the whole sheet before cutting.
+Open Print & Cut in Prepare or on a prepared sheet in Cut. Choose the alignment method before printing. Foil Studio remembers it for each plotter profile.
+
+Choose the built-in sensor where supported. USB camera and manual alignment use the same four circles. Switch between them under the selected method during alignment. A sensor sheet needs a separate print.
+
+Print one sheet without scaling. The dimensions include the four 12 mm targets. Load the arrow first and leave a margin at each end for the rollers.
+
+Check the centre of each mark at standstill. The coordinates show commands sent to the plotter. For laser alignment, calibrate the pointer for this holder in Plotter calibration.
+
+A is a layout guide. If the origin is unknown, the crosshair is hidden. Check zero and select the axes before printing. Reprint if A moves.
+
+Turn off rotation and mirroring. On Graphtec roll cutters with X along the feed direction, load from the rear. Check the origin again if you change the loading direction.
+
+Manual Print & Cut starts at A at the top left. The optical sensor uses 4 marks on Cameo 5 Alpha, Alpha Plus and Pro MK-II, and 3 on other Cameo and Portrait models. Print again if you change models.
 
 Jogging and moves to marks can go beyond the project mat. Check the origin and material before moving. Without a known position, the app cannot check where a relative step will end.
 
-Choose the centre of the empty holder or a laser pointer calibrated for that holder. Only the laser uses the saved pointer offset.
+Choose the centre of the empty holder, a calibrated laser pointer or a compatible USB camera. Only the laser uses the saved pointer offset.
 
-Check the margins and print at actual size. Verify the starting position and use the arrows to reach A. Where available, you can enable automatic approach and press Move to A. The other moves use the shift measured at A. Fine-tune B, D and C with the arrows. Capture each mark only after the plotter stops.
+For camera alignment, connect one USB camera and open the preview. Allow camera access and, if Android asks, USB device access.
 
-The fourth mark checks alignment within 0.50 mm. Fit the tool without moving the sheet, then confirm Start cutting. Use one holder; tool changes with different physical offsets require a new alignment.
+Use a camera Android lists as external or a UVC camera with USB ID 1908:2311 in direct mode. Check the preview before alignment.
 
-Reconnecting, moving material, editing the project or leaving the app expires manual alignment. Start again instead of reusing old positions. Position tracking is based on commands and operator observation, not an optical sensor.
+With the camera centred on the tool axis, choose Find A and measure all four marks. On supported Silhouette plotters with direct USB and dotted marks, the app calibrates at A with two 1 mm moves, then measures through D. If it pauses, use the arrows to bring the mark into view and continue. A steady partial ring with the cross and dot can be enough at A and B. Cutting needs separate approval. Use step-by-step alignment for an offset mount.
+
+Load the sheet arrow first. Leave extra mat or material at both ends of the Y axis so the rollers keep their grip when the tool reaches either end.
+
+Print at 100%. On roller-fed plotters the tool and rollers are spaced apart. Allow for that distance in the top and bottom margins or use a longer mat. The clearance depends on the plotter.
+
+Design shows A nearest the configured plotter origin. Follow A, B, C and D clockwise. If the sheet is offset on the mat, use the arrows to reach A. Capturing A and B helps correct a slight tilt.
+
+Check the origin and sheet position before enabling the optional move to A. Check each path, wait for the plotter to stop and fine-tune the centre with the arrows before capturing.
+
+Use the arrows to centre the empty holder over A. Fit the camera in that holder without moving the carriage or sheet.
+
+Leave slack in the cable. Keep the camera height and tilt fixed. At standstill, measure A to locate the blade axis.
+
+Move 1–5 mm horizontally and measure A again. Then move 1–5 mm vertically and measure once more. Start with 1 mm to keep the ring in view.
+
+Show one complete mark without glare. The green circle tracks the mark. The orange cross shows the knife axis. They can be offset.
+
+On supported Silhouette plotters, a move to A or B can include one correction up to 6 mm when the camera sees the arc, cross and dot. A needs direct USB mode. B uses the calibrated axes. Wait for standstill and check the whole ring. Use the arrows if needed.
+
+With TOP at the top, each ring has a dot at the upper right. Foil Studio compensates for rotation about the blade axis. On older sheets without dots, enable older marks and keep the angle fixed.
+
+The contrast threshold starts at 12. In Lighting and threshold, adjust the lamp over a mark and set a reference or use the slider. Closing the preview clears the reference and restores 12.
+
+Confirm the mark and standstill each time. With dots, the last calibration reading also captures A. Where available, capture and move advances one mark. Wait for actual motion to finish before confirming again.
+
+For dotted marks the camera averages two sets of three frames. If D differs by at most 1.20 mm, the app fits all four marks with up to 0.30 mm per corner. The same 1.20 mm limit at D applies to other methods. Flatten wrinkled sheets before use.
+
+C uses the angle and scale of A–B. Check the centre of C. The move to D uses separate X and Y scales from A, B and C. Each must be 80–120%.
+
+If a target is out of range, compare it with the last commanded position. Check the path before using the arrows. If you move the sheet or change the origin, start alignment again.
+
+After the alignment check passes, remove the camera and fit the tool without moving the carriage or sheet. A different tool offset requires a new alignment.
+
+Repeat alignment after reconnecting, moving the material, editing the project or leaving the app. A successful D check cannot rule out a constant shift of the knife axis. Test with a pen first.
+
+### Print & Engrave
+
+Try this example — Print & Engrave
+
+Import a vector, draw a shape or trace a scan. Scale the closed outline to the actual item size. Select holes together with the outer edge.
+
+If tracing a drawn line gives two edges, split the contours and keep the actual outer edge and any real holes. Disable the extra line.
+
+Select the outline and choose Print & Engrave in Edit. Set a margin for edges and holes. Use a single material and one engraving tool.
+
+Select the design inside the outline and choose Engraving fill. Choose a passive tip and check its actual mark width. Solid fill uses that width as the spacing. Choose parallel or crossed lines to set your own spacing.
+
+Draw the outline with a pen and pause to attach the item, or print at 100% and align A–D manually or with a USB camera. Keep the mat still when fitting the item and changing tools. Test on scrap first.
+
+Alignment preserves dimensions. Check D within 0.50 mm. Reprint if the scale differs by more than 1% or a corner shifts by more than 0.50 mm.
 
 ### Optical Print & Cut
 
@@ -594,9 +660,11 @@ Mark settings are saved with the project. Reopening Cut requires printing and co
 
 Optical Print & Cut omits the blade-setting stroke and cut-only mirroring so paths match the printed sheet. Ordinary jobs keep their existing settings.
 
-In Cut, open Advanced settings, then Silhouette options and enable Optical Print & Cut. Set mark positions, print the registered sheet at actual size, then confirm it is loaded. Editing the project or marks requires a new print. XY corrections apply only in the app, in printed-sheet coordinates.
+Choose Start drawing for a pen and Start cutting for a knife. Check the tool at each change. Pen-only jobs hide Blade in Prepare.
 
-Print the current sheet at 100%, aligned to the top-left paper corner. Printer margins must leave all marks visible. Keep artwork 22 mm inside the marks. A fresh three-mark scan runs before each stage; failed scans never authorize cutting.
+In Prepare, open Print & Cut and choose Built-in plotter sensor. The app fits the marks and moves artwork and outlines together without scaling. In Cut, print the registered sheet and confirm loading. Reprint after edits or switching between sensor and circular marks. Adjust mark positions and XY corrections in Silhouette options.
+
+Print at 100% from the top left. Keep all marks visible and artwork at least 22 mm inside them. Each stage starts with a new scan. A failed scan blocks cutting. If scan replies conflict, wait for the plotter to stop, reconnect and scan the sheet again.
 
 Advance material moves the loaded sheet with the tool raised and sets a new origin. It requires a clear path and confirmation of standstill afterwards. Use the plotter panel to load or eject. Optional return to origin runs after the final stage.
 
@@ -622,7 +690,7 @@ In Prepare, open Blade to set a 2 mm stroke on scrap for this plotter. Puma II s
 
 In Prepare, tap the play icon at the bottom to watch the job. A solid dot follows the working tool. A ring shows travel with the tool raised. Pause, drag the timeline or tap the speed multiplier. Drag the mat to pan and pinch to zoom. Timing is approximate.
 
-Foil Studio reorders independent contours to shorten travel. Each keeps its direction, knife compensation and passes.
+To shorten travel, Foil Studio can reorder contours, move the start of imported paths and alternate passes on open paths.
 
 Preview each job separately in Prepare. The dot shows the active pen color. Tap the stage number to jump to another tool. The repeat icon shows the current pass on a contour.
 
@@ -634,7 +702,7 @@ In Sheet layout, choose the copy count or fill the sheet. Adjust the rotation, g
 
 Check geometry and motion bounds. Review job retains all existing readiness and registration checks.
 
-The small crosshair in Design, the motion preview and Cut marks the plotter start point for the selected axes. With the default Puma II axes, it sits at the bottom right of the mat.
+The crosshair in Design, motion preview and Cut shows the sheet reference corner. Puma II defaults to the bottom right. Smart 1–4 use the top left of the grid. For manual Print & Cut, check marks A–D and the feed arrow before printing.
 
 Review the job in Cut, change tools when prompted and start the job explicitly.
 
@@ -662,7 +730,7 @@ Save the jobs in Prepare. In Cut, choose a job to preview its artwork and assemb
 
 About application shows the current Free, Basic or Pro plan. This updates when the app receives a purchase or subscription change.
 
-In Plotter connection, choose vendor, model and connection, then select a device and Connect. Device lists refresh automatically while disconnected and the app is visible; Refresh devices starts another search. Grant Bluetooth access when requested. For USB, choose Connect and allow Android access; the connection continues automatically. Protocol settings and FilmCut connection options are grouped below. Disconnect before changing the plotter. Connected confirms the link, not completed movement. Auto-connect uses the last successful connection for the selected plotter. USB needs Android access and a uniquely identified device. Some USB plotters without a serial number need a new connection after unplugging. Disconnect pauses retries. Auto-connect never resumes a job.
+In Plotter connection, choose vendor, model and connection, then select a device and Connect. Device lists refresh automatically while disconnected and the app is visible; Refresh devices starts another search. You can switch connection types during a search. Select a device from the new list. Grant Bluetooth access when requested. For USB, choose Connect and allow Android access; the connection continues automatically. Protocol settings and FilmCut connection options are grouped below. Disconnect before changing the plotter. Connected confirms the link, not completed movement. Auto-connect uses the last successful connection for the selected plotter. USB needs Android access and a uniquely identified device. Some USB plotters without a serial number need a new connection after unplugging. Disconnect pauses retries. Auto-connect never resumes a job.
 
 FilmCut job G-code applies only to FilmCut. Saved Header and Footer commands remain available when you switch back; other plotters do not send them.
 
@@ -705,6 +773,8 @@ Use a pen in the cutting holder to draw the cross. Without moving the sheet or c
 Enter the measured displacement for this holder. Saving replaces the laser calibration for this plotter profile.
 
 Calibration is saved per selected profile. Review the saved values in Plotter calibration before drawing another test.
+
+Calibrate the USB camera in Manual Print & Cut for each alignment. If the mount shifts, start again.
 
 Native optical alignment supplies the axis transform. Saved X/Y correction is used for ordinary and manually aligned cuts.
 
@@ -754,6 +824,8 @@ In Tool library, choose a ball diameter, Contour only or Full area, line spacing
 
 Select text, a shape, SVG or clipart and choose the tool in Object properties. The preview shows the front. Debossing presses the front. Embossing presses the back in a separate mirrored job. Full area adds lines inside closed contours and skips holes.
 
+Assign one ball tip. In Edit, select the closed outline of the blank and choose Material template. Print at 100% or use the matching jig. Face the tip with the front for Debossing or the back for Embossing. The back is already mirrored. Confirm the side, align A–D and check the tool. Repeat alignment after turning the material.
+
 Use a 60 × 30 mm scrap. The dots mark one, two or three passes at the same pressure. Check the front and save the best pass count in Tool library.
 
 Objects keep their assigned tool snapshot. After editing a library tool, select its updated record in Object properties.
@@ -784,7 +856,9 @@ Regeneration can replace manual edits. Read the confirmation and assembly instru
 
 Open Details for setting explanations. In the box wizard, open Assembly for folding instructions.
 
-Choose a family and construction, enter the box size and check stock thickness. In Review and create, inspect the flat sheet and adjust placement beside existing artwork. Reopen a saved box to activate its other sheets.
+Tap the box picture to choose a design. Use the heart for favorites and the filters for glue or sheet fit. Check size and stock thickness. In Review and create, inspect the flat sheet and adjust placement beside existing artwork. Reopen a saved box to activate its other sheets.
+
+In Panel window, enable the cut-out and tap its shape. Check the outline and leave space around folds and locks.
 
 Box cuts keep their order. Consecutive operations with the same knife and settings run from one start. A settings change pauses the job so you can check the next stage with the knife still installed.
 
@@ -816,6 +890,36 @@ Raise the four sloping walls and glue each side tab inside its neighbour. Fold t
 
 Glue the side seam and let it dry. Fold the short bottom flaps inward, then the slotted flap. Fold the opposite flap and ease its tongue through the slot. Check the shoulders inside before closing the top. Test the floor with the intended contents.
 
+Lock the side, fold the small flaps and tuck both ends.
+
+Lock the side. Fold the short flaps, then the slotted floor and both catches. Tuck the lid.
+
+Lock the side and three-step floor. Align both handles and fold the catch through both slots. Test before carrying.
+
+Raise the walls. Fold in the sides and the slotted flap, then fasten the opposite tongue.
+
+Raise the three walls. Close the triangular lid and lock both side tabs. Length is the hinged edge, width the distance to the tip.
+
+Thread a ribbon through all four holes. Raise the faces and tie the ribbon above the tip.
+
+Lock the side. Fold the short flaps, the slotted flap, then the catch. Leave the scalloped rim open. Use wrapped contents.
+
+Lock the side and three-step floor. Double the hanging tab outwards, align the holes and tuck the lid. Test the load.
+
+Lock the side and three-step floor. Bring the roof edges together and pass the tab through both slots.
+
+Fold the ears inside and lock the eight walls over them. Repeat for the lid and check the fit.
+
+Lock the side and three-step floor. Tie a ribbon through the side holes. Fold the short flaps and fasten the front catch. Test the ribbon before lifting.
+
+Lock the side and three-step floor. Join the roof edges and fasten the tab. Paper decoration only. Keep away from flames and heat.
+
+Lock the side and three-step floor. Fold the short top flaps. Raise the petals together and fasten the centre tab.
+
+Lock the side and three-step floor. Fold the short flaps. Align the wings and pass the centre tab through both slots.
+
+Lock the side and three-step floor. Fold the short flaps, lift both bow panels and secure the knot through both slots.
+
 <a id="chapter9"></a>
 
 ## 09    Connect a plotter
@@ -828,23 +932,37 @@ Home raises the tool and returns to the logical origin established for this conn
 
 Review the tool sequence before starting. Fit and confirm the first tool. After each stage, wait until all movement stops and confirm completion. The next tool stays visible in Cut: choose Change tool, fit it and confirm before starting its stage. Uploading data does not confirm finished motion. Keep the material in place during tool changes.
 
-On Summa S One S1D60, disable XON/XOFF if the connection allows it. Connect, then use Read material bounds while the plotter is idle. Compare the reported command axes with the loaded area and set the project mat manually.
+On a Summa, connect both ways with XON/XOFF off. With the tool raised and the plotter idle, read material bounds once per connection. In the motion preview, tap the ruler. In Prepare, open Cutting mat to apply the working width. The app shows mat width on X and feed on Y. Check the sheet length separately. Diagnostics shows the original plotter axes. Reconnect after reloading. If Read settings is available in Machine control, use it before changing the tool, speed or pressure. Changes affect the active plotter configuration. Confirm each tool change on the plotter, then continue in the app and check the new pressure.
+
+If the Summa profile offers speed or pressure controls, enable them in Tool library. Otherwise use the plotter panel. In Object properties, turn off Use tool defaults to set them for that object. Speed applies to travel and cutting in steps of 10 mm/s. Pressure is in grams. Review each stage before starting. The plotter can keep a previous value when a switch is off. Job commands may leave the panel display unchanged.
+
+For Summa OPOS, check the margins for your model. Allow at least 10 mm on the left, right and front (20 mm recommended) and 40 mm at the rear. These edge margins apply to OPOS only.
+
+Select the exact Summa model and HPGL. For D60/U and D120/U choose D60 and D120 respectively. Set the cutter to Standard. Choose USB plotter interface and Summa · USB Standard.
+
+USB Standard supports cutter ports 1–4. Select Verify model in Machine control after each connection. Check the tool and settings on the panel. USB was tested on a D60/U. Other models require a compatible interface and matching model reply. Printer Uni only sends data. Return to origin raises the tool and goes to the working zero. Check the path first.
+
+In Panel window, enable the cut-out and tap its shape. Check the outline and leave space around folds and locks.
 
 Box cuts keep their order. Consecutive operations with the same knife and settings run from one start. A settings change pauses the job so you can check the next stage with the knife still installed.
 
-VEVOR KH, KI, SK, KW, X, Y and B models use one DMPL profile per model. Smart models keep their own protocol. Direct USB uses USB printer interface with XON/XOFF off by default; grant Android access. The same connection and movement handling applies to all these DMPL profiles. Choose the model again if an older HPGL profile is no longer listed. Check axes and prepare the job again. Set the actual loaded work area; an unspecified width is not a verified limit. HPGL/DMPL Machine control is available in Free. Starting a job requires Basic.
+VEVOR KH, KI, SK, KW, X, Y and B models use one DMPL profile per model. Smart models keep their own protocol. Direct USB uses USB printer interface with XON/XOFF off by default; grant Android access. Check the origin for the selected DMPL model. Choose the model again if an older HPGL profile is no longer listed. Check axes and prepare the job again. Set the actual loaded work area; an unspecified width is not a verified limit. HPGL/DMPL Machine control is available in Free. Starting a job requires Basic.
+
+On KH-1350A and KI-1350, set ORIGIN on the plotter for the loaded sheet. Confirm it in the app before moving. Choose Same sheet only if the sheet and zero are unchanged. After reloading or changing zero, choose New sheet or changed ORIGIN and repeat the check. The app cannot detect a manual reload. Keep the same sheet in place between stages.
 
 Draw a rectangle with a pen, measure X and Y between line centres, then enter both measurements. Keep controller scaling at 100%. Use the previous correction only if it was used for this test. New correction = test correction × requested / measured.
 
 Use a pen in the cutting holder to draw the cross. Without moving the sheet or changing the origin, raise the pen and move the laser pointer to the cross centre. Confirm standstill after moving. The saved pointer offset is used only for manual laser alignment; ordinary cuts are not shifted.
 
-In Plotter connection, choose vendor, model and connection, then select a device and Connect. Device lists refresh automatically while disconnected and the app is visible; Refresh devices starts another search. Grant Bluetooth access when requested. For USB, choose Connect and allow Android access; the connection continues automatically. Protocol settings and FilmCut connection options are grouped below. Disconnect before changing the plotter. Connected confirms the link, not completed movement. Auto-connect uses the last successful connection for the selected plotter. USB needs Android access and a uniquely identified device. Some USB plotters without a serial number need a new connection after unplugging. Disconnect pauses retries. Auto-connect never resumes a job.
+In Plotter connection, choose vendor, model and connection, then select a device and Connect. Device lists refresh automatically while disconnected and the app is visible; Refresh devices starts another search. You can switch connection types during a search. Select a device from the new list. Grant Bluetooth access when requested. For USB, choose Connect and allow Android access; the connection continues automatically. Protocol settings and FilmCut connection options are grouped below. Disconnect before changing the plotter. Connected confirms the link, not completed movement. Auto-connect uses the last successful connection for the selected plotter. USB needs Android access and a uniquely identified device. Some USB plotters without a serial number need a new connection after unplugging. Disconnect pauses retries. Auto-connect never resumes a job.
 
 Connect Puma II once and enable auto-connect. When you plug it back in, allow USB access if Android asks. The app reconnects once access is granted.
 
-USB printer interface supports one-way and two-way raw connections. One-way connections disable XON/XOFF and buffer queries. If a device offers several interfaces, select the one documented for the plotter. Match its language; USB detection does not identify HPGL or DMPL. IEEE 1284.4 is unavailable; vendor-specific USB is limited to explicitly supported GCC devices. Use USB–serial for serial adapters.
+USB printer interface supports one-way and two-way raw connections. One-way connections disable XON/XOFF and buffer queries. If a device offers several interfaces, select the one documented for the plotter. Match its language. USB detection does not identify HPGL or DMPL. IEEE 1284.4 is unavailable. The USB plotter interface also supports selected GCC devices and compatible Summa Standard interfaces. Use USB–serial for serial adapters.
 
 After connecting through a USB printer interface, open USB device information to read the reported product, manufacturer, model and command languages. The optional IEEE 1284 Device ID query may be unavailable; the connection still works. These details do not uniquely identify a unit or verify its plotter language. Choose the model and language yourself.
+
+If the reported model changes, automatic reconnect stops. Check the device and profile, then connect manually.
 
 For CE LITE-50, choose its Graphtec profile and USB connection. Keep the profile axes: X forward, Y right. Match the project mat to the usable area of the loaded material.
 
@@ -890,7 +1008,7 @@ Set condition priority to PROGRAM on the plotter. The app sends these values whe
 
 On the SK-720L, choose Return to origin at the start of each Machine control session to enable the arrows and tool buttons.
 
-Skycut, USCutter and Teneth presets support basic cutting and pen jobs. Set the active tool, force and speed on the plotter. Camera alignment and automatic tool changes require additional model-specific support.
+Skycut, USCutter and Teneth presets support basic cutting and pen jobs. Set the active tool, force and speed on the plotter. Built-in camera alignment and automatic tool changes require additional model-specific support.
 
 If the first buffer check fails before the job is sent, check the plotter panel and reconnect. After a transfer interruption, stop the plotter on its panel and confirm that it is stationary before preparing a fresh job.
 
@@ -900,15 +1018,29 @@ In Generic Cut, the percentage measures data sent, not completed motion. After a
 
 Choose the exact vendor and model, or Generic with HPGL or DMPL when no preset is listed. Named presets define language, scale and available connections; they do not identify the attached device. Graphtec includes Craft Robo with its own connection workflow. VEVOR Smart uses its own protocol; KH, KI and SK presets use the language shown for that model. Match the plotter panel settings shown in Protocol settings. Set the loaded working area, tool, force and speed on the plotter. USB availability depends on the selected model. Choose one of its available connections.
 
-For named HPGL/DMPL profiles, check Coordinate axes before moving. These are the positive command directions viewed from the front: forward means away along the feed axis. Presets use documented axes where available; otherwise choose explicitly. Match the origin on the device and turn off device rotation, mirroring and scaling. Check a small pen-up movement before a job. Serial requires a supported USB–serial adapter; other options use a transparent SPP adapter or raw TCP bridge.
+For Generic HPGL or DMPL, choose the coordinate axes before connecting. Forward means away from you along the feed path. Check the axes on named models too. On KH-1350A and KI-1350, confirm ORIGIN on the panel. Disable rotation, mirroring and scaling. Test a short move with the tool raised.
 
 For HPGL/DMPL, enable XON/XOFF or ESC.B only when the device and connection support it, and set the transfer rate for the buffer. Machine control uses the shared jog and tool-lift controls. Stop sending closes the link; stop buffered motion on the plotter panel. Confirm standstill after a job or when leaving manual control. Each tool stage starts separately; interrupted jobs never resume automatically.
+
+### Generic grblHAL
+
+Try this example — Pen check
+
+Choose DIY Plotters → Generic grblHAL and select a machine. Connect by TCP or USB serial at 115200 baud. Check the travel limits in Diagnostics.
+
+Set the material length on the project mat for each job.
+
+Home the required axes and load the sheet. Check the XY origin and calibrate the installed tool for this material and backing. Test with a pen first.
+
+Check the machine coordinates before starting. After an alarm or lost connection, check the tool and references before preparing a new job.
 
 ### GCC plotters
 
 Try this example — GCC two-tool example
 
 Choose the exact GCC model and verify the coordinate axes with a small raised-tool move. Puma II profiles default to X forward and Y left. On Puma II-60 over USB, expand Cutting mat in Prepare, choose Read material bounds, then Use as mat to apply the reported size. Machine control supports repeated jogs, tool up/down and Return to origin. This returns to the prepared origin; it does not find a limit switch or restart the electronics. Reconnect after moving the head from the plotter panel.
+
+On i-Craft and i-Craft 2.0, align the sheet at the top left of the grid. A defaults to the bottom right until you select axes. Check Origin Point on the machine and reprint if A moves.
 
 Before using RS-232C on a Puma II, unplug the USB cable from the plotter. An active USB connection disables the serial port.
 
@@ -920,13 +1052,13 @@ On RX II-61 (Creasing), enable app settings in each tool record to choose the ho
 
 Read material bounds is an optional idle query, available once per connection. It reports command-axis X and Y spans, not head position. Compare them with your selected coordinate axes and loaded mat; the query never changes the project. If the plotter does not reply, enter the usable mat size manually.
 
-GCC uses manual Print & Cut with the empty holder or a calibrated laser pointer. Automatic AAS marks, segment scanning, automatic dual-holder switching, cut-off and hardware reset are not available. i-Craft and Nautilus use distinct command framing. These profiles still need a physical raised-tool check on your machine. A completed transfer does not confirm stopped motion.
+GCC uses manual Print & Cut with the empty holder, a calibrated laser pointer or a compatible external USB camera. Automatic AAS marks, segment scanning, automatic dual-holder switching, cut-off and hardware reset are not available. i-Craft and Nautilus use distinct command framing. These profiles still need a physical raised-tool check on your machine. A completed transfer does not confirm stopped motion.
 
 ### Roland CAMM-1
 
 Try this example — CAMM-1 pen rectangle
 
-Choose Roland and the model printed on the plotter. For CM, CX and PNC machines, select CAMM-GL III mode 2 where available. Match the coordinate axes and origin before moving the tool.
+Select your Roland model. Use CAMM-GL III mode 2 where available. PNC-1100 and PNC-1800 show A at the lower left after loading with rotation off. Check zero again after Feed Page.
 
 For a PNC serial connection, choose USB–serial adapter and match the baud rate, data bits, parity and stop bits to the plotter.
 
@@ -968,7 +1100,27 @@ Choose DIY Plotters → Generic FluidNC for a custom build. Set the project mat 
 
 Try this example — Silhouette / Craft Robo first job
 
-In Plotter connection, choose vendor, model and connection, then select a device and Connect. Device lists refresh automatically while disconnected and the app is visible; Refresh devices starts another search. Grant Bluetooth access when requested. For USB, choose Connect and allow Android access; the connection continues automatically. Protocol settings and FilmCut connection options are grouped below. Disconnect before changing the plotter. Connected confirms the link, not completed movement. Auto-connect uses the last successful connection for the selected plotter. USB needs Android access and a uniquely identified device. Some USB plotters without a serial number need a new connection after unplugging. Disconnect pauses retries. Auto-connect never resumes a job.
+Open Print & Cut in Prepare or on a prepared sheet in Cut. Choose the alignment method before printing. Foil Studio remembers it for each plotter profile.
+
+On Portrait and Cameo, raise the tool. In Manual test settings, choose Apply speed for the selected holder. Tool down sends the force. Jobs use their own settings. Return to origin moves to the current (0, 0).
+
+In Plotter connection, choose vendor, model and connection, then select a device and Connect. Device lists refresh automatically while disconnected and the app is visible; Refresh devices starts another search. You can switch connection types during a search. Select a device from the new list. Grant Bluetooth access when requested. For USB, choose Connect and allow Android access; the connection continues automatically. Protocol settings and FilmCut connection options are grouped below. Disconnect before changing the plotter. Connected confirms the link, not completed movement. Auto-connect uses the last successful connection for the selected plotter. USB needs Android access and a uniquely identified device. Some USB plotters without a serial number need a new connection after unplugging. Disconnect pauses retries. Auto-connect never resumes a job.
+
+Portrait and Cameo start at the top left. Load the top edge first. Check older projects for rotation or mirroring before starting.
+
+Manual Print & Cut starts at A at the top left. The optical sensor uses 4 marks on Cameo 5 Alpha, Alpha Plus and Pro MK-II, and 3 on other Cameo and Portrait models. Print again if you change models.
+
+With Portrait 2 stationary and the tool raised, choose Read plotter in Machine control to check the model, firmware and status.
+
+On Portrait 2 V1.10 over Bluetooth, Read plotter also shows speed, blade offset and controller range. Measure the mat separately.
+
+Portrait 2 can report that the controller is ready even without paper. Check the sheet before moving the tool.
+
+On other Portrait and Cameo models, choose Read status. After a busy or no-media warning, check the plotter and read again before starting.
+
+The entire project mat must fit the plotter, even for a small drawing. Portrait 2 accepts widths up to 203.2 mm. If the mat is too large, use Resize mat in Prepare, then review the job again.
+
+Select the loaded mat size. Portrait 4 uses 8.5 × 12 in, Cameo Plus 15 × 15 in and Pro 24 × 24 in. The usable width can be smaller. Confirm the sheet again after a mat change.
 
 Machine control uses the same arrow pad for all plotters. Choose a jog distance: 0.1, 1, 5, 10, 50 or 100 mm, or the saved distance. Distance options stay in one row. Confirm the first manual action, then jog or lift/lower the tool without repeating that confirmation. FilmCut homing and work-origin changes always require separate confirmation. FilmCut pressure uses PWM, VEVOR Smart uses grams, Silhouette uses its native force scale, and HPGL/DMPL plotters use their panel settings. Manual pressure for VEVOR Smart 1–4 starts at 250 g and is adjustable within 250–500 g. On VEVOR Smart, Tool up requests a 0.025 mm carriage step left and an equal step right. Keep clearance on both sides of the carriage. On VEVOR models other than Smart, tool buttons request a small carriage step and return. Tool down may lift again at rest; later jogs use the requested tool state. After moving this plotter from its panel, reconnect before using app controls. Later jogs retain the tool state. FilmCut and Silhouette wait for controller readiness; VEVOR Smart and HPGL/DMPL require standstill confirmation when leaving a manual session. After Stop or an error, check the plotter before continuing. Stop sending cannot stop buffered HPGL/DMPL motion. Load material using the plotter panel.
 
@@ -976,35 +1128,49 @@ Jogging and moves to marks can go beyond the project mat. Check the origin and m
 
 Cut keeps a large preview visible. Edit tools and passes in Object properties. Advanced settings contains mat settings, optical registration, return to origin and device-ready completion.
 
-For Bluetooth LE, enable Bluetooth in Android and choose Bluetooth LE in Connection. Device lists refresh automatically and keep your selection until you change the model or connection. Choose Refresh devices to grant access or search again. Choose USB in Connection to search USB devices only. Initial BLE error 133 allows up to three connection attempts. Later failures never replay commands or resume a job.
+For USB, choose USB in Connection. If the plotter disappears, reconnect the cable and choose Refresh devices.
+
+Wait for the USB list. Select the plotter if needed and choose Connect. Allow access if Android asks.
+
+For Bluetooth LE, enable Bluetooth in Android. Select Bluetooth LE and choose Refresh devices to grant access or scan again.
+
+The list keeps your Bluetooth LE selection between scans. You can choose Connect during an automatic scan. Initial BLE error 133 allows up to three connection attempts.
+
+If the reported model changes, automatic reconnect stops. Check the device and profile, then connect manually.
 
 Mark settings are saved with the project. Reopening Cut requires printing and confirming the current sheet again; alignment and loading confirmations are never restored automatically.
 
 Optical Print & Cut omits the blade-setting stroke and cut-only mirroring so paths match the printed sheet. Ordinary jobs keep their existing settings.
 
-In Cut, open Advanced settings, then Silhouette options and enable Optical Print & Cut. Set mark positions, print the registered sheet at actual size, then confirm it is loaded. Editing the project or marks requires a new print. XY corrections apply only in the app, in printed-sheet coordinates.
+Choose Start drawing for a pen and Start cutting for a knife. Check the tool at each change. Pen-only jobs hide Blade in Prepare.
 
-Print the current sheet at 100%, aligned to the top-left paper corner. Printer margins must leave all marks visible. Keep artwork 22 mm inside the marks. A fresh three-mark scan runs before each stage; failed scans never authorize cutting.
+In Prepare, open Print & Cut and choose Built-in plotter sensor. The app fits the marks and moves artwork and outlines together without scaling. In Cut, print the registered sheet and confirm loading. Reprint after edits or switching between sensor and circular marks. Adjust mark positions and XY corrections in Silhouette options.
+
+Print at 100% from the top left. Keep all marks visible and artwork at least 22 mm inside them. Each stage starts with a new scan. A failed scan blocks cutting. If scan replies conflict, wait for the plotter to stop, reconnect and scan the sheet again.
 
 Advance material moves the loaded sheet with the tool raised and sets a new origin. It requires a clear path and confirmation of standstill afterwards. Use the plotter panel to load or eject. Optional return to origin runs after the final stage.
 
 By default, check physical standstill and choose Done after transfer. Complete on device-ready status can finish each stage automatically after the final ready reply; it does not independently measure motor movement. Failures and Stop always keep observation required.
 
+Use force levels 1–33, or 1–40 on Cameo 5 Alpha and Alpha Plus. Reenter values saved in grams. Portrait 2 speed is 1–10. Test on scrap.
+
 Silhouette changes force and speed between objects in the same tool stage. Passes repeat each outline automatically. Tool, holder, depth and process-order changes can require separate stages.
 
-Objects use their assigned tool settings where supported by the selected model. Turn off Use tool defaults in Object properties to override them. Other models keep their saved values. HPGL/DMPL profiles use force and speed from the plotter panel; Object properties hides these values and the switch. Inspect or change assigned tool settings in Object properties.
+Objects inherit settings from their assigned tool. Turn off Use tool defaults in Object properties to set values for the selected plotter. Each model keeps its own values. For options unavailable in the app, use the plotter panel.
 
 Objects keep their assigned tool snapshot. After editing a library tool, select its updated record in Object properties.
 
-AutoBlade is available for knife stages on Cameo 3, 4, 5 and Portrait 2, 3, in holder 1 only. Enable it in the tool or object settings and choose depth 0–10. This scale is not millimetres.
+For knife stages on Portrait 2–4 and Cameo 3 and later, including Plus and Pro, fit the matching AutoBlade in holder 1. Enable it in the tool or object settings. Choose a depth level from 0 to 10 on the blade scale.
 
-Cameo 4, Cameo 5 and Portrait 3 must report AutoBlade before adjustment. Empty, unknown or different tools block the job. On Cameo 3 and Portrait 2, confirm that AutoBlade is installed before starting.
+On Portrait 2 and Cameo 3, confirm the installed AutoBlade before starting. On later models the plotter must detect it. An empty holder or a different or unknown tool blocks adjustment.
 
 Blade adjustment is followed by a readiness check before cutting paths. Stop can interrupt this wait. After a lost connection the adjustment is never replayed automatically.
 
+For engraving, turn off AutoBlade and the built-in sensor.
+
 Silhouette / Craft Robo supports pens, manual blades and AutoBlade on selected models. Cameo and Portrait offer optical Print & Cut.
 
-Choose the exact model in Connection. All listed models support USB; Cameo 3–5 and Portrait 2–3 also offer Bluetooth LE. Load and unload material using the plotter controls.
+Choose the exact model in Connection. All listed models support USB. Portrait 2–4 and Cameo 3 and later, including Plus and Pro variants, also offer Bluetooth LE. Load and unload at the plotter panel.
 
 The app polls ready/busy/unloaded status between small batches. After the last ready reply, check the result and choose Done. An interrupted job is never resumed or resent automatically. Stop requests a reset; always verify physical standstill.
 
@@ -1017,6 +1183,8 @@ Try this example — AutoBlade first job
 ### VEVOR Smart first job
 
 Try this example — VEVOR Smart first job
+
+On Smart 1–4, align the sheet at the top left of the mat grid. The crosshair and A use that corner. The plotter commands keep their own origin. Reprint if A moves.
 
 Smart4 can use Bluetooth SPP or USB with an OTG connection. USB is a separate raw PLT connection: grant Android access, confirm the loaded mat and start explicitly. Written bytes do not confirm completed movement. Wait for the plotter to stop before confirming completion. USB support is limited to the identified Smart4 interface; Smart1–3 use Bluetooth.
 
@@ -1080,7 +1248,7 @@ PDF, EPS, compatible AI and CDR offer editable paths when the whole selected pag
 
 DXF keeps source layers and colors using a fixed preview palette. CAD plot styles and unsupported entities are not reproduced.
 
-For a DXF without units, choose the source units. Join connected DXF paths combines compatible spline and lightweight polyline segments that share exact endpoints.
+For a DXF without units, choose the source units. Compatible lines, splines and lightweight polylines join at unambiguous endpoints up to 0.01 mm apart. Turn joining off to keep small gaps.
 
 Older DXF files can declare Windows-1252 text encoding. Horizontal MTEXT fractions import as editable outlines.
 
@@ -1152,6 +1320,14 @@ For a repeatable test, open a bundled example on a clear mat and follow its less
 
 Select the sun and choose Set contour. Compare the red cut line with the printed sun, then try two copies on one sheet.
 
+### Print & Engrave
+
+A tag with a hole and a hatched triangle. Select the outer outline to switch between pen and printer.
+
+### Pen check
+
+Draw a 10 × 8 mm rectangle, an 8 mm triangle and a circle on a 100 × 100 mm mat.
+
 ### Wildflowers
 
 Select the bouquet and choose Make a sticker to place a cut line around the flowers.
@@ -1170,7 +1346,7 @@ Join two lines, then add a line near a free end and round another corner.
 
 ### CAMM-1 pen rectangle
 
-Draw a 20 × 10 mm rectangle to check scale and axis direction on a 120 × 120 mm sheet.
+Turn rotation off. Check the paper size and origin, especially on PNC-1000. Draw a 20 × 10 mm rectangle on a 120 × 120 mm sheet to check the scale and axes.
 
 ### midTbot pen outline
 
@@ -1182,7 +1358,7 @@ Score the fold, then fit the knife to cut the card outline on a 140 × 100 mm ma
 
 ### GCC two-tool example
 
-A small pen rectangle followed by a knife triangle demonstrates two confirmed tool stages on GCC. Use tested scrap material and confirm each installed tool. Set force on the plotter. On Expert II, Jaguar V, Puma II, Puma IV and standard RX II models, you can set cutting speed for each tool in the app. Verify the selected axes with the tool raised and set the project mat to the loaded usable area. On Puma II-60 over direct USB, read the current speed in Machine control and the usable area in the Cutting mat card.
+A small pen rectangle followed by a knife triangle demonstrates two confirmed tool stages on GCC. Use tested scrap material and confirm each installed tool. Set force on the plotter. On Expert II, Jaguar V, Puma II, Puma IV and standard RX II models, you can set cutting speed for each tool in the app. Verify the selected axes with the tool raised and set the project mat to the loaded usable area. On Puma II-60 over direct USB, read the current speed in Machine control and the usable area in the Cutting mat card. On i-Craft, check the top-left grid alignment and the selected axes separately.
 
 ### Plotter calibration
 
@@ -1194,11 +1370,11 @@ Try Pen fill on one ring, then create a pen version of both colors. Compare the 
 
 ### Prepare for plotter
 
-Select the sampled circle in Design and choose Prepare for plotter from Edit. Use Before and After to compare the contours in place on the mat. To try Smooth curves, open it from Edit and use the output icon beside Corner threshold.
+Review the sampled circle to see how the plotter follows it. The planner can recognise arcs automatically. To adjust the result, select the circle in Design and choose Prepare for plotter from Edit. Compare Before and After. In Smooth curves, use the icon beside Corner threshold for line output.
 
 ### Manual Print & Cut
 
-Print a square, check the travel path and jog to A. Align B, D and C and cut the outline.
+In Prepare, open Print & Cut and choose USB camera or manual alignment. Print the square at 100% and flatten the sheet. Check the dots and the cable path. With a centred camera, run automatic alignment if available. Otherwise measure each mark at standstill. Check D before testing with a pen.
 
 ### Knife calibration
 
@@ -1218,11 +1394,11 @@ Preview three samples with holes. Start a relief test from the ball tip in Tool 
 
 ### HPGL / DMPL plotters
 
-Practice a small pen job. If Prepare shows a mat width warning, resize the mat to fit the plotter and loaded material. Review its tool sequence and confirm each physical tool separately. On supported VEVOR DMPL profiles, Home returns to the current connection’s logical origin after the frame and standstill are confirmed; it does not seek a limit switch. For direct USB, select the matching printer interface. One-way USB disables XON/XOFF and buffer queries. After connecting, check USB device information; reported details do not select the model or language. On the SK-720L, choose Return to origin in Machine control before jogging. On CE LITE-50, match the GP-GL step in the app and on the panel. Use 0.025 mm on the other Graphtec profiles. After the job finishes, choose Return to origin in Cut.
+Practice a small pen job. For KH-1350A and KI-1350, set ORIGIN on the panel and confirm it for this sheet in the app. For Generic HPGL and DMPL, choose the axes before connecting. If Prepare shows a mat width warning, resize the mat to fit the plotter and loaded material. Review its tool sequence and confirm each physical tool separately. On supported VEVOR DMPL profiles, Home returns to the current connection’s logical origin after the frame and standstill are confirmed; it does not seek a limit switch. For direct USB, select the matching interface. For Summa USB Standard, select Verify model in Machine control and read material bounds. If settings are available, choose Pen, confirm on the panel and verify speed and pressure. Use the ruler in motion preview to check working width (X). Check the sheet length (Y) separately. Compare the pen settings with any object overrides before starting. Check clearance before enabling return to origin. One-way USB disables XON/XOFF and buffer queries. Where available, check USB device information. Choose the model and language yourself. On the SK-720L, choose Return to origin in Machine control before jogging. On CE LITE-50, match the GP-GL step in the app and on the panel. Use 0.025 mm on the other Graphtec profiles. After the job finishes, choose Return to origin in Cut.
 
 ### Optical Print & Cut
 
-Printed square and pen outline on a 200 × 200 mm sheet, inside the optical safe area. Open Advanced settings, then Silhouette options in Cut and print with three marks at 100%.
+Printed square and pen outline on a 200 × 200 mm sheet. In Prepare, open Print & Cut and choose the built-in sensor. Print the 3 or 4 marks at 100% in Cut. Load the sheet, check the pen and choose Start drawing. The plotter scans first.
 
 ### AutoBlade first job
 
@@ -1230,11 +1406,11 @@ Two small knife rectangles on a 200 × 200 mm work area. Select a supported mode
 
 ### Silhouette / Craft Robo first job
 
-Two small pen rectangles on a 200 × 200 mm work area. Choose native force and speed in the tool or object settings. Connect in Plotter connection and use Machine control for the first motion check with the holder empty.
+Two pen rectangles on a 200 × 200 mm mat. On Portrait and Cameo, check the top-left origin and load the top edge first. Keep the 200 mm width on Portrait 2. Check the mat before confirming the sheet. After reconnecting USB, wait for the list and check the selected plotter. Test movement with an empty holder. On Portrait and Cameo, raise the tool and choose Return to origin. Fit the pen with clearance, check the force and speed, then choose Start drawing.
 
 ### VEVOR Smart first job
 
-Two left-holder rectangles: tool pressure 150 and speed 1200 mm/min; object pressure 120 and speed 1800 mm/min. Use app force and speed controls whether these settings are sent. Connect in Plotter connection and check movement in Machine control with both holders empty before the first job.
+Two left-holder rectangles: tool pressure 150 and speed 1200 mm/min; object pressure 120 and speed 1800 mm/min. Use app force and speed controls whether these settings are sent. Connect in Plotter connection and check movement in Machine control with both holders empty before the first job. Align the sheet at the top left of the mat grid.
 
 ### Splitting shapes
 
@@ -1279,6 +1455,78 @@ Raise the four sloping walls and glue each side tab inside its neighbour. Fold t
 ### Interlocking-bottom carton
 
 Glue the side seam and let it dry. Fold the short bottom flaps inward, then the slotted flap. Fold the opposite flap and ease its tongue through the slot. Check the shoulders inside before closing the top. Test the floor with the intended contents.
+
+### Winter cottage
+
+Lock the side and three-step floor. Bring the roof edges together and pass the tab through both slots.
+
+### Heart gift
+
+Lock the side, fold the small flaps and tuck both ends.
+
+### Autumn treats
+
+Lock the side. Fold the short flaps, the slotted flap, then the catch. Leave the scalloped rim open. Use wrapped contents.
+
+### Tuck · no glue
+
+Lock the side, fold the small flaps and tuck both ends.
+
+### Double snap · no glue
+
+Lock the side. Fold the short flaps, then the slotted floor and both catches. Tuck the lid.
+
+### Roof with handle · no glue
+
+Lock the side and three-step floor. Align both handles and fold the catch through both slots. Test before carrying.
+
+### Envelope · no glue
+
+Raise the walls. Fold in the sides and the slotted flap, then fasten the opposite tongue.
+
+### Cake slice · no glue
+
+Raise the three walls. Close the triangular lid and lock both side tabs. Length is the hinged edge, width the distance to the tip.
+
+### Ribbon pyramid · no glue
+
+Thread a ribbon through all four holes. Raise the faces and tie the ribbon above the tip.
+
+### Popcorn · no glue
+
+Lock the side. Fold the short flaps, the slotted flap, then the catch. Leave the scalloped rim open. Use wrapped contents.
+
+### Hanging carton · no glue
+
+Lock the side and three-step floor. Double the hanging tab outwards, align the holes and tuck the lid. Test the load.
+
+### House · no glue
+
+Lock the side and three-step floor. Bring the roof edges together and pass the tab through both slots.
+
+### Octagon with lid · no glue
+
+Fold the ears inside and lock the eight walls over them. Repeat for the lid and check the fit.
+
+### Flower · no glue
+
+Lock the side and three-step floor. Fold the short top flaps. Raise the petals together and fasten the centre tab.
+
+### Butterfly · no glue
+
+Lock the side and three-step floor. Fold the short flaps. Align the wings and pass the centre tab through both slots.
+
+### Bow · no glue
+
+Lock the side and three-step floor. Fold the short flaps, lift both bow panels and secure the knot through both slots.
+
+### Ribbon purse · no glue
+
+Lock the side and three-step floor. Tie a ribbon through the side holes. Fold the short flaps and fasten the front catch. Test the ribbon before lifting.
+
+### Paper lantern · no glue
+
+Lock the side and three-step floor. Join the roof edges and fasten the tab. Paper decoration only. Keep away from flames and heat.
 
 ### Build a drawer without glue
 

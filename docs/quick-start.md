@@ -1,14 +1,16 @@
 # Foil Studio quick start
 
-Android 0.1.194 (262). See the [version guide](release-notes.md) for published versions.
+Android 0.1.214 (282). See the [version guide](release-notes.md) for published versions.
 
 ## English
+
+With Pro access, open Add → Box wizard and tap the box picture. Choose a glue-free design, try the one-sheet filter and move the folding preview. Cancel to leave the project unchanged. For a camera-free check, choose manual alignment in Print & Cut and stop before positioning.
 
 Follow one design from the screen to the sheet. Explore the previews before connecting a plotter.
 
 Try Sunshine in the project gallery. Compare Print only with Cut only before you use any material. Open Sheet. If you want more copies, try a smaller design first. In Advanced settings, choose a frame for the sheet or each sticker. Split lines break the waste into smaller pieces. In Check, compare Print only and Cut only. Apply the stickers. Select a whole sticker, copy it once and paste it into a gap. Leave room around the outline.
 
-Open Cut → Manual Print & Cut or Prepare → Print & Cut. Check the four targets, sheet ID and paper margins. Print at 100%. The frames and split lines belong only in the cut. Match the paper code to the current session. If you reopen manual setup, print the new sheet. Remove the tool. Sight through the empty holder or use a laser calibrated for it. Jog to A, then follow B, D and C. Automatic travel to A is optional where available. Wait for a complete stop before recording each position.
+En Preparar, elige Imprimir y cortar y después la alineación manual o una cámara USB compatible. Comprueba las cuatro marcas, el código de la hoja y los márgenes. Imprime al 100 %. El sensor integrado necesita otra hoja. Retira la herramienta. Apunta con el centro del soporte vacío o con un láser calibrado para ese soporte. Usa las flechas para llegar a A, B, C y D. El avance automático a A es opcional cuando está disponible. Espera a que el plóter se detenga antes de registrar cada posición.
 
 Export a Foil Studio project to retain the layers, tools and jobs. An SVG shares the drawing.
 
@@ -43,11 +45,13 @@ Session diagnostics can include the model, transfer progress and USB–serial mo
 
 ## Polski
 
+Z dostępem Pro otwórz Dodaj → Kreator pudełek i dotknij rysunku pudełka. Wybierz model bez kleju, sprawdź filtr jednego arkusza i przesuń podgląd składania. Anuluj, aby zachować projekt bez zmian. W Druku i cięciu możesz wybrać bazowanie ręczne bez kamery. Zakończ próbę przed pozycjonowaniem.
+
 Prześledź drogę jednego motywu od ekranu do gotowego arkusza. Podglądy możesz wypróbować bez plotera.
 
 Otwórz Słoneczko w galerii projektów. Zanim sięgniesz po materiał, porównaj widoki Tylko druk i Tylko cięcie. Otwórz zakładkę Arkusz. Jeśli chcesz zmieścić więcej kopii, najpierw zmniejsz motyw. W ustawieniach zaawansowanych dodaj ramkę wokół arkusza lub każdej naklejki. Linie podziału dzielą odpad na mniejsze części. W zakładce Sprawdzenie porównaj Tylko druk i Tylko cięcie. Zastosuj naklejki. Zaznacz jedną razem z obrysem, skopiuj ją i wklej w wolne miejsce. Zostaw odstęp wokół obrysu.
 
-Wybierz Cięcie → Ręczne Print & Cut lub Przygotowanie → Druk i cięcie. Sprawdź cztery znaczniki, kod arkusza i marginesy. Drukuj w skali 100%. Ramki i linie podziału powinny być widoczne tylko w podglądzie cięcia. Porównaj kod na papierze z kodem bieżącej sesji. Po ponownym otwarciu pasowania wydrukuj nowy arkusz. Wyjmij narzędzie. Celuj środkiem pustego uchwytu lub skalibrowanym dla niego laserem. Strzałkami dojedź do A, następnie do B, D i C. Automatyczny dojazd do A jest opcjonalny, jeśli ploter go obsługuje. Zapisuj pozycje dopiero po zatrzymaniu plotera.
+En Preparar, elige Imprimir y cortar y después la alineación manual o una cámara USB compatible. Comprueba las cuatro marcas, el código de la hoja y los márgenes. Imprime al 100 %. El sensor integrado necesita otra hoja. Retira la herramienta. Apunta con el centro del soporte vacío o con un láser calibrado para ese soporte. Usa las flechas para llegar a A, B, C y D. El avance automático a A es opcional cuando está disponible. Espera a que el plóter se detenga antes de registrar cada posición.
 
 Wyeksportuj projekt Foil Studio, by zachować warstwy, narzędzia i zadania. Do udostępnienia rysunku wybierz SVG.
 
@@ -82,11 +86,13 @@ Diagnostyka sesji może obejmować model, postęp transmisji i stan wejść USB�
 
 ## Deutsch
 
+Mit Pro unter Hinzufügen den Schachtelassistenten öffnen und auf das Bild tippen. Ein Modell ohne Klebstoff wählen, den Filter für einen Bogen prüfen und die Faltvorschau bewegen. Abbrechen lässt das Projekt unverändert. Für einen Test ohne Kamera die manuelle Ausrichtung wählen und vor dem Positionieren aufhören.
+
 Begleite ein Motiv vom Entwurf bis zum fertigen Bogen. Die Vorschau kannst du ohne Plotter ausprobieren.
 
 Öffne Sonnenschein in der Projektgalerie. Vergleiche Nur Druck und Nur Schnitt, bevor du Material einlegst. Öffne Blatt. Für mehr Kopien kannst du das Motiv zuerst verkleinern. Unter Erweiterte Einstellungen kannst du das ganze Blatt oder jeden Aufkleber einzeln einrahmen. Trennlinien teilen die Restfolie in kleinere Stücke. Vergleiche unter Prüfung die Ansichten Nur Druck und Nur Schnitt. Übernimm die Aufkleber. Kopiere einen ganzen Aufkleber samt Kontur und füge ihn in eine Lücke ein. Lass rundherum Platz.
 
-Öffne Schneiden → Manuelles Print & Cut oder Vorbereiten → Drucken und Schneiden. Prüfe alle vier Marken, die Blatt-ID und die Ränder. Drucke mit 100 %. Rahmen und Trennlinien gehören nur in die Schnittvorschau. Vergleiche den Code auf dem Ausdruck mit der aktuellen Blatt-ID. Wenn du die Einrichtung erneut öffnest, drucke das neue Blatt. Nimm das Werkzeug heraus. Ziele mit der Mitte des leeren Halters oder mit einem dafür kalibrierten Laser. Fahre mit den Pfeiltasten A, B, D und C an. Die automatische Anfahrt von A ist optional, sofern verfügbar. Warte vor jeder Erfassung auf den Stillstand.
+En Preparar, elige Imprimir y cortar y después la alineación manual o una cámara USB compatible. Comprueba las cuatro marcas, el código de la hoja y los márgenes. Imprime al 100 %. El sensor integrado necesita otra hoja. Retira la herramienta. Apunta con el centro del soporte vacío o con un láser calibrado para ese soporte. Usa las flechas para llegar a A, B, C y D. El avance automático a A es opcional cuando está disponible. Espera a que el plóter se detenga antes de registrar cada posición.
 
 Exportiere ein Foil Studio-Projekt für Ebenen, Werkzeuge und Aufträge. Gib die Zeichnung als SVG weiter.
 
@@ -121,11 +127,13 @@ Die Diagnose kann Modell, Fortschritt und USB-Seriellsignale wie CTS beim Öffne
 
 ## Español
 
+Con Pro, abre el asistente de cajas desde Añadir y toca la imagen. Elige un diseño sin pegamento, prueba el filtro de una hoja y mueve la vista previa del plegado. Cancela para dejar el proyecto intacto. Para probar sin cámara, elige la alineación manual y sal antes del posicionamiento.
+
 Sigue un diseño desde la pantalla hasta la hoja terminada. Prueba las vistas previas sin conectar el plóter.
 
 Abre Solecito en la galería de proyectos. Compara Solo impresión y Solo corte antes de gastar material. Abre Hoja. Si quieres que quepan más copias, reduce primero el diseño. En Ajustes avanzados, añade un marco alrededor de la hoja o de cada pegatina. Las líneas de separación dividen el sobrante en trozos pequeños. En Comprobación, compara Solo impresión y Solo corte. Aplica las pegatinas. Copia una pegatina entera con su contorno y pégala en un hueco. Deja espacio a su alrededor.
 
-Abre Cortar → Print & Cut manual o Preparar → Imprimir y cortar. Comprueba las cuatro marcas, el código de la hoja y los márgenes. Imprime al 100 %. Los marcos y las líneas de separación solo deben aparecer en la vista de corte. Compara el código impreso con el de la sesión actual. Si vuelves a abrir la configuración manual, imprime la nueva hoja. Retira la herramienta. Apunta con el centro del soporte vacío o con un láser calibrado para ese soporte. Usa las flechas para llegar a A, B, D y C. El avance automático a A es opcional cuando está disponible. Espera a que el plóter se detenga antes de registrar cada posición.
+En Preparar, elige Imprimir y cortar y después la alineación manual o una cámara USB compatible. Comprueba las cuatro marcas, el código de la hoja y los márgenes. Imprime al 100 %. El sensor integrado necesita otra hoja. Retira la herramienta. Apunta con el centro del soporte vacío o con un láser calibrado para ese soporte. Usa las flechas para llegar a A, B, C y D. El avance automático a A es opcional cuando está disponible. Espera a que el plóter se detenga antes de registrar cada posición.
 
 Exporta el proyecto de Foil Studio para conservar capas, herramientas y trabajos. Para compartir el dibujo, elige SVG.
 

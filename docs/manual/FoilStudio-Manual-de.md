@@ -1,6 +1,6 @@
 # Foil Studio
 
-Benutzerhandbuch   /   Android 0.1.194 (262)
+Benutzerhandbuch   /   Android 0.1.214 (282)
 
 Begleite ein Motiv vom Entwurf bis zum fertigen Bogen. Die Vorschau kannst du ohne Plotter ausprobieren.
 
@@ -12,9 +12,9 @@ Begleite ein Motiv vom Entwurf bis zum fertigen Bogen. Die Vorschau kannst du oh
 
 3.  Vergleiche unter Prüfung die Ansichten Nur Druck und Nur Schnitt. Übernimm die Aufkleber. Kopiere einen ganzen Aufkleber samt Kontur und füge ihn in eine Lücke ein. Lass rundherum Platz.
 
-4.  Öffne Schneiden → Manuelles Print & Cut oder Vorbereiten → Drucken und Schneiden. Prüfe alle vier Marken, die Blatt-ID und die Ränder. Drucke mit 100 %. Rahmen und Trennlinien gehören nur in die Schnittvorschau. Vergleiche den Code auf dem Ausdruck mit der aktuellen Blatt-ID. Wenn du die Einrichtung erneut öffnest, drucke das neue Blatt.
+4.  Wähle unter Vorbereiten die Option Drucken und Schneiden und dann die manuelle Ausrichtung oder eine kompatible USB-Kamera. Prüfe die vier Marken, die Blatt-ID und die Ränder. Drucke mit 100 %. Der eingebaute Sensor benötigt ein anderes Blatt.
 
-5.  Nimm das Werkzeug heraus. Ziele mit der Mitte des leeren Halters oder mit einem dafür kalibrierten Laser. Fahre mit den Pfeiltasten A, B, D und C an. Die automatische Anfahrt von A ist optional, sofern verfügbar. Warte vor jeder Erfassung auf den Stillstand.
+5.  Nimm das Werkzeug heraus. Ziele mit der Mitte des leeren Halters oder mit einem dafür kalibrierten Laser. Fahre mit den Pfeiltasten A, B, C und D an. Die automatische Anfahrt von A ist optional, sofern verfügbar. Warte vor jeder Erfassung auf den Stillstand.
 
 6.  Exportiere ein Foil Studio-Projekt für Ebenen, Werkzeuge und Aufträge. Gib die Zeichnung als SVG weiter.
 
@@ -54,7 +54,7 @@ Free umfasst Gestaltung, Import, Bearbeitung, Vorschauen und einen automatisch w
 
 Käufe stellst du mit dem ursprünglichen Google-Play-Konto wieder her. Hast du die frühere kostenpflichtige App gekauft? Sende vor einem weiteren Kauf deine ursprüngliche Play-Bestellnummer an pratanczuk@gmail.com. Nach Prüfung kannst du Basic ohne Aufpreis erhalten.
 
-### So funktioniert es
+### So funktioniert es (Bilder aus 0.1.194)
 
 - Galerie mit Aufklebern, Blumen und Bergen
 
@@ -318,7 +318,7 @@ Beim Nachzeichnen werden Pixeltreppen zu glatten Schnittpfaden; Ecken, Löcher u
 
 Wähle ein bearbeitbares Objekt und „Punkte bearbeiten“. Ziehe einen Knoten, um die Kontur zu ändern; zoome für präzise Änderungen.
 
-Die Kurvenannäherung in den Anwendungseinstellungen steuert neue Kreise, Ellipsen und Bézierkurven sowie die Umwandlung von Bögen in Linien für Plotter. Standard: 0,01 mm; kleinere Werte erzeugen mehr Segmente. Exakte FilmCut-Bögen und vorhandene Linienzeichnungen bleiben unverändert. Nach einer Änderung muss der Auftrag erneut geprüft werden. Die Koordinatenrundung des Geräts fügt einen eigenen Fehler hinzu.
+Die Kurvenannäherung in den Anwendungseinstellungen steuert die Abtastung und die Ausgabe von Bögen als Linien. Der Standardwert ist 0,01 mm. Kleinere Werte erzeugen mehr Segmente. Vor der Messerkompensation kann die App kurze Kanten einer glatten Kurve als Bogen planen. Scharfe Ecken und die gespeicherte Zeichnung bleiben erhalten. Die Rundung am Gerät verursacht zusätzliche Abweichungen. Prüfe den Auftrag nach einer Änderung erneut.
 
 Hinzufügen → Bézierkurve erstellt eine Kurve aus Kontrollpunkten. Bewahre eine Kopie auf, bevor du komplexe Formen vereinfachst oder glättest.
 
@@ -360,7 +360,9 @@ Wenn Speichern den Editor nicht schließt, korrigiere das markierte Druckfeld. S
 
 Die Druckeinheiten bleiben für FilmCut und VEVOR auswählbar. Ein Einheitenwechsel rechnet den Wert nicht um; prüfe die Kraft vor dem Speichern.
 
-Objekte verwenden die Einstellungen ihres Werkzeugs, soweit das gewählte Modell sie unterstützt. Deaktiviere Werkzeugvorgaben in den Objekteigenschaften, um sie zu ändern. Andere Modelle behalten ihre Werte. HPGL/DMPL-Profile verwenden Druck und Geschwindigkeit vom Gerätepanel; die Objekteigenschaften blenden diese Werte und den Schalter aus. Prüfe oder ändere die zugewiesenen Werkzeugeinstellungen unter Objekteigenschaften.
+Objekte übernehmen die Einstellungen ihres Werkzeugs. Deaktiviere „Werte vom Werkzeug“ in den Objekteigenschaften, um eigene Werte für den gewählten Plotter festzulegen. Jedes Modell behält seine Werte. Stelle weitere Optionen am Bedienfeld ein.
+
+Wenn das Summa-Profil Tempo oder Druck unterstützt, aktiviere diese Optionen in der Werkzeugbibliothek. Verwende sonst das Bedienfeld des Plotters. Schalte in den Objekteigenschaften „Werte vom Werkzeug“ aus, um eigene Werte festzulegen. Das Tempo gilt für Fahrten und Schnitte in Schritten von 10 mm/s. Der Druck wird in Gramm angegeben. Prüfe jede Stufe vor dem Start. Bei deaktivierter Option kann der vorige Wert gelten. Die Anzeige am Plotter kann unverändert bleiben.
 
 Objekte behalten ihre zugewiesenen Werkzeugeinstellungen. Wähle nach dem Bearbeiten eines Bibliothekswerkzeugs dessen aktualisierten Eintrag unter Objekteigenschaften.
 
@@ -492,9 +494,11 @@ Die rote Linie zeigt den Schnitt. Der Versatz lässt Platz um die Grafik, ohne w
 
 Vorbereiten übernimmt Papiergröße und Ränder. Prüfe die Ränder nach jedem Druckerwechsel. Drucke mit 100 % Skalierung.
 
-Drucke Grafik und Markierungen, nutze dann die manuelle Print & Cut-Registrierung. Die Vorschau startet keinen Schnitt.
+Öffne Drucken und Schneiden unter Vorbereiten oder bei einem vorbereiteten Bogen unter Schneiden. Wähle die Ausrichtung vor dem Drucken. Foil Studio speichert sie für jedes Plotterprofil.
 
-Wähle die Mitte des leeren Halters oder einen für diesen Halter kalibrierten Laserpointer. Nur der Laser verwendet den gespeicherten Versatz.
+Wähle den integrierten Sensor, sofern unterstützt. USB-Kamera und manuelle Ausrichtung nutzen dieselben vier Kreise. Klappe zum Wechseln während der Ausrichtung die gewählte Methode auf. Der Sensor benötigt einen eigenen Ausdruck.
+
+Wähle die Mitte des leeren Halters, einen kalibrierten Laserpointer oder eine kompatible USB-Kamera. Nur der Laser verwendet den gespeicherten Versatz.
 
 Grafiken und Kontur zeigen einen Aufkleber im Detail. Wähle Schnittform und Versatz. Bei einer Silhouette kannst du auch innere Löcher schneiden.
 
@@ -542,7 +546,7 @@ Die Blattkapazität hängt von Größe und Abständen ab. Ein Schnittplan ist zu
 
 Prüfe Geometrie und Bewegungsgrenzen. Die Auftragsprüfung behält alle Bereitschafts- und Registrierungsprüfungen bei.
 
-Das kleine Fadenkreuz in Gestalten, in der Bewegungsvorschau und unter Schneiden zeigt den Startpunkt für die gewählten Achsen. Mit den Standardachsen des Puma II liegt er unten rechts auf der Matte.
+Das Fadenkreuz in Gestalten, in der Bewegungsvorschau und unter Schneiden zeigt die Bezugsecke des Bogens. Beim Puma II ist sie standardmäßig unten rechts. Smart 1–4 verwenden das Raster oben links. Prüfe beim manuellen Print & Cut vor dem Druck die Marken A–D und den Einzugspfeil.
 
 Prüfe kleine Details, Randabstand und Werkzeugeinstellungen an einem Teststück.
 
@@ -574,17 +578,79 @@ Vergleiche den Code auf dem Ausdruck mit der Blatt-ID auf dem Bildschirm. Beim e
 
 Zeichne mit einem Stift ein Rechteck, miss X und Y zwischen den Linienmitten und gib beide Messwerte ein. Lasse die Controllerskalierung auf 100 %. Verwende die bisherige Korrektur nur, wenn sie für diesen Test verwendet wurde. Neue Korrektur = Testkorrektur × Sollmaß / Messmaß.
 
-Wähle für einen vorbereiteten Aufkleberbogen unter „Schneiden“ die Option „Manuelles Print & Cut“ oder unter „Vorbereiten“ die Option „Drucken und Schneiden“. Drucke den ganzen Bogen und richte ihn vor dem Schneiden aus.
+Öffne Drucken und Schneiden unter Vorbereiten oder bei einem vorbereiteten Bogen unter Schneiden. Wähle die Ausrichtung vor dem Drucken. Foil Studio speichert sie für jedes Plotterprofil.
+
+Wähle den integrierten Sensor, sofern unterstützt. USB-Kamera und manuelle Ausrichtung nutzen dieselben vier Kreise. Klappe zum Wechseln während der Ausrichtung die gewählte Methode auf. Der Sensor benötigt einen eigenen Ausdruck.
+
+Drucke ein Blatt ohne Skalierung. Die Maße enthalten die vier Marken mit 12 mm Durchmesser. Lade das Blatt mit dem Pfeil voran und lasse an beiden Enden Platz für die Rollen.
+
+Prüfe die Mitte jeder Marke im Stillstand. Die Koordinaten zeigen die gesendeten Positionen. Kalibriere den Laser für diesen Halter unter Plotterkalibrierung.
+
+A hilft beim Ausrichten. Bei unbekanntem Nullpunkt fehlt das Fadenkreuz. Prüfe vor dem Druck Nullpunkt und Achsen. Wechselt A die Ecke, drucke erneut.
+
+Schalte Drehung und Spiegelung aus. Lege das Material bei Graphtec-Rollenplottern mit voreingestellter X-Achse in Vorschubrichtung von hinten ein. Prüfe nach einem Wechsel der Einzugsrichtung den Ursprung erneut.
+
+Manuelles Print & Cut beginnt bei A oben links. Der Sensor liest 4 Marken bei Cameo 5 Alpha, Alpha Plus und Pro MK-II und 3 bei allen anderen Cameo und Portrait. Nach einem Modellwechsel neu drucken.
 
 Manuelle Schritte und Fahrten zu Marken können über die Projektmatte hinausgehen. Prüfe vorher Nullpunkt und Material. Bei unbekannter Position kann die App den Endpunkt eines relativen Schritts nicht prüfen.
 
-Wähle die Mitte des leeren Halters oder einen für diesen Halter kalibrierten Laserpointer. Nur der Laser verwendet den gespeicherten Versatz.
+Wähle die Mitte des leeren Halters, einen kalibrierten Laserpointer oder eine kompatible USB-Kamera. Nur der Laser verwendet den gespeicherten Versatz.
 
-Prüfe die Ränder und drucke in Originalgröße. Prüfe die Startposition und fahre mit den Pfeiltasten zu A. Falls verfügbar, kannst du die automatische Anfahrt aktivieren und die Taste zur Fahrt zu A drücken. Die weiteren Fahrten berücksichtigen den bei A gemessenen Versatz. Korrigiere B, D und C mit den Pfeiltasten. Erfasse jede Marke erst nach dem Stillstand des Plotters.
+Für die Ausrichtung per Kamera schließe eine USB-Kamera an und öffne die Vorschau. Erlaube den Kamerazugriff und auf Nachfrage den USB-Zugriff.
 
-Die vierte Marke prüft die Ausrichtung mit 0,50 mm Toleranz. Setze das Werkzeug ein, ohne das Blatt zu bewegen, und bestätige Schneiden starten. Verwende einen Halter; Werkzeuge mit anderem physischem Versatz erfordern eine neue Ausrichtung.
+Nutze eine von Android als extern erkannte Kamera oder eine UVC-Kamera mit USB-ID 1908:2311 im Direktmodus. Prüfe vor der Ausrichtung die Vorschau.
 
-Erneutes Verbinden, Materialbewegung, Projektbearbeitung oder Verlassen der App verwirft die manuelle Ausrichtung. Richte erneut aus. Die Positionen beruhen auf Befehlen und Beobachtung, nicht auf einem optischen Sensor.
+Wähle bei mittig montierter Kamera A suchen und alle vier Marken messen. Auf unterstützten Silhouette-Plottern mit direktem USB und Punkten kalibriert die App bei A mit zwei Bewegungen von je 1 mm und misst bis D. Bei einer Pause bringe die Marke mit den Pfeilen ins Bild und fahre fort. Für A und B kann ein stabil erkennbarer Kreisbogen mit Kreuz und Punkt genügen. Bestätige den Schnitt separat. Bei versetzter Kamera richte Schritt für Schritt aus.
+
+Lege den Bogen in Pfeilrichtung ein. Lass auf der Y-Achse vorne und hinten genug Matte oder Material überstehen, damit die Rollen auch an beiden Enden des Fahrwegs greifen.
+
+Drucke mit 100 %. Beachte bei Rollenplottern den Abstand zwischen Werkzeug und Rollen. Plane ihn am oberen und unteren Rand ein oder verwende eine längere Matte. Der Abstand hängt vom Plotter ab.
+
+In Gestalten liegt A dem eingestellten Plotterursprung am nächsten. Folge A, B, C und D im Uhrzeigersinn. Ist der Bogen auf der Matte versetzt, fahre mit den Pfeiltasten zu A. Mit A und B lässt sich eine leichte Schräglage ausgleichen.
+
+Prüfe Ursprung und Bogenlage, bevor du die optionale Fahrt zu A aktivierst. Prüfe jeden Fahrweg, warte auf den Stillstand und korrigiere die Position bei Bedarf vor dem Erfassen mit den Pfeiltasten.
+
+Fahre die Mitte des leeren Halters mit den Pfeiltasten über A. Setze dort die Kamera ein, ohne Wagen oder Bogen zu verschieben.
+
+Lass dem Kabel Spiel. Halte Höhe und Neigung der Kamera konstant. Miss A im Stillstand, um die Messerachse zu bestimmen.
+
+Fahre 1–5 mm waagerecht und miss A erneut. Fahre dann 1–5 mm senkrecht und wiederhole die Messung. Beginne mit 1 mm, damit der Ring sichtbar bleibt.
+
+Zeige eine ganze Marke ohne Reflexionen. Der grüne Kreis folgt der Marke. Das orange Kreuz zeigt die Messerachse. Ein Versatz ist möglich.
+
+Bei unterstützten Silhouette-Plottern kann die Fahrt zu A oder B eine Korrektur um bis zu 6 mm enthalten, wenn Bogen, Kreuz und Punkt sichtbar sind. A erfordert den direkten USB-Modus. B nutzt die kalibrierten Achsen. Warte auf den Stillstand und prüfe den ganzen Kreis. Nutze bei Bedarf die Pfeile.
+
+Wenn TOP oben steht, liegt in jedem Ring rechts oben ein Punkt. Foil Studio gleicht die Drehung um die Messerachse aus. Erlaube bei Bögen ohne Punkte ältere Marken und halte den Winkel konstant.
+
+Der Schwellenwert ist auf 12 voreingestellt. Stelle unter Licht und Schwellenwert die Lampe über der Marke ein und speichere die Helligkeit oder nutze den Regler. Beim Schließen der Vorschau wird die Referenz gelöscht und der Wert auf 12 zurückgesetzt.
+
+Bestätige jedes Mal Marke und Stillstand. Mit Punkten erfasst die letzte Kalibriermessung auch A. Falls verfügbar, fährt der Plotter beim Erfassen auf Wunsch eine Marke weiter. Warte vor der nächsten Bestätigung auf den tatsächlichen Stillstand.
+
+Bei Marken mit Punkt mittelt die Kamera zwei Gruppen mit je drei Bildern. Weicht D um höchstens 1,20 mm ab, gleicht die App alle vier Marken mit bis zu 0,30 mm pro Ecke aus. Sonst gilt die Grenze von 1,20 mm bei D. Glätte faltige Bögen vor dem Einlegen.
+
+Für C gelten Winkel und Maßstab von A–B. Prüfe die Mitte von C. Für die Fahrt zu D werden die Maßstäbe für X und Y aus A, B und C getrennt berechnet. Beide müssen bei 80–120 % liegen.
+
+Liegt ein Ziel außerhalb des Arbeitsbereichs, vergleiche es mit der letzten Sollposition. Prüfe den Fahrweg, bevor du die Pfeiltasten nutzt. Wenn du den Bogen verschiebst oder den Nullpunkt änderst, beginne die Ausrichtung erneut.
+
+Entferne nach erfolgreicher Prüfung die Kamera und setze das Werkzeug ein, ohne Wagen oder Bogen zu verschieben. Ein anderer Werkzeugversatz erfordert eine neue Ausrichtung.
+
+Richte nach erneutem Verbinden, Verschieben des Materials, Bearbeiten des Projekts oder Verlassen der App neu aus. Ein fester Versatz der Messerachse kann bei der Prüfung von D unbemerkt bleiben. Teste zuerst mit einem Stift.
+
+### Print & Engrave
+
+Beispiel — Print & Engrave
+
+Importiere eine Vektordatei, zeichne eine Form oder vektorisiere einen Scan. Skaliere die geschlossene Kontur auf Originalgröße. Wähle Löcher und Außenkante zusammen aus.
+
+Ergibt die Vektorisierung einer gezeichneten Linie zwei Ränder, trenne die Konturen. Behalte die Außenkante und echte Löcher bei. Deaktiviere die zusätzliche Linie.
+
+Wähle die Kontur und unter Bearbeiten Print & Engrave. Lege den Abstand zu Kanten und Löchern fest. Nutze ein Material und ein Gravurwerkzeug.
+
+Wähle das Motiv in der Kontur und dann Gravurfüllung. Wähle eine passive Spitze und prüfe die tatsächliche Strichbreite. Die Vollfüllung nutzt diese Breite als Abstand. Bei parallelen oder gekreuzten Linien bestimmst du den Abstand selbst.
+
+Zeichne die Kontur mit einem Stift und befestige das Werkstück in der Pause. Alternativ drucke bei 100 % und richte A–D manuell oder per USB-Kamera aus. Bewege die Matte beim Befestigen und Werkzeugwechsel nicht. Teste zuerst an einem Reststück.
+
+Die Ausrichtung erhält die Maße. D darf höchstens 0,50 mm abweichen. Drucke bei mehr als 1 % Maßstabsabweichung oder über 0,50 mm Eckversatz erneut.
 
 ### Optisches Print & Cut
 
@@ -594,13 +660,15 @@ Markeneinstellungen werden im Projekt gespeichert. Beim erneuten Öffnen von Sch
 
 Optisches Print & Cut lässt den Klingeneinstellstrich und die reine Schnittspiegelung weg, damit die Pfade zum Druck passen. Normale Aufträge behalten ihre Einstellungen.
 
-Öffne unter Schneiden Erweiterte Einstellungen und dann die Silhouette-Optionen und aktiviere optisches Print & Cut. Lege Marken fest, drucke in Originalgröße und bestätige das Laden. Änderungen an Projekt oder Marken erfordern einen neuen Druck. XY-Korrekturen gelten nur in der App in den Koordinaten des Druckbogens.
+Wähle Zeichnen starten für den Stift und Schneiden starten für das Messer. Prüfe jeden Wechsel. Bei reinen Stiftprojekten entfällt die Option Klinge.
 
-Drucke den aktuellen Bogen mit 100%, an der oberen linken Papierecke ausgerichtet. Druckerränder müssen alle Marken sichtbar lassen. Halte Grafiken 22 mm innerhalb der Marken. Vor jeder Phase werden drei Marken neu gescannt; ein Fehler blockiert das Schneiden.
+Öffne in Vorbereiten die Funktion Drucken und Schneiden und wähle Integrierter Plottersensor. Die App passt Marken an und verschiebt Grafik und Konturen gemeinsam ohne Skalierung. Drucke den Bogen unter Schneiden und bestätige das Einlegen. Drucke nach Änderungen oder dem Wechsel zwischen Sensor und Kreisen erneut. Markenpositionen und XY-Korrekturen findest du in den Silhouette-Optionen.
+
+Ab der linken oberen Ecke mit 100 % drucken. Alle Marken müssen sichtbar sein. Die Grafik muss mindestens 22 mm innerhalb der Marken liegen. Jede Phase beginnt mit einem Scan. Bei einem Fehler bleibt der Schnitt gesperrt. Bei widersprüchlichen Scanmeldungen warte auf den Stillstand des Plotters, verbinde ihn erneut und scanne den Bogen noch einmal.
 
 Materialvorschub bewegt den geladenen Bogen mit angehobenem Werkzeug und setzt einen neuen Ursprung. Der Weg muss frei sein; bestätige danach den Stillstand. Laden und Auswerfen erfolgen am Plotter. Die optionale Ursprungsfahrt folgt der letzten Phase.
 
-Prüfe standardmäßig nach der Übertragung den Stillstand und wähle Fertig. Abschluss bei Gerätebereitschaft beendet jede Phase nach der letzten Bereitmeldung automatisch, misst aber keine Motorbewegung. Fehler und Stopp erfordern immer eine Beobachtung.
+Prüfe standardmäßig nach der Übertragung den Stillstand und wähle Fertig. Die Option „Bei Status »Bereit« abschließen“ beendet jede Phase nach der letzten Bereitmeldung automatisch. Sie misst keine Motorbewegung. Fehler und Stopp erfordern immer eine Beobachtung.
 
 <a id="chapter6"></a>
 
@@ -622,7 +690,7 @@ Wähle unter Gestalten neben Mattengröße die Bogenaufteilung. Öffne unter Vor
 
 Tippe unten in Vorbereiten auf das Wiedergabesymbol. Ein ausgefüllter Punkt zeigt das arbeitende Werkzeug, ein Ring eine Fahrt mit angehobenem Werkzeug. Du kannst pausieren, den Zeitregler verschieben oder den Geschwindigkeitsfaktor antippen. Ziehe die Matte, um sie zu verschieben. Mit zwei Fingern kannst du zoomen. Die Dauer ist ein Richtwert.
 
-Foil Studio ordnet unabhängige Konturen für kürzere Fahrwege neu. Richtung, Messerversatz und Anzahl der Durchgänge bleiben gleich.
+Für kürzere Wege kann die App Konturen umordnen, Startpunkte beim Import versetzen und offene Pfade abwechselnd in beide Richtungen fahren.
 
 Spiele in Vorbereiten jeden Auftrag einzeln ab. Der Punkt zeigt die Farbe des aktiven Stifts. Tippe auf die Stufennummer, um zu einem anderen Werkzeug zu springen. Das Wiederholungssymbol zeigt den aktuellen Durchgang einer Kontur.
 
@@ -634,7 +702,7 @@ Wähle in der Bogenaufteilung die Kopienzahl oder fülle das Blatt. Passe Drehun
 
 Prüfe Geometrie und Bewegungsgrenzen. Die Auftragsprüfung behält alle Bereitschafts- und Registrierungsprüfungen bei.
 
-Das kleine Fadenkreuz in Gestalten, in der Bewegungsvorschau und unter Schneiden zeigt den Startpunkt für die gewählten Achsen. Mit den Standardachsen des Puma II liegt er unten rechts auf der Matte.
+Das Fadenkreuz in Gestalten, in der Bewegungsvorschau und unter Schneiden zeigt die Bezugsecke des Bogens. Beim Puma II ist sie standardmäßig unten rechts. Smart 1–4 verwenden das Raster oben links. Prüfe beim manuellen Print & Cut vor dem Druck die Marken A–D und den Einzugspfeil.
 
 Prüfe den Auftrag unter Schneiden, wechsle bei Aufforderung das Werkzeug und starte den Auftrag ausdrücklich.
 
@@ -662,7 +730,7 @@ Speichere die Aufträge unter Vorbereiten. Wähle unter Schneiden einen Auftrag,
 
 Über die Anwendung zeigt den aktuellen Plan Free, Basic oder Pro. Die Anzeige wird aktualisiert, wenn die App eine Kauf- oder Abonnementänderung erhält.
 
-Wähle in Plotterverbindung Hersteller, Modell und Verbindung, dann ein Gerät und Verbinden. Gerätelisten werden automatisch aktualisiert, solange keine Verbindung besteht und die App sichtbar ist; Geräte aktualisieren startet eine neue Suche. Erlaube Bluetooth-Zugriff, wenn du dazu aufgefordert wirst. Wähle für USB Verbinden und erlaube den Android-Zugriff; die Verbindung wird automatisch fortgesetzt. Protokolleinstellungen und FilmCut-Verbindungsoptionen sind darunter gruppiert. Trenne die Verbindung, bevor du den Plotter wechselst. Verbunden bestätigt die Verbindung, nicht das Ende der Bewegung. Automatisches Verbinden verwendet die letzte erfolgreiche Verbindung für den gewählten Plotter. USB benötigt die Android-Freigabe und ein eindeutig erkanntes Gerät. Manche USB-Plotter ohne Seriennummer müssen nach dem Abziehen erneut verbunden werden. Trennen pausiert weitere Versuche. Aufträge werden nie automatisch fortgesetzt.
+Wähle in Plotterverbindung Hersteller, Modell und Verbindung, dann ein Gerät und Verbinden. Gerätelisten werden automatisch aktualisiert, solange keine Verbindung besteht und die App sichtbar ist; Geräte aktualisieren startet eine neue Suche. Du kannst die Verbindungsart während der Suche wechseln. Wähle ein Gerät aus der neuen Liste. Erlaube Bluetooth-Zugriff, wenn du dazu aufgefordert wirst. Wähle für USB Verbinden und erlaube den Android-Zugriff; die Verbindung wird automatisch fortgesetzt. Protokolleinstellungen und FilmCut-Verbindungsoptionen sind darunter gruppiert. Trenne die Verbindung, bevor du den Plotter wechselst. Verbunden bestätigt die Verbindung, nicht das Ende der Bewegung. Automatisches Verbinden verwendet die letzte erfolgreiche Verbindung für den gewählten Plotter. USB benötigt die Android-Freigabe und ein eindeutig erkanntes Gerät. Manche USB-Plotter ohne Seriennummer müssen nach dem Abziehen erneut verbunden werden. Trennen pausiert weitere Versuche. Aufträge werden nie automatisch fortgesetzt.
 
 FilmCut-Auftrags-G-Code gilt nur für FilmCut. Gespeicherte Kopf- und Fußzeilen bleiben beim Zurückwechseln erhalten; andere Plotter senden sie nicht.
 
@@ -705,6 +773,8 @@ Zeichne das Kreuz mit einem Stift im Schneidhalter. Hebe den Stift an und bewege
 Gib die gemessene Verschiebung für diesen Halter ein. Beim Speichern wird die Laserkalibrierung dieses Plotterprofils ersetzt.
 
 Die Kalibrierung wird pro gewähltem Profil gespeichert. Prüfe die gespeicherten Werte unter Plotterkalibrierung vor einem weiteren Test.
+
+Kalibriere die USB-Kamera für jede Ausrichtung unter „Manuelles Print & Cut“. Verrutscht die Halterung, beginne von vorn.
 
 Die native optische Ausrichtung liefert die Achstransformation. Die gespeicherte X/Y-Korrektur gilt für normale und manuell ausgerichtete Schnitte.
 
@@ -754,6 +824,8 @@ In der Werkzeugbibliothek Kugeldurchmesser, Nur Kontur oder Ganze Fläche, Linie
 
 Text, Form, SVG oder Clipart auswählen und das Werkzeug in den Objekteigenschaften zuweisen. Die Vorschau zeigt die Vorderseite. Tiefprägung erfolgt von vorn, Hochprägung von hinten in einem eigenen gespiegelten Auftrag. Ganze Fläche fügt Linien in geschlossenen Konturen hinzu und lässt Löcher frei.
 
+Eine Kugelspitze zuweisen. In Bearbeiten die geschlossene Materialkontur markieren und Materialschablone wählen. Mit 100 % drucken oder die passende Vorrichtung verwenden. Zum Tiefprägen die Vorderseite zur Spitze richten, zum Hochprägen die Rückseite. Die Rückseite ist bereits gespiegelt. Seite bestätigen, A–D ausrichten und Werkzeug prüfen. Nach dem Wenden erneut ausrichten.
+
 Ein Reststück von 60 × 30 mm verwenden. Die Punkte stehen für einen, zwei oder drei Durchgänge bei gleichem Druck. Vorderseite prüfen und die beste Anzahl in der Werkzeugbibliothek speichern.
 
 Objekte behalten ihre zugewiesenen Werkzeugeinstellungen. Wähle nach dem Bearbeiten eines Bibliothekswerkzeugs dessen aktualisierten Eintrag unter Objekteigenschaften.
@@ -784,7 +856,9 @@ Neuerzeugung kann manuelle Änderungen ersetzen. Lies die Bestätigung und die B
 
 Öffne Details für Erläuterungen zu den Einstellungen. Öffne im Schachtelassistenten Zusammenbau für die Faltanleitung.
 
-Familie und Bauform wählen, Maße eingeben und Materialstärke prüfen. Unter Prüfen und erstellen den flachen Bogen und die Platzierung neben vorhandenen Objekten kontrollieren. Zum Aktivieren anderer Bögen die gespeicherte Schachtel öffnen.
+Zum Auswählen auf das Bild tippen. Mit dem Herz Favoriten speichern und nach Kleber oder Bogengröße filtern. Maße und Materialstärke prüfen. Unter Prüfen und erstellen den flachen Bogen und die Platzierung neben vorhandenen Objekten kontrollieren. Zum Aktivieren anderer Bögen die gespeicherte Schachtel öffnen.
+
+Im Fensterbereich den Ausschnitt aktivieren und die Form antippen. Kontur prüfen und Abstand zu Falzen und Verschlüssen halten.
 
 Die Schnitte der Schachtel behalten ihre Reihenfolge. Aufeinanderfolgende Arbeitsschritte mit demselben Messer und denselben Einstellungen brauchen nur einen Start. Bei geänderten Einstellungen hält der Auftrag an, damit du den nächsten Schritt bei eingesetztem Messer prüfen kannst.
 
@@ -816,6 +890,36 @@ Die vier schrägen Wände aufrichten und jede Lasche innen an die Nachbarwand kl
 
 Die Seitennaht kleben und trocknen lassen. Erst die kurzen Bodenlaschen, dann die geschlitzte Lasche nach innen falten. Die gegenüberliegende Lasche falten und ihre Zunge durch den Schlitz führen. Vor dem Schließen oben den Sitz der Schultern innen prüfen. Den Boden mit dem vorgesehenen Inhalt testen.
 
+Seite verriegeln, kleine Klappen falten und beide Enden einstecken.
+
+Seite verriegeln. Kurze Klappen und Schlitzboden falten, beide Laschen einstecken. Deckel schließen.
+
+Seite und Dreischrittboden schließen. Griffe ausrichten und Lasche durch beide Schlitze stecken. Vor dem Tragen testen.
+
+Wände aufrichten. Seiten und Schlitzklappe einfalten und gegenüberliegende Lasche einstecken.
+
+Drei Wände aufrichten. Dreiecksdeckel schließen und beide Laschen einstecken. Länge ist das Scharnier, Breite der Abstand zur Spitze.
+
+Band durch alle vier Löcher führen. Seiten aufrichten und das Band über der Spitze binden.
+
+Seite verriegeln. Kurze Klappen, Schlitzklappe und Lasche falten. Wellenrand offen lassen. Verpackten Inhalt verwenden.
+
+Seite und Dreischrittboden schließen. Aufhänger nach außen doppeln, Löcher ausrichten und Deckel einstecken. Last prüfen.
+
+Seite und Dreischrittboden schließen. Dachkanten zusammenführen und Lasche durch beide Schlitze stecken.
+
+Ohren einfalten und acht Wände darüber verriegeln. Für den Deckel wiederholen und Sitz prüfen.
+
+Seite und Dreischrittboden schließen. Band durch die seitlichen Löcher binden. Kurze Klappen falten und vorne verriegeln. Halt vor dem Anheben prüfen.
+
+Seite und Dreischrittboden schließen. Dachkanten zusammenführen und Lasche einstecken. Papierdekoration von Feuer und Hitze fernhalten.
+
+Seite und Dreischrittboden schließen. Kurze Klappen einfalten, Blütenblätter aufrichten und mittig verriegeln.
+
+Seite und Dreischrittboden schließen. Kurze Klappen einfalten. Flügel ausrichten und Lasche durch beide Schlitze stecken.
+
+Seite und Dreischrittboden schließen. Kurze Klappen falten, beide Schleifen aufrichten und den Knoten durch beide Schlitze stecken.
+
 <a id="chapter9"></a>
 
 ## 09    Plotter verbinden
@@ -828,23 +932,37 @@ Home hebt das Werkzeug an und fährt zum logischen Ursprung der aktuellen Verbin
 
 Prüfe vor dem Start die Werkzeugreihenfolge. Setze das erste Werkzeug ein und bestätige es. Warte nach jeder Stufe auf vollständigen Stillstand und bestätige den Abschluss. Das nächste Werkzeug bleibt unter Schneiden sichtbar: Wähle Werkzeug wechseln, setze es ein und bestätige vor dem Start der Stufe. Die Datenübertragung bestätigt keinen Bewegungsabschluss. Lass das Material beim Werkzeugwechsel liegen.
 
-Schalte beim Summa S One S1D60 XON/XOFF aus, sofern die Verbindung es zulässt. Verbinde den Plotter und frage im Stillstand den Materialbereich ab. Vergleiche die gemeldeten Befehlsachsen mit dem eingelegten Material und stelle die Projektmatte manuell ein.
+Verbinde den Summa bidirektional mit deaktiviertem XON/XOFF. Frage im Stillstand mit angehobenem Werkzeug einmal pro Verbindung den Materialbereich ab. Tippe in der Bewegungsvorschau auf das Lineal. Übernimm die Arbeitsbreite unter Vorbereiten → Schneidematte. In der App steht X für die Mattenbreite und Y für den Vorschub. Prüfe die Blattlänge separat. Unter Diagnose siehst du die ursprünglichen Plotterachsen. Verbinde den Plotter nach einem Materialwechsel erneut. Lies in der Maschinensteuerung die Einstellungen aus, falls verfügbar, bevor du Werkzeug, Geschwindigkeit oder Druck in der aktiven Plotterkonfiguration änderst. Bestätige den Werkzeugwechsel am Plotter, fahre in der App fort und prüfe den neuen Druck.
+
+Wenn das Summa-Profil Tempo oder Druck unterstützt, aktiviere diese Optionen in der Werkzeugbibliothek. Verwende sonst das Bedienfeld des Plotters. Schalte in den Objekteigenschaften „Werte vom Werkzeug“ aus, um eigene Werte festzulegen. Das Tempo gilt für Fahrten und Schnitte in Schritten von 10 mm/s. Der Druck wird in Gramm angegeben. Prüfe jede Stufe vor dem Start. Bei deaktivierter Option kann der vorige Wert gelten. Die Anzeige am Plotter kann unverändert bleiben.
+
+Prüfe bei Summa OPOS die Ränder für dein Modell. Lass links, rechts und vorne mindestens 10 mm (empfohlen 20 mm) und hinten 40 mm frei. Diese Randabstände gelten nur für OPOS.
+
+Wähle das genaue Summa-Modell und HPGL. Wähle D60 für D60/U und D120 für D120/U. Stelle den Plotter auf Standard. Wähle die USB-Plotterschnittstelle und Summa · USB Standard.
+
+USB Standard unterstützt die Plotteranschlüsse 1–4. Wähle nach jeder Verbindung „Modell prüfen“ in der Maschinensteuerung. Prüfe Werkzeug und Einstellungen am Bedienfeld. USB wurde am D60/U getestet. Andere Modelle erfordern eine passende Schnittstelle und Modellantwort. Printer Uni sendet nur Daten. Die Rückkehr hebt das Werkzeug an und fährt zum Arbeitsnullpunkt. Prüfe vorher den Weg.
+
+Im Fensterbereich den Ausschnitt aktivieren und die Form antippen. Kontur prüfen und Abstand zu Falzen und Verschlüssen halten.
 
 Die Schnitte der Schachtel behalten ihre Reihenfolge. Aufeinanderfolgende Arbeitsschritte mit demselben Messer und denselben Einstellungen brauchen nur einen Start. Bei geänderten Einstellungen hält der Auftrag an, damit du den nächsten Schritt bei eingesetztem Messer prüfen kannst.
 
-VEVOR-Modelle KH, KI, SK, KW, X, Y und B haben je ein DMPL-Profil pro Modell. Smart-Modelle behalten ihr eigenes Protokoll. Direktes USB verwendet standardmäßig die USB-Druckerschnittstelle mit deaktiviertem XON/XOFF; erlaube den Android-Zugriff. Alle diese DMPL-Profile verwenden dieselbe Verbindungs- und Bewegungssteuerung. Wähle das Modell erneut, falls ein älteres HPGL-Profil nicht mehr aufgeführt ist. Prüfe die Achsen und bereite den Auftrag neu vor. Stelle den tatsächlich eingelegten Arbeitsbereich ein; eine unbekannte Breite ist kein bestätigtes Limit. Die Maschinensteuerung für HPGL/DMPL ist in Free verfügbar. Zum Starten eines Auftrags ist Basic erforderlich.
+VEVOR-Modelle KH, KI, SK, KW, X, Y und B haben je ein DMPL-Profil pro Modell. Smart-Modelle behalten ihr eigenes Protokoll. Direktes USB verwendet standardmäßig die USB-Druckerschnittstelle mit deaktiviertem XON/XOFF; erlaube den Android-Zugriff. Prüfe den Ursprung für das gewählte DMPL-Modell. Wähle das Modell erneut, falls ein älteres HPGL-Profil nicht mehr aufgeführt ist. Prüfe die Achsen und bereite den Auftrag neu vor. Stelle den tatsächlich eingelegten Arbeitsbereich ein; eine unbekannte Breite ist kein bestätigtes Limit. Die Maschinensteuerung für HPGL/DMPL ist in Free verfügbar. Zum Starten eines Auftrags ist Basic erforderlich.
+
+Stelle bei KH-1350A und KI-1350 ORIGIN am Plotter für das eingelegte Blatt ein. Bestätige die Einstellung vor der Fahrt in der App. Wähle „Gleiches Blatt“ nur bei unverändertem Blatt und Nullpunkt. Wähle nach dem erneuten Einlegen oder einer Änderung des Nullpunkts „Neues Blatt oder ORIGIN geändert“ und prüfe den Ursprung erneut. Die App erkennt keinen manuellen Blattwechsel. Lass das Blatt zwischen den Stufen in Position.
 
 Zeichne mit einem Stift ein Rechteck, miss X und Y zwischen den Linienmitten und gib beide Messwerte ein. Lasse die Controllerskalierung auf 100 %. Verwende die bisherige Korrektur nur, wenn sie für diesen Test verwendet wurde. Neue Korrektur = Testkorrektur × Sollmaß / Messmaß.
 
 Zeichne das Kreuz mit einem Stift im Schneidhalter. Hebe den Stift an und bewege den Laserpointer zur Kreuzmitte, ohne Bogen oder Ursprung zu verändern. Bestätige danach den Stillstand. Der gespeicherte Pointerversatz gilt nur für die manuelle Laserausrichtung; normale Schnitte werden nicht verschoben.
 
-Wähle in Plotterverbindung Hersteller, Modell und Verbindung, dann ein Gerät und Verbinden. Gerätelisten werden automatisch aktualisiert, solange keine Verbindung besteht und die App sichtbar ist; Geräte aktualisieren startet eine neue Suche. Erlaube Bluetooth-Zugriff, wenn du dazu aufgefordert wirst. Wähle für USB Verbinden und erlaube den Android-Zugriff; die Verbindung wird automatisch fortgesetzt. Protokolleinstellungen und FilmCut-Verbindungsoptionen sind darunter gruppiert. Trenne die Verbindung, bevor du den Plotter wechselst. Verbunden bestätigt die Verbindung, nicht das Ende der Bewegung. Automatisches Verbinden verwendet die letzte erfolgreiche Verbindung für den gewählten Plotter. USB benötigt die Android-Freigabe und ein eindeutig erkanntes Gerät. Manche USB-Plotter ohne Seriennummer müssen nach dem Abziehen erneut verbunden werden. Trennen pausiert weitere Versuche. Aufträge werden nie automatisch fortgesetzt.
+Wähle in Plotterverbindung Hersteller, Modell und Verbindung, dann ein Gerät und Verbinden. Gerätelisten werden automatisch aktualisiert, solange keine Verbindung besteht und die App sichtbar ist; Geräte aktualisieren startet eine neue Suche. Du kannst die Verbindungsart während der Suche wechseln. Wähle ein Gerät aus der neuen Liste. Erlaube Bluetooth-Zugriff, wenn du dazu aufgefordert wirst. Wähle für USB Verbinden und erlaube den Android-Zugriff; die Verbindung wird automatisch fortgesetzt. Protokolleinstellungen und FilmCut-Verbindungsoptionen sind darunter gruppiert. Trenne die Verbindung, bevor du den Plotter wechselst. Verbunden bestätigt die Verbindung, nicht das Ende der Bewegung. Automatisches Verbinden verwendet die letzte erfolgreiche Verbindung für den gewählten Plotter. USB benötigt die Android-Freigabe und ein eindeutig erkanntes Gerät. Manche USB-Plotter ohne Seriennummer müssen nach dem Abziehen erneut verbunden werden. Trennen pausiert weitere Versuche. Aufträge werden nie automatisch fortgesetzt.
 
 Verbinde den Puma II einmal und aktiviere die automatische Verbindung. Erlaube nach dem erneuten Einstecken den USB-Zugriff, falls Android danach fragt. Die App verbindet sich nach der Freigabe.
 
-Die USB-Druckerschnittstelle unterstützt unidirektionale und bidirektionale Rohdatenverbindungen. Unidirektionale Verbindungen deaktivieren XON/XOFF und Pufferabfragen. Bietet ein Gerät mehrere Schnittstellen, wähle die für den Plotter dokumentierte. Passe die Befehlssprache an; die USB-Erkennung erkennt weder HPGL noch DMPL. IEEE 1284.4 ist nicht verfügbar; herstellerspezifisches USB ist auf ausdrücklich unterstützte GCC-Geräte begrenzt. Verwende USB–seriell für serielle Adapter.
+Die USB-Druckerschnittstelle unterstützt unidirektionale und bidirektionale Rohdatenverbindungen. Unidirektionale Verbindungen deaktivieren XON/XOFF und Pufferabfragen. Bietet ein Gerät mehrere Schnittstellen, wähle die für den Plotter dokumentierte. Passe die Befehlssprache an; die USB-Erkennung erkennt weder HPGL noch DMPL. IEEE 1284.4 ist nicht verfügbar. Die USB-Plotterschnittstelle unterstützt auch ausgewählte GCC-Geräte und kompatible Summa-Plotter im Modus Standard. Verwende USB–seriell für serielle Adapter.
 
 Öffne nach dem Verbinden über eine USB-Druckerschnittstelle USB-Geräteinformationen, um das gemeldete Produkt, den Hersteller, das Modell und die Befehlssprachen zu lesen. Die optionale IEEE-1284-Device-ID-Abfrage kann nicht verfügbar sein; die Verbindung funktioniert weiter. Diese Angaben identifizieren kein einzelnes Exemplar eindeutig und bestätigen nicht seine Plottersprache. Wähle Modell und Sprache selbst.
+
+Meldet sich ein anderes Modell, endet die automatische Wiederverbindung. Prüfe Gerät und Profil und verbinde den Plotter manuell.
 
 Wähle für den CE LITE-50 das Graphtec-Profil und die USB-Verbindung. Behalte die Profilachsen bei: X vorwärts, Y rechts. Passe die Projektmatte an die nutzbare Fläche des geladenen Materials an.
 
@@ -890,7 +1008,7 @@ Stelle am Plotter die Priorität der Schneidebedingungen auf PROGRAM. Die App se
 
 Wähle beim SK-720L zu Beginn jeder Sitzung in der Maschinensteuerung Zum Ursprung. Danach kannst du die Pfeil- und Werkzeugtasten verwenden.
 
-Skycut-, USCutter- und Teneth-Profile unterstützen einfaches Schneiden und Zeichnen. Stelle das aktive Werkzeug, Kraft und Geschwindigkeit am Plotter ein. Kameraausrichtung und automatische Werkzeugwechsel benötigen zusätzliche modellspezifische Unterstützung.
+Skycut-, USCutter- und Teneth-Profile unterstützen einfaches Schneiden und Zeichnen. Stelle das aktive Werkzeug, Kraft und Geschwindigkeit am Plotter ein. Die Ausrichtung mit der eingebauten Kamera und automatische Werkzeugwechsel benötigen zusätzliche modellspezifische Unterstützung.
 
 Wenn die erste Pufferabfrage vor dem Senden fehlschlägt, prüfe das Plotterpanel und stelle die Verbindung erneut her. Stoppe den Plotter nach einer Übertragungsunterbrechung am Gerätepanel und bestätige den Stillstand, bevor du einen neuen Auftrag vorbereitest.
 
@@ -900,15 +1018,29 @@ Bei Generic zeigt der Prozentsatz gesendete Daten, nicht ausgeführte Bewegungen
 
 Wähle den genauen Hersteller und das Modell oder Generic mit HPGL oder DMPL, wenn keine Voreinstellung aufgeführt ist. Modellprofile legen Sprache, Maßstab und verfügbare Verbindungen fest; sie erkennen das angeschlossene Gerät nicht. Graphtec umfasst Craft Robo mit einem eigenen Verbindungsablauf. VEVOR Smart verwendet ein eigenes Protokoll; KH-, KI- und SK-Profile verwenden die beim Modell angezeigte Sprache. Gleiche die unter Protokolleinstellungen angezeigten Bedienfeldeinstellungen ab. Stelle Arbeitsbereich des geladenen Materials, Werkzeug, Kraft und Geschwindigkeit am Plotter ein. Die USB-Verfügbarkeit hängt vom gewählten Modell ab. Wähle eine seiner verfügbaren Verbindungen.
 
-Prüfe bei benannten HPGL/DMPL-Profilen vor einer Bewegung die Koordinatenachsen. Dies sind die positiven Befehlsrichtungen von vorn gesehen: vorwärts bedeutet vom Benutzer weg entlang der Vorschubachse. Profile verwenden dokumentierte Achsen, falls verfügbar; andernfalls wähle sie ausdrücklich. Passe den Ursprung am Gerät an und schalte Drehung, Spiegelung und Skalierung aus. Prüfe vor einem Auftrag eine kleine Bewegung mit angehobenem Werkzeug. Seriell benötigt einen unterstützten USB–Seriell-Adapter; die anderen Optionen verwenden einen transparenten SPP-Adapter oder eine Raw-TCP-Brücke.
+Wähle bei generischen HPGL- und DMPL-Profilen vor dem Verbinden die Koordinatenachsen. Vorwärts bedeutet in Vorschubrichtung von dir weg. Prüfe die Achsen auch bei Modellprofilen. Bestätige bei KH-1350A und KI-1350 ORIGIN am Bedienfeld. Schalte Drehung, Spiegelung und Skalierung aus. Teste eine kurze Bewegung mit angehobenem Werkzeug.
 
 Aktiviere bei HPGL/DMPL XON/XOFF oder ESC.B nur, wenn Gerät und Verbindung dies unterstützen, und passe die Übertragungsrate an den Puffer an. Die Maschinensteuerung verwendet die gemeinsamen Fahr- und Werkzeughubtasten. Senden stoppen schließt die Verbindung; halte gepufferte Bewegungen am Bedienfeld an. Bestätige den Stillstand nach einem Auftrag oder beim Verlassen der manuellen Steuerung. Jede Werkzeugstufe startet separat; unterbrochene Aufträge werden nie automatisch fortgesetzt.
+
+### Generic grblHAL
+
+Beispiel — Stifttest
+
+Wähle DIY-Plotter → Generic grblHAL und deine Maschine. Verbinde sie über TCP oder USB-Seriell mit 115200 Baud. Prüfe die Verfahrgrenzen in der Diagnose.
+
+Stelle die Materiallänge für jeden Auftrag auf der Projektmatte ein.
+
+Referenziere die benötigten Achsen und lade das Blatt. Prüfe den XY-Nullpunkt und kalibriere das Werkzeug für Material und Unterlage. Teste zuerst mit einem Stift.
+
+Prüfe vor dem Start die Maschinenkoordinaten. Prüfe nach Alarm oder Verbindungsverlust Werkzeug und Referenzen vor einem neuen Auftrag.
 
 ### GCC-Plotter
 
 Beispiel — GCC-Beispiel mit zwei Werkzeugen
 
 Wähle das genaue GCC-Modell und prüfe die Achsen mit einer kurzen Bewegung bei angehobenem Werkzeug. Bei Puma-II-Profilen zeigt X standardmäßig nach vorn und Y nach links. Klappe beim Puma II-60 über USB die Schneidematte unter Vorbereiten auf. Wähle Materialbereich abfragen und dann Als Matte übernehmen, um die gemeldete Größe anzuwenden. Die Maschinensteuerung bietet wiederholte Bewegungen, Werkzeug heben/senken und Rückkehr zum Ursprung. Sie fährt zum vorbereiteten Ursprung, sucht keinen Endschalter und startet die Elektronik nicht neu. Verbinde nach einer Kopfbewegung über das Plotterbedienfeld erneut.
+
+Richte den Bogen beim i-Craft und i-Craft 2.0 oben links am Raster aus. Bis zur Achsenwahl liegt A unten rechts. Prüfe Origin Point am Plotter. Drucke den Bogen erneut, wenn A sich verschiebt.
 
 Trenne beim Puma II das USB-Kabel vom Plotter, bevor du RS-232C verwendest. Eine aktive USB-Verbindung deaktiviert den seriellen Anschluss.
 
@@ -920,13 +1052,13 @@ Aktiviere beim RX II-61 (Creasing) die App-Einstellungen in jedem Werkzeugeintra
 
 Materialbereich abfragen ist eine optionale Abfrage im Stillstand, einmal pro Verbindung. Sie meldet die Spannweiten der Befehlsachsen X und Y, nicht die Kopfposition. Vergleiche sie mit den gewählten Achsen und der geladenen Matte; die Abfrage verändert das Projekt nie. Antwortet der Plotter nicht, gib die nutzbare Mattengröße manuell ein.
 
-GCC nutzt manuelles Print & Cut mit leerem Halter oder kalibriertem Laserpointer. Automatische AAS-Marken, Segmentabtastung, automatischer Wechsel zweier Halter, Materialabschnitt und Hardware-Reset sind nicht verfügbar. i-Craft und Nautilus verwenden eigene Befehlsrahmen. Diese Profile müssen noch mit angehobenem Werkzeug an deinem Gerät geprüft werden. Eine abgeschlossene Übertragung bestätigt keinen Stillstand.
+GCC nutzt manuelles Print & Cut mit leerem Halter, kalibriertem Laserpointer oder kompatibler externer USB-Kamera. Automatische AAS-Marken, Segmentabtastung, automatischer Wechsel zweier Halter, Materialabschnitt und Hardware-Reset sind nicht verfügbar. i-Craft und Nautilus verwenden eigene Befehlsrahmen. Diese Profile müssen noch mit angehobenem Werkzeug an deinem Gerät geprüft werden. Eine abgeschlossene Übertragung bestätigt keinen Stillstand.
 
 ### Roland CAMM-1
 
 Beispiel — Stiftrechteck für CAMM-1
 
-Wähle Roland und das Modell vom Typenschild. Stelle bei CM-, CX- und PNC-Geräten, sofern wählbar, CAMM-GL III Modus 2 ein. Gleiche vor der ersten Bewegung Achsrichtungen und Ursprung ab.
+Wähle dein Roland-Modell und ggf. CAMM-GL III Modus 2. Nach dem Laden ohne Drehung liegt A bei PNC-1100 und PNC-1800 unten links. Prüfe nach Feed Page den Nullpunkt.
 
 Für eine serielle Verbindung mit einem PNC wähle den USB-Seriell-Adapter. Stelle Baudrate, Datenbits, Parität und Stoppbits wie am Plotter ein.
 
@@ -968,7 +1100,27 @@ Wähle für einen Eigenbau DIY-Plotter → Generic FluidNC. Stelle die Projektma
 
 Beispiel — Erster Auftrag mit Silhouette / Craft Robo
 
-Wähle in Plotterverbindung Hersteller, Modell und Verbindung, dann ein Gerät und Verbinden. Gerätelisten werden automatisch aktualisiert, solange keine Verbindung besteht und die App sichtbar ist; Geräte aktualisieren startet eine neue Suche. Erlaube Bluetooth-Zugriff, wenn du dazu aufgefordert wirst. Wähle für USB Verbinden und erlaube den Android-Zugriff; die Verbindung wird automatisch fortgesetzt. Protokolleinstellungen und FilmCut-Verbindungsoptionen sind darunter gruppiert. Trenne die Verbindung, bevor du den Plotter wechselst. Verbunden bestätigt die Verbindung, nicht das Ende der Bewegung. Automatisches Verbinden verwendet die letzte erfolgreiche Verbindung für den gewählten Plotter. USB benötigt die Android-Freigabe und ein eindeutig erkanntes Gerät. Manche USB-Plotter ohne Seriennummer müssen nach dem Abziehen erneut verbunden werden. Trennen pausiert weitere Versuche. Aufträge werden nie automatisch fortgesetzt.
+Öffne Drucken und Schneiden unter Vorbereiten oder bei einem vorbereiteten Bogen unter Schneiden. Wähle die Ausrichtung vor dem Drucken. Foil Studio speichert sie für jedes Plotterprofil.
+
+Hebe bei Portrait und Cameo das Werkzeug an. Wähle unter „Einstellungen für manuelle Tests“ für den aktuellen Halter „Tempo anwenden“. Beim Absenken wird die Kraft gesendet. Aufträge haben eigene Einstellungen. Zum Ursprung fährt den aktuellen Punkt (0, 0) an.
+
+Wähle in Plotterverbindung Hersteller, Modell und Verbindung, dann ein Gerät und Verbinden. Gerätelisten werden automatisch aktualisiert, solange keine Verbindung besteht und die App sichtbar ist; Geräte aktualisieren startet eine neue Suche. Du kannst die Verbindungsart während der Suche wechseln. Wähle ein Gerät aus der neuen Liste. Erlaube Bluetooth-Zugriff, wenn du dazu aufgefordert wirst. Wähle für USB Verbinden und erlaube den Android-Zugriff; die Verbindung wird automatisch fortgesetzt. Protokolleinstellungen und FilmCut-Verbindungsoptionen sind darunter gruppiert. Trenne die Verbindung, bevor du den Plotter wechselst. Verbunden bestätigt die Verbindung, nicht das Ende der Bewegung. Automatisches Verbinden verwendet die letzte erfolgreiche Verbindung für den gewählten Plotter. USB benötigt die Android-Freigabe und ein eindeutig erkanntes Gerät. Manche USB-Plotter ohne Seriennummer müssen nach dem Abziehen erneut verbunden werden. Trennen pausiert weitere Versuche. Aufträge werden nie automatisch fortgesetzt.
+
+Bei Portrait und Cameo liegt der Nullpunkt oben links. Oberkante zuerst einlegen. Bei älteren Projekten Drehung und Spiegelung prüfen.
+
+Manuelles Print & Cut beginnt bei A oben links. Der Sensor liest 4 Marken bei Cameo 5 Alpha, Alpha Plus und Pro MK-II und 3 bei allen anderen Cameo und Portrait. Nach einem Modellwechsel neu drucken.
+
+Wenn Portrait 2 mit angehobenem Werkzeug stillsteht, wähle in der Maschinensteuerung Plotter abfragen, um Modell, Firmware und Status zu prüfen.
+
+Beim Portrait 2 V1.10 zeigt Plotter abfragen über Bluetooth auch Tempo, Messerversatz und Steuerungsbereich an. Miss die Matte separat.
+
+Die Steuerung des Portrait 2 kann auch ohne Papier bereit sein. Prüfe vor dem Bewegen des Werkzeugs, ob der Bogen geladen ist.
+
+Wähle bei anderen Portrait- und Cameo-Modellen Status lesen. Ist der Plotter beschäftigt oder fehlt Material, prüfe ihn und frage erneut ab.
+
+Auch bei einer kleinen Zeichnung muss die gesamte Projektmatte in den Arbeitsbereich passen. Beim Portrait 2 beträgt die maximale Breite 203,2 mm. Ist die Matte zu groß, wähle unter Vorbereiten die Option Mattengröße ändern und prüfe den Auftrag erneut.
+
+Wähle die eingelegte Matte. Portrait 4 nutzt 8,5 × 12 Zoll, Cameo Plus 15 × 15 Zoll und Pro 24 × 24 Zoll. Die nutzbare Breite kann kleiner sein. Nach Mattenwechsel den Bogen erneut bestätigen.
 
 Die Maschinensteuerung verwendet für alle Plotter dieselben Pfeiltasten. Wähle eine Fahrstrecke: 0,1, 1, 5, 10, 50 oder 100 mm oder den gespeicherten Wert. Die Streckenoptionen bleiben in einer Zeile. Bestätige die erste manuelle Aktion, danach kannst du ohne erneute Bestätigung fahren und das Werkzeug heben oder senken. Referenzfahrt und Änderungen des Arbeitsursprungs bei FilmCut erfordern immer eine eigene Bestätigung. FilmCut verwendet PWM, VEVOR Smart Gramm, Silhouette seine native Kraftskala und HPGL/DMPL-Plotter ihre Bedienfeldeinstellungen. Bei VEVOR Smart 1–4 beträgt der manuelle Anfangsdruck 250 g und kann im Bereich 250–500 g eingestellt werden. Bei VEVOR Smart sendet Werkzeug anheben einen 0,025-mm-Schritt nach links und einen gleich großen Schritt nach rechts. Halte den Bereich auf beiden Seiten des Schlittens frei. Bei VEVOR-Modellen außer Smart lösen die Werkzeugtasten einen kleinen Schlittenschritt und die Rückkehr aus. Nach dem Absenken kann das Werkzeug im Stillstand wieder anheben; weitere Fahrten verwenden den gewählten Werkzeugzustand. Verbinde diesen Plotter nach einer Bewegung über sein Bedienfeld erneut, bevor du ihn in der App steuerst. Weitere Fahrten behalten den Werkzeugzustand bei. FilmCut und Silhouette warten auf Controller-Bereitschaft; VEVOR Smart und HPGL/DMPL verlangen beim Verlassen der manuellen Steuerung eine Stillstandsbestätigung. Prüfe nach Stopp oder einem Fehler den Plotter, bevor du fortfährst. Senden stoppen hält gepufferte HPGL/DMPL-Bewegungen nicht an. Lade Material über das Bedienfeld des Plotters.
 
@@ -976,35 +1128,49 @@ Manuelle Schritte und Fahrten zu Marken können über die Projektmatte hinausgeh
 
 Schneiden zeigt eine große Vorschau. Werkzeuge und Durchgänge bearbeitest du unter Objekteigenschaften. Erweiterte Einstellungen enthalten Matte, optische Registrierung, Rückkehr zum Ursprung und Abschluss bei Gerätebereitschaft.
 
-Aktiviere für Bluetooth LE Bluetooth in Android und wähle Bluetooth LE unter Verbindung. Die Liste aktualisiert sich automatisch und behält deine Auswahl bis zum Modell- oder Verbindungswechsel. Geräte aktualisieren erteilt Zugriff oder sucht erneut. USB sucht nur USB-Geräte. Beim anfänglichen BLE-Fehler 133 sind bis zu drei Verbindungsversuche möglich. Spätere Fehler wiederholen keine Befehle und setzen keinen Auftrag fort.
+Wähle unter Verbindung USB. Fehlt der Plotter, stecke das Kabel erneut ein und tippe auf Geräte aktualisieren.
+
+Warte auf die USB-Liste. Wähle ggf. den Plotter und tippe auf Verbinden. Erlaube den Zugriff, wenn Android fragt.
+
+Aktiviere Bluetooth in Android. Wähle Bluetooth LE und tippe auf Geräte aktualisieren, um Zugriff zu erlauben oder erneut zu suchen.
+
+Die Liste behält die Bluetooth-LE-Auswahl zwischen Suchläufen. Du kannst während der automatischen Suche Verbinden wählen. Beim ersten BLE-Fehler 133 sind bis zu drei Verbindungsversuche möglich.
+
+Meldet sich ein anderes Modell, endet die automatische Wiederverbindung. Prüfe Gerät und Profil und verbinde den Plotter manuell.
 
 Markeneinstellungen werden im Projekt gespeichert. Beim erneuten Öffnen von Schneiden muss der aktuelle Bogen erneut gedruckt und bestätigt werden; Ausrichtung und Ladebestätigung werden nie automatisch wiederhergestellt.
 
 Optisches Print & Cut lässt den Klingeneinstellstrich und die reine Schnittspiegelung weg, damit die Pfade zum Druck passen. Normale Aufträge behalten ihre Einstellungen.
 
-Öffne unter Schneiden Erweiterte Einstellungen und dann die Silhouette-Optionen und aktiviere optisches Print & Cut. Lege Marken fest, drucke in Originalgröße und bestätige das Laden. Änderungen an Projekt oder Marken erfordern einen neuen Druck. XY-Korrekturen gelten nur in der App in den Koordinaten des Druckbogens.
+Wähle Zeichnen starten für den Stift und Schneiden starten für das Messer. Prüfe jeden Wechsel. Bei reinen Stiftprojekten entfällt die Option Klinge.
 
-Drucke den aktuellen Bogen mit 100%, an der oberen linken Papierecke ausgerichtet. Druckerränder müssen alle Marken sichtbar lassen. Halte Grafiken 22 mm innerhalb der Marken. Vor jeder Phase werden drei Marken neu gescannt; ein Fehler blockiert das Schneiden.
+Öffne in Vorbereiten die Funktion Drucken und Schneiden und wähle Integrierter Plottersensor. Die App passt Marken an und verschiebt Grafik und Konturen gemeinsam ohne Skalierung. Drucke den Bogen unter Schneiden und bestätige das Einlegen. Drucke nach Änderungen oder dem Wechsel zwischen Sensor und Kreisen erneut. Markenpositionen und XY-Korrekturen findest du in den Silhouette-Optionen.
+
+Ab der linken oberen Ecke mit 100 % drucken. Alle Marken müssen sichtbar sein. Die Grafik muss mindestens 22 mm innerhalb der Marken liegen. Jede Phase beginnt mit einem Scan. Bei einem Fehler bleibt der Schnitt gesperrt. Bei widersprüchlichen Scanmeldungen warte auf den Stillstand des Plotters, verbinde ihn erneut und scanne den Bogen noch einmal.
 
 Materialvorschub bewegt den geladenen Bogen mit angehobenem Werkzeug und setzt einen neuen Ursprung. Der Weg muss frei sein; bestätige danach den Stillstand. Laden und Auswerfen erfolgen am Plotter. Die optionale Ursprungsfahrt folgt der letzten Phase.
 
-Prüfe standardmäßig nach der Übertragung den Stillstand und wähle Fertig. Abschluss bei Gerätebereitschaft beendet jede Phase nach der letzten Bereitmeldung automatisch, misst aber keine Motorbewegung. Fehler und Stopp erfordern immer eine Beobachtung.
+Prüfe standardmäßig nach der Übertragung den Stillstand und wähle Fertig. Die Option „Bei Status »Bereit« abschließen“ beendet jede Phase nach der letzten Bereitmeldung automatisch. Sie misst keine Motorbewegung. Fehler und Stopp erfordern immer eine Beobachtung.
+
+Kraftstufe 1–33 wählen, bei Cameo 5 Alpha und Alpha Plus 1–40. Grammwerte neu eingeben. Portrait 2 nutzt Tempo 1–10. An einem Reststück testen.
 
 Silhouette ändert Kraft und Geschwindigkeit zwischen Objekten innerhalb derselben Werkzeugstufe. Durchgänge wiederholen jede Kontur automatisch. Änderungen an Werkzeug, Halter, Tiefe und Prozessreihenfolge können separate Stufen erfordern.
 
-Objekte verwenden die Einstellungen ihres Werkzeugs, soweit das gewählte Modell sie unterstützt. Deaktiviere Werkzeugvorgaben in den Objekteigenschaften, um sie zu ändern. Andere Modelle behalten ihre Werte. HPGL/DMPL-Profile verwenden Druck und Geschwindigkeit vom Gerätepanel; die Objekteigenschaften blenden diese Werte und den Schalter aus. Prüfe oder ändere die zugewiesenen Werkzeugeinstellungen unter Objekteigenschaften.
+Objekte übernehmen die Einstellungen ihres Werkzeugs. Deaktiviere „Werte vom Werkzeug“ in den Objekteigenschaften, um eigene Werte für den gewählten Plotter festzulegen. Jedes Modell behält seine Werte. Stelle weitere Optionen am Bedienfeld ein.
 
 Objekte behalten ihre zugewiesenen Werkzeugeinstellungen. Wähle nach dem Bearbeiten eines Bibliothekswerkzeugs dessen aktualisierten Eintrag unter Objekteigenschaften.
 
-AutoBlade ist für Messerphasen auf Cameo 3, 4, 5 und Portrait 2, 3 nur in Halter 1 verfügbar. Aktiviere es in den Werkzeug- oder Objekteinstellungen und wähle Tiefe 0–10. Diese Skala ist nicht in Millimetern.
+Zum Schneiden auf Portrait 2–4 und Cameo ab 3 einschließlich Plus und Pro die passende AutoBlade in Halter 1 einsetzen. In den Werkzeug- oder Objekteinstellungen aktivieren und Tiefe 0–10 auf der Klingenskala wählen.
 
-Cameo 4, Cameo 5 und Portrait 3 müssen AutoBlade vor der Einstellung melden. Ein leerer Halter, unbekanntes oder anderes Werkzeug blockiert den Auftrag. Bestätige bei Cameo 3 und Portrait 2 vor dem Start, dass AutoBlade eingesetzt ist.
+Bei Portrait 2 und Cameo 3 vor dem Start die eingesetzte AutoBlade bestätigen. Neuere Modelle müssen sie erkennen. Ein leerer Halter oder ein anderes oder unbekanntes Werkzeug blockiert die Einstellung.
 
 Nach der Klingeneinstellung prüft die App die Bereitschaft, bevor Schnittpfade folgen. Stop kann dieses Warten unterbrechen. Nach einem Verbindungsverlust wird die Einstellung nie automatisch wiederholt.
 
+Schalte für die Gravur AutoBlade und den eingebauten Sensor aus.
+
 Silhouette / Craft Robo unterstützt Stifte, manuelle Klingen und AutoBlade auf ausgewählten Modellen. Cameo und Portrait bieten optisches Print & Cut.
 
-Wähle unter Verbindung das genaue Modell. Alle aufgeführten Modelle unterstützen USB; Cameo 3–5 und Portrait 2–3 bieten auch Bluetooth LE. Lade und entlade Material über die Plottertasten.
+Unter Verbindung das genaue Modell wählen. Alle unterstützen USB. Portrait 2–4 und Cameo ab 3 einschließlich Plus und Pro bieten auch Bluetooth LE. Material am Plotter einlegen und auswerfen.
 
 Die App fragt zwischen kleinen Paketen Bereit/Beschäftigt/Kein Material ab. Prüfe nach der letzten Bereitmeldung das Ergebnis und wähle Fertig. Unterbrochene Aufträge werden nicht automatisch fortgesetzt oder wiederholt. Stopp fordert einen Reset an; prüfe stets den tatsächlichen Stillstand.
 
@@ -1017,6 +1183,8 @@ Beispiel — Erster AutoBlade-Auftrag
 ### Erster VEVOR-Smart-Auftrag
 
 Beispiel — Erster VEVOR-Smart-Auftrag
+
+Richte den Bogen bei Smart 1–4 oben links am Mattenraster aus. Fadenkreuz und A beziehen sich auf diese Ecke. Die Plotterbefehle behalten ihren eigenen Ursprung. Drucke den Bogen erneut, wenn A sich verschiebt.
 
 Smart4 kann Bluetooth SPP oder USB über OTG verwenden. USB ist eine separate Verbindung mit rohem PLT: Android-Zugriff erlauben, geladene Matte bestätigen und ausdrücklich starten. Geschriebene Bytes bestätigen keine abgeschlossene Bewegung. Vor der Abschlussbestätigung auf den Stillstand warten. USB unterstützt nur die identifizierte Smart4-Schnittstelle; Smart1–3 verwenden Bluetooth.
 
@@ -1080,7 +1248,7 @@ PDF, EPS, kompatible AI- und CDR-Dateien bieten editierbare Pfade, wenn die gesa
 
 DXF erhält Quellebenen und Farben mit einer festen Vorschaupalette. CAD-Plotstile und nicht unterstützte Objekte werden nicht wiedergegeben.
 
-Bei einer DXF-Datei ohne Einheiten die Quelleinheiten auswählen. Die Funktion zum Zusammenfügen verbindet kompatible Spline- und kompakte Polyliniensegmente mit exakt übereinstimmenden Endpunkten.
+Bei DXF ohne Einheiten die Quelleinheiten wählen. Kompatible Linien, Splines und leichte Polylinien werden bei eindeutigen Endpunkten mit bis zu 0,01 mm Abstand verbunden. Zum Erhalten kleiner Lücken das Verbinden ausschalten.
 
 Ältere DXF-Dateien können Windows-1252 als Textkodierung angeben. MTEXT-Brüche mit waagerechtem Bruchstrich werden als bearbeitbare Konturen importiert.
 
@@ -1152,6 +1320,14 @@ Prüfe den Bericht und speichere ihn oder teile ihn per E-Mail mit dem Support. 
 
 Wähle die Sonne und dann Kontur festlegen. Vergleiche die rote Schnittlinie mit dem Druckbild und probiere zwei Kopien auf einem Blatt aus.
 
+### Print & Engrave
+
+Anhänger mit Loch und schraffiertem Dreieck. Wähle die Außenkontur, um zwischen Stift und Drucker zu wechseln.
+
+### Stifttest
+
+Zeichne ein Rechteck von 10 × 8 mm, ein Dreieck von 8 mm und einen Kreis auf einer Matte von 100 × 100 mm.
+
 ### Wildblumen
 
 Wähle den Strauß und dann Aufkleber erstellen, um eine Schnittlinie um die Blumen zu legen.
@@ -1170,7 +1346,7 @@ Verbinde zwei Linien. Füge nahe einem freien Ende eine Linie hinzu und runde di
 
 ### Stiftrechteck für CAMM-1
 
-Zeichne auf einem Blatt von 120 × 120 mm ein Rechteck von 20 × 10 mm, um Maßstab und Achsrichtung zu prüfen.
+Schalte die Drehung aus. Prüfe Papierformat und Nullpunkt, besonders beim PNC-1000. Zeichne auf einem Blatt von 120 × 120 mm ein Rechteck von 20 × 10 mm, um Maßstab und Achsen zu prüfen.
 
 ### Stiftkontur für midTbot
 
@@ -1182,7 +1358,7 @@ Rille den Falz und setze dann das Messer ein, um den Kartenumriss auf einer Matt
 
 ### GCC-Beispiel mit zwei Werkzeugen
 
-Ein kleines Stiftrechteck und ein anschließendes Messerdreieck zeigen zwei bestätigte GCC-Werkzeugschritte. Verwende erprobtes Restmaterial und bestätige jedes eingesetzte Werkzeug. Stelle den Druck am Plotter ein. Bei Expert II, Jaguar V, Puma II, Puma IV und den RX-II-Standardmodellen kannst du das Schneidetempo für jedes Werkzeug in der App einstellen. Prüfe die gewählten Achsen mit angehobenem Werkzeug und passe die Projektmatte an den nutzbaren Bereich des eingelegten Materials an. Frage beim direkt per USB verbundenen Puma II-60 das aktuelle Tempo in der Maschinensteuerung und den Bereich in der Karte Schneidematte ab.
+Ein kleines Stiftrechteck und ein anschließendes Messerdreieck zeigen zwei bestätigte GCC-Werkzeugschritte. Verwende erprobtes Restmaterial und bestätige jedes eingesetzte Werkzeug. Stelle den Druck am Plotter ein. Bei Expert II, Jaguar V, Puma II, Puma IV und den RX-II-Standardmodellen kannst du das Schneidetempo für jedes Werkzeug in der App einstellen. Prüfe die gewählten Achsen mit angehobenem Werkzeug und passe die Projektmatte an den nutzbaren Bereich des eingelegten Materials an. Frage beim direkt per USB verbundenen Puma II-60 das aktuelle Tempo in der Maschinensteuerung und den Bereich in der Karte Schneidematte ab. Prüfe beim i-Craft die Ausrichtung oben links am Raster und die gewählten Achsen getrennt.
 
 ### Plotterkalibrierung
 
@@ -1194,11 +1370,11 @@ Probiere die Stiftfüllung an einem Ring aus und erstelle dann eine Stiftversion
 
 ### Für Plotter vorbereiten
 
-Wähle im Entwurf den abgetasteten Kreis und öffne Für Plotter vorbereiten unter Bearbeiten. Vergleiche die Konturen auf der Matte mit Vorher und Nachher. Öffne Kurven glätten über Bearbeiten und nutze das Ausgabesymbol neben der Winkelschwelle.
+Prüfe in der Vorschau, wie der Plotter dem abgetasteten Kreis folgt. Die App kann Bögen automatisch erkennen. Wähle den Kreis im Entwurf und öffne Für Plotter vorbereiten unter Bearbeiten. Vergleiche Vorher und Nachher. In Kurven glätten wählst du über das Symbol neben der Winkelschwelle die Ausgabe als Linien.
 
 ### Manuelles Print & Cut
 
-Drucke ein Quadrat, prüfe den Fahrweg und fahre mit den Pfeiltasten zu A. Richte B, D und C aus und schneide den Umriss.
+Öffne Drucken und Schneiden unter Vorbereiten und wähle die USB-Kamera oder die manuelle Ausrichtung. Drucke das Quadrat mit 100 % und glätte den Bogen. Prüfe Punkte und Kabelweg. Nutze bei mittiger Kamera die automatische Ausrichtung, falls verfügbar. Miss sonst jede Marke im Stillstand. Prüfe D vor dem Stifttest.
 
 ### Messerkalibrierung
 
@@ -1218,11 +1394,11 @@ Drei Muster mit Aussparungen ansehen. Prägetest bei der Kugelspitze in der Werk
 
 ### HPGL-/DMPL-Plotter
 
-Übe einen kleinen Zeichenauftrag mit einem Stift. Warnt Vorbereiten vor einer zu breiten Matte, passe ihre Maße an Plotter und geladenes Material an. Prüfe die Reihenfolge und bestätige jedes physische Werkzeug einzeln. Bei unterstützten VEVOR-DMPL-Profilen fährt Home nach bestätigtem Rahmen und Stillstand zum logischen Ursprung der aktuellen Verbindung zurück; es sucht keinen Endschalter. Wähle für direktes USB die passende Druckerschnittstelle. Unidirektionales USB deaktiviert XON/XOFF und Pufferabfragen. Prüfe nach dem Verbinden die USB-Geräteinformationen; gemeldete Angaben wählen weder Modell noch Sprache aus. Wähle beim SK-720L in der Maschinensteuerung Zum Ursprung, bevor du die Pfeiltasten verwendest. Stelle beim CE LITE-50 in der App und am Bedienfeld dieselbe GP-GL-Schrittweite ein. Verwende bei anderen Graphtec-Profilen 0,025 mm. Wähle nach dem Auftrag unter Schneiden die Aktion Zum Ursprung.
+Übe einen kleinen Zeichenauftrag mit einem Stift. Stelle bei KH-1350A und KI-1350 ORIGIN am Bedienfeld ein und bestätige den Ursprung für dieses Blatt in der App. Wähle bei generischen HPGL- und DMPL-Profilen vor dem Verbinden die Achsen. Warnt Vorbereiten vor einer zu breiten Matte, passe ihre Maße an Plotter und geladenes Material an. Prüfe die Reihenfolge und bestätige jedes physische Werkzeug einzeln. Bei unterstützten VEVOR-DMPL-Profilen fährt Home nach bestätigtem Rahmen und Stillstand zum logischen Ursprung der aktuellen Verbindung zurück; es sucht keinen Endschalter. Wähle für direktes USB die passende Schnittstelle. Wähle für Summa USB Standard „Modell prüfen“ in der Maschinensteuerung und lies den Materialbereich aus. Wenn Einstellungen verfügbar sind, wähle Stift, bestätige am Bedienfeld und prüfe Geschwindigkeit und Druck. Prüfe die Arbeitsbreite (X) mit dem Lineal in der Bewegungsvorschau. Prüfe die Blattlänge (Y) separat. Vergleiche vor dem Start die Stiftwerte mit den Objektwerten. Prüfe vor der Rückkehr zum Ursprung den Weg. Unidirektionales USB deaktiviert XON/XOFF und Pufferabfragen. Prüfe die USB-Geräteinformationen, falls verfügbar. Gemeldete Angaben wählen weder Modell noch Sprache aus. Wähle beim SK-720L in der Maschinensteuerung Zum Ursprung, bevor du die Pfeiltasten verwendest. Stelle beim CE LITE-50 in der App und am Bedienfeld dieselbe GP-GL-Schrittweite ein. Verwende bei anderen Graphtec-Profilen 0,025 mm. Wähle nach dem Auftrag unter Schneiden die Aktion Zum Ursprung.
 
 ### Optisches Print & Cut
 
-Gedrucktes Quadrat und Stiftkontur auf einem 200 × 200 mm Bogen innerhalb des optisch sicheren Bereichs. Öffne unter Schneiden Erweiterte Einstellungen und dann die Silhouette-Optionen und drucke mit drei Marken bei 100%.
+Gedrucktes Quadrat und Stiftkontur auf einem Bogen von 200 × 200 mm. Öffne Drucken und Schneiden unter Vorbereiten und wähle den integrierten Sensor. Drucke unter Schneiden 3 oder 4 Marken mit 100 %. Lege den Bogen ein, prüfe den Stift und wähle Zeichnen starten. Der Plotter scannt zuerst.
 
 ### Erster AutoBlade-Auftrag
 
@@ -1230,11 +1406,11 @@ Zwei kleine Messerrechtecke auf 200 × 200 mm. Wähle ein unterstütztes Modell,
 
 ### Erster Auftrag mit Silhouette / Craft Robo
 
-Zwei kleine Stiftrechtecke auf einer Arbeitsfläche von 200 × 200 mm. Wähle native Kraft und Geschwindigkeit in den Werkzeug- oder Objekteinstellungen. Verbinde über Plotterverbindung und prüfe die erste Bewegung in der Maschinensteuerung bei leerem Halter.
+Zwei Rechtecke auf einer Matte mit 200 × 200 mm. Bei Portrait und Cameo den Nullpunkt oben links prüfen und die Oberkante zuerst einlegen. Beim Portrait 2 die Breite von 200 mm beibehalten. Prüfe die Matte, bevor du den Bogen bestätigst. Warte nach erneutem USB-Anschluss auf die Liste und prüfe die Plotterauswahl. Teste die Bewegung mit leerem Halter. Hebe bei Portrait und Cameo das Werkzeug an und wähle Zum Ursprung. Setze den Stift mit Abstand zum Papier ein, prüfe Kraft und Tempo und wähle Zeichnen starten.
 
 ### Erster VEVOR-Smart-Auftrag
 
-Zwei Rechtecke für den linken Halter: Werkzeugdruck 150 und Geschwindigkeit 1200 mm/min; Objektdruck 120 und Geschwindigkeit 1800 mm/min. Kraft und Geschwindigkeit aus der App bestimmt, ob diese Einstellungen gesendet werden. Verbinde über Plotterverbindung und prüfe vor dem ersten Auftrag die Bewegung in der Maschinensteuerung mit beiden Haltern leer.
+Zwei Rechtecke für den linken Halter: Werkzeugdruck 150 und Geschwindigkeit 1200 mm/min; Objektdruck 120 und Geschwindigkeit 1800 mm/min. Kraft und Geschwindigkeit aus der App bestimmt, ob diese Einstellungen gesendet werden. Verbinde über Plotterverbindung und prüfe vor dem ersten Auftrag die Bewegung in der Maschinensteuerung mit beiden Haltern leer. Richte den Bogen oben links am Mattenraster aus.
 
 ### Formen trennen
 
@@ -1279,6 +1455,78 @@ Die vier schrägen Wände aufrichten und jede Lasche innen an die Nachbarwand kl
 ### Faltschachtel mit Steckboden
 
 Die Seitennaht kleben und trocknen lassen. Erst die kurzen Bodenlaschen, dann die geschlitzte Lasche nach innen falten. Die gegenüberliegende Lasche falten und ihre Zunge durch den Schlitz führen. Vor dem Schließen oben den Sitz der Schultern innen prüfen. Den Boden mit dem vorgesehenen Inhalt testen.
+
+### Winterhäuschen
+
+Seite und Dreischrittboden schließen. Dachkanten zusammenführen und Lasche durch beide Schlitze stecken.
+
+### Herzgeschenk
+
+Seite verriegeln, kleine Klappen falten und beide Enden einstecken.
+
+### Herbstleckereien
+
+Seite verriegeln. Kurze Klappen, Schlitzklappe und Lasche falten. Wellenrand offen lassen. Verpackten Inhalt verwenden.
+
+### Stecklaschen · ohne Kleber
+
+Seite verriegeln, kleine Klappen falten und beide Enden einstecken.
+
+### Doppelverschluss · ohne Kleber
+
+Seite verriegeln. Kurze Klappen und Schlitzboden falten, beide Laschen einstecken. Deckel schließen.
+
+### Tragedach · ohne Kleber
+
+Seite und Dreischrittboden schließen. Griffe ausrichten und Lasche durch beide Schlitze stecken. Vor dem Tragen testen.
+
+### Umschlag · ohne Kleber
+
+Wände aufrichten. Seiten und Schlitzklappe einfalten und gegenüberliegende Lasche einstecken.
+
+### Tortenstück · ohne Kleber
+
+Drei Wände aufrichten. Dreiecksdeckel schließen und beide Laschen einstecken. Länge ist das Scharnier, Breite der Abstand zur Spitze.
+
+### Pyramide mit Band · ohne Kleber
+
+Band durch alle vier Löcher führen. Seiten aufrichten und das Band über der Spitze binden.
+
+### Popcorn · ohne Kleber
+
+Seite verriegeln. Kurze Klappen, Schlitzklappe und Lasche falten. Wellenrand offen lassen. Verpackten Inhalt verwenden.
+
+### Hängeschachtel · ohne Kleber
+
+Seite und Dreischrittboden schließen. Aufhänger nach außen doppeln, Löcher ausrichten und Deckel einstecken. Last prüfen.
+
+### Haus · ohne Kleber
+
+Seite und Dreischrittboden schließen. Dachkanten zusammenführen und Lasche durch beide Schlitze stecken.
+
+### Achteck mit Deckel · ohne Kleber
+
+Ohren einfalten und acht Wände darüber verriegeln. Für den Deckel wiederholen und Sitz prüfen.
+
+### Blüte · ohne Kleber
+
+Seite und Dreischrittboden schließen. Kurze Klappen einfalten, Blütenblätter aufrichten und mittig verriegeln.
+
+### Schmetterling · ohne Kleber
+
+Seite und Dreischrittboden schließen. Kurze Klappen einfalten. Flügel ausrichten und Lasche durch beide Schlitze stecken.
+
+### Schleife · ohne Kleber
+
+Seite und Dreischrittboden schließen. Kurze Klappen falten, beide Schleifen aufrichten und den Knoten durch beide Schlitze stecken.
+
+### Bandtasche · ohne Kleber
+
+Seite und Dreischrittboden schließen. Band durch die seitlichen Löcher binden. Kurze Klappen falten und vorne verriegeln. Halt vor dem Anheben prüfen.
+
+### Papierlaterne · ohne Kleber
+
+Seite und Dreischrittboden schließen. Dachkanten zusammenführen und Lasche einstecken. Papierdekoration von Feuer und Hitze fernhalten.
 
 ### Eine Schublade ohne Kleber bauen
 

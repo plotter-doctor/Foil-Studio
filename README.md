@@ -15,17 +15,23 @@ Create artwork, prepare material jobs and send them to a compatible plotter in t
 
 ## Versions
 
-**0.1.194 (262)** has been submitted to Google Play for production review. The latest confirmed production release is **0.1.163 (230)**. See the [version guide](docs/release-notes.md) for rollout updates.
+**0.1.214 (282)** is prepared for production submission. The latest confirmed Google Play release is **0.1.194 (262)**. See the [version guide](docs/release-notes.md) for rollout updates.
 
-Try the [first sticker sheet](docs/first-sheet.md) in 0.1.194. Start with the Sunshine project, check the printed artwork against its outline and fit six copies on the sheet. Add frames and split lines to peel away the spare vinyl in small sections.
+Choose Add → Box wizard with Pro access. Tap the picture to browse 45 designs. Filter for glue-free construction or a single sheet. The space already in use matters. Check the flat layout and folded preview before creating the box. A window needs enough clearance from edges, folds and tabs.
 
-From Cut, open Manual Print & Cut and align the four marks with the empty tool holder or a calibrated laser. Check the tool sequence again if you change plotters. Read the [release notes in four languages](docs/releases/0.1.194.md).
+For engraving, use Print & Engrave with the placement outline. For relief on a compatible profile, assign one ball tip and select the closed outline in Edit → Material template. Use the template at 100%. Face the tip with the front for debossing or the back for embossing. The back is already mirrored. Confirm the face, align A, B, C and D and check the tool. Repeat alignment after turning the material.
+
+DXF import can join compatible endpoints up to 0.01 mm apart. Turn joining off to keep deliberate gaps. In Motion preview, check the order of holes and outer cuts. Imported paths may start at a closer vertex, and open paths may alternate direction between passes.
+
+Try the [first sticker sheet](docs/first-sheet.md) in 0.1.214. Start with the Sunshine project, check the printed artwork against its outline and fit six copies on the sheet. Add frames and split lines to peel away the spare vinyl in small sections.
+
+Choose Print & Cut in Prepare. Select manual alignment or a compatible USB camera before printing. For manual alignment, use an empty holder or a calibrated laser. A built-in sensor on a supported model needs its own sheet. If you decline camera permission, choose manual alignment.
 
 ## Artwork, materials and jobs
 
 Assign stock in **Layers → Edit layer → Material**. Objects inherit their layer's material; moving an object to another layer uses the destination stock. Materials remain reusable stock presets, while Object properties holds tool and process settings. New projects seed Default with the current material. Review warns when included cutting artwork has no material.
 
-In 0.1.194, open **Sheet layout** beside **Mat size** in Design to review copies, margins and weeding. You can also arrange copies while making stickers. In Prepare, open Prepare jobs and use the checklist beside each job to assign layers or objects. The layer material determines the jobs. In Cut, inspect the selected job with its assembly marks and complete the installed-stock, tool and mat checks before starting.
+In 0.1.214, open **Sheet layout** beside **Mat size** in Design to review copies, margins and weeding. You can also arrange copies while making stickers. In Prepare, open Prepare jobs and use the checklist beside each job to assign layers or objects. The layer material determines the jobs. In Cut, inspect the selected job with its assembly marks and complete the installed-stock, tool and mat checks before starting.
 
 The active project is saved on this device for background return and app restart. After restarting, review and confirm the physical stock and mat again. Export important work as a separate backup. [The guide](docs/user-manual.md#projects-languages-and-purchases) explains migration from versions that did not record the active project.
 

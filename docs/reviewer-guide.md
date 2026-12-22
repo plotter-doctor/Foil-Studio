@@ -1,14 +1,16 @@
 # Foil Studio setup and reviewer guide
 
-Android 0.1.194 (262). See the [version guide](release-notes.md) for published versions. Google Play manages purchases and subscriptions.
+Android 0.1.214 (282). See the [version guide](release-notes.md) for published versions. Google Play manages purchases and subscriptions.
 
 ## English
+
+With Pro access, open Add → Box wizard and tap the box picture. Choose a glue-free design, try the one-sheet filter and move the folding preview. Cancel to leave the project unchanged. For a camera-free check, choose manual alignment in Print & Cut and stop before positioning.
 
 Use the preview or demo and stop before sending output. Cancelling the project offer must keep the original open.
 
 Try Sunshine in the project gallery. Compare Print only with Cut only before you use any material. In Check, compare Print only and Cut only. Apply the stickers. Select a whole sticker, copy it once and paste it into a gap. Leave room around the outline.
 
-Build a sticker sheet, add weeding frames and split lines, then copy one sticker into a free space. Reach Manual Print & Cut from Cut and align with an empty holder or a calibrated laser. Opening a .foil or .foil.json file from the artwork picker now offers to save a separate project. Check tool stages again after switching plotters.
+Browse 45 box designs in the illustrated Box Wizard. Filter for glue-free boxes or designs that fit one sheet, and add decorative windows. Print & Cut now offers USB camera alignment on compatible setups. Use a material template for engraving or ball-tip relief. We also improved text alignment, DXF import and the order of cuts around holes.
 
 Select an object in Layers and choose Isolate selection. The surrounding artwork is dimmed while you edit. End isolation to work on the whole drawing again. Use the eye when you want to hide artwork on the mat and omit it from the preview and plotter jobs. In Object properties, the eye and the colour swatch sit beside the object count. Tap the swatch for presets or hue, saturation and brightness. Apply the colour, then save the object.
 
@@ -27,11 +29,13 @@ Under Connection, choose the exact plotter model and a compatible connection. Fo
 
 ## Polski
 
+Z dostępem Pro otwórz Dodaj → Kreator pudełek i dotknij rysunku pudełka. Wybierz model bez kleju, sprawdź filtr jednego arkusza i przesuń podgląd składania. Anuluj, aby zachować projekt bez zmian. W Druku i cięciu możesz wybrać bazowanie ręczne bez kamery. Zakończ próbę przed pozycjonowaniem.
+
 Użyj podglądu lub trybu demonstracyjnego. Zakończ próbę przed wysłaniem zadania. Po anulowaniu otwarcia kopii powinien pozostać otwarty pierwotny projekt.
 
 Otwórz Słoneczko w galerii projektów. Zanim sięgniesz po materiał, porównaj widoki Tylko druk i Tylko cięcie. W zakładce Sprawdzenie porównaj Tylko druk i Tylko cięcie. Zastosuj naklejki. Zaznacz jedną razem z obrysem, skopiuj ją i wklej w wolne miejsce. Zostaw odstęp wokół obrysu.
 
-Przygotuj arkusz naklejek z ramkami i liniami podziału odpadu. Wklej dodatkową naklejkę w wolne miejsce. W zakładce Cięcie otwórz Ręczne Print & Cut i ustaw znaczniki za pomocą pustego uchwytu lub skalibrowanego lasera. Po wybraniu pliku .foil lub .foil.json podczas importu grafiki możesz otworzyć osobną kopię projektu. Po zmianie plotera sprawdź kolejność narzędzi.
+Wybieraj spośród 45 pudełek w ilustrowanej galerii kreatora. Pokaż tylko modele bez kleju lub mieszczące się na jednym arkuszu. Dodawaj ozdobne okienka. W Print & Cut możesz użyć zgodnej kamery USB do bazowania. Szablon materiału pomoże przy grawerowaniu i tłoczeniu. Poprawiliśmy też wyrównanie tekstu, import DXF i kolejność wycinania otworów.
 
 Wybierz obiekt w drzewie warstw i użyj polecenia Izoluj zaznaczenie. Na czas edycji pozostałe elementy są wyszarzone. Zakończ izolację, aby wrócić do całego rysunku. Ikona oka ukrywa obiekt na macie oraz wyłącza go z podglądu i zadań plotera. We właściwościach obiektu obok liczby obiektów znajdziesz oko i próbkę koloru. Dotknij próbki, aby wybrać kolor albo zmienić odcień, nasycenie i jasność. Zastosuj kolor i zapisz właściwości.
 
@@ -50,11 +54,13 @@ W Połączeniu wybierz dokładny model i zgodny interfejs. W GCC Puma II sprawd�
 
 ## Deutsch
 
+Mit Pro unter Hinzufügen den Schachtelassistenten öffnen und auf das Bild tippen. Ein Modell ohne Klebstoff wählen, den Filter für einen Bogen prüfen und die Faltvorschau bewegen. Abbrechen lässt das Projekt unverändert. Für einen Test ohne Kamera die manuelle Ausrichtung wählen und vor dem Positionieren aufhören.
+
 Nutze die Vorschau oder den Demomodus. Beende den Test vor der Ausgabe. Beim Abbrechen muss das ursprüngliche Projekt geöffnet bleiben.
 
 Öffne Sonnenschein in der Projektgalerie. Vergleiche Nur Druck und Nur Schnitt, bevor du Material einlegst. Vergleiche unter Prüfung die Ansichten Nur Druck und Nur Schnitt. Übernimm die Aufkleber. Kopiere einen ganzen Aufkleber samt Kontur und füge ihn in eine Lücke ein. Lass rundherum Platz.
 
-Erstelle Aufkleberbögen mit Entgitterrahmen und Trennlinien. Füge einzelne Aufkleber in Lücken ein. Unter Schneiden erreichst du Manuelles Print & Cut mit leerem Halter oder kalibriertem Laser. Wählst du beim Grafikimport eine .foil- oder .foil.json-Datei, kannst du eine Projektkopie öffnen. Prüfe nach einem Plotterwechsel die Werkzeugfolge erneut.
+Die bebilderte Galerie im Schachtelassistenten bietet 45 Modelle. Filtere nach Schachteln ohne Klebstoff oder nach Vorlagen für einen Bogen und füge dekorative Fenster hinzu. Print & Cut unterstützt die Ausrichtung mit kompatiblen USB-Kameras. Nutze eine Materialschablone zum Gravieren oder Prägen. Auch Textausrichtung, DXF-Import und die Schnittreihenfolge bei Aussparungen wurden verbessert.
 
 Wähle ein Objekt im Ebenenbaum aus und isoliere die Auswahl. Die übrigen Objekte erscheinen beim Bearbeiten abgeblendet. Beende die Isolation, um wieder mit der gesamten Zeichnung zu arbeiten. Das Auge blendet ein Objekt auf der Matte und in der Vorschau aus und schließt es von Plotteraufträgen aus. In den Objekteigenschaften stehen Auge und Farbfeld neben der Objektanzahl. Tippe auf das Farbfeld für Farbvorgaben, Farbton, Sättigung und Helligkeit. Übernimm die Farbe und speichere die Eigenschaften.
 
@@ -73,11 +79,13 @@ Wähle unter Verbindung das genaue Modell und einen kompatiblen Anschluss. Prüf
 
 ## Español
 
+Con Pro, abre el asistente de cajas desde Añadir y toca la imagen. Elige un diseño sin pegamento, prueba el filtro de una hoja y mueve la vista previa del plegado. Cancela para dejar el proyecto intacto. Para probar sin cámara, elige la alineación manual y sal antes del posicionamiento.
+
 Usa la vista previa o el modo de demostración y detente antes de enviar el trabajo. Si cancelas la apertura de la copia, el proyecto original debe seguir abierto.
 
 Abre Solecito en la galería de proyectos. Compara Solo impresión y Solo corte antes de gastar material. En Comprobación, compara Solo impresión y Solo corte. Aplica las pegatinas. Copia una pegatina entera con su contorno y pégala en un hueco. Deja espacio a su alrededor.
 
-Crea hojas de pegatinas con marcos y líneas para retirar el sobrante. Pega una copia en un hueco. Abre Print & Cut manual desde Cortar y alinea la hoja con el soporte vacío o un láser calibrado. Al elegir un archivo .foil o .foil.json durante la importación de gráficos puedes abrir una copia del proyecto. Revisa las herramientas si cambias de plóter.
+Elige entre 45 diseños en la galería ilustrada del asistente de cajas. Filtra las cajas sin pegamento o las que caben en una hoja y añade ventanas decorativas. Print & Cut permite alinear con cámaras USB compatibles. Usa una plantilla de material para grabar o hacer relieves. También mejoramos la alineación del texto, la importación DXF y el orden de corte de los huecos.
 
 Selecciona un objeto en Capas y aísla la selección. Los demás objetos se atenúan durante la edición. Sal del aislamiento para volver a trabajar con el dibujo completo. El ojo oculta el objeto en el tapete y lo excluye de la vista previa y de los trabajos del plóter. En las propiedades del objeto, el ojo y la muestra de color están junto al número de objetos. Toca la muestra para elegir un color o ajustar tono, saturación y brillo. Aplica el color y guarda las propiedades.
 

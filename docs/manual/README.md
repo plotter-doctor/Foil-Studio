@@ -1,6 +1,6 @@
 # Foil Studio manuals
 
-Android 0.1.194 (262). Check the [version guide](../release-notes.md) for availability. Each full manual includes a first sheet, a linked contents page, an illustrated walkthrough, all 38 help lessons and 46 projects to try.
+Android 0.1.214 (282). Check the [version guide](../release-notes.md) for availability. Each full manual includes a first sheet, a linked contents page, an illustrated walkthrough, all 40 help lessons and 66 projects to try.
 
 | Language | Read | Edit | Text |
 | --- | --- | --- | --- |

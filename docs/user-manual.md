@@ -1,6 +1,6 @@
 # Foil Studio user manual
 
-English, 17 December 2026. Android 0.1.194 (262).
+English, 22 December 2026. Android 0.1.214 (282).
 
 [Manuals](manual/README.md) · [Release notes](release-notes.md) · [Four-language quick start](quick-start.md) · [Download PDF](manual/FoilStudio-User-Manual.pdf) · [Download Word](manual/FoilStudio-User-Manual.docx)
 
@@ -13,6 +13,14 @@ Follow one design from the screen to the sheet. Explore the previews before conn
 Choose Sticker on the start screen, then open Sunshine. Select the whole sun. For a six-copy exercise, resize it to 69 × 69 mm on a 210 × 300 mm mat. Choose Set contour and try a 2 mm offset. Set up the sheet, check margins and compare the previews before applying. The number that fits depends on the gaps, frames, registration marks and geometry. Reduce the size or count if the preview rejects the layout.
 
 To add a seventh sticker, leave enough room for it first. Select one entire sticker, copy it with Edit → Copy, paste and move the copy into the gap. Inspect the printed designs and cut outlines together. Try Undo and Redo before saving. For another design use Add → Make a sticker.
+
+## Boxes and material templates
+
+Choose Add → Box wizard with Pro access. Tap the picture to browse 45 designs. Filter for glue-free construction or a single sheet. The space already in use matters. Check the flat layout and folded preview before creating the box. A window needs enough clearance from edges, folds and tabs.
+
+For engraving, use Print & Engrave with the placement outline. For relief on a compatible profile, assign one ball tip and select the closed outline in Edit → Material template. Use the template at 100%. Face the tip with the front for debossing or the back for embossing. The back is already mirrored. Confirm the face, align A, B, C and D and check the tool. Repeat alignment after turning the material.
+
+DXF import can join compatible endpoints up to 0.01 mm apart. Turn joining off to keep deliberate gaps. In Motion preview, check the order of holes and outer cuts. Imported paths may start at a closer vertex, and open paths may alternate direction between passes.
 
 ## First project
 
@@ -173,11 +181,11 @@ Placement lets you retain original coordinates or fit artwork to the selected ar
 
 Printer objects retain appearance for printing. Cutting contours must be explicitly provided or created; an image's white region does not automatically identify a removable background. Sticker offsets are cutting margins, not white ink.
 
-On a registered sheet choose Cut → Manual Print & Cut or Prepare → Print & Cut. The manual workflow supports FilmCut, Smart, supported Silhouette profiles and compatible raw profiles including GCC. Use an empty holder or a calibrated laser pointer. A separate optical workflow is available on selected models.
+Choose Print & Cut in Prepare. Select manual alignment or a compatible USB camera before printing. For manual alignment, use an empty holder or a calibrated laser. A built-in sensor on a supported model needs its own sheet. If you decline camera permission, choose manual alignment.
 
 In Check, compare Print only and Cut only. Weeding frames and split lines cut the waste. Keep them out of the print. In Android preview check one sheet, four targets, margins and 100% scale. Compare the printed ID with the current screen before confirming. Reopening manual setup generates a new ID and requires a fresh print.
 
-Remove the tool before positioning. Start with small jogs to mark A. Where available, automatic approach to A is optional. Verify the starting point and travel first. Follow B, D and C after A, recording each mark only at standstill. Only the laser uses its saved offset. Verify the fourth mark, then fit the tool without shifting the sheet. A different holder offset needs a new alignment.
+Remove the tool before positioning. Start with small jogs to mark A. Where available, automatic approach to A is optional. Verify the starting point and travel first. Follow B, C and D after A, recording each mark only at standstill. Only the laser uses its saved offset. Verify the fourth mark, then fit the tool without shifting the sheet. A different holder offset needs a new alignment.
 
 Use the app's registration workflow for the current sheet. Changing artwork, job, tool settings or the printed sheet invalidates earlier approvals. Assembly marks used for layered vinyl do not substitute for these registration checks.
 

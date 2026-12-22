@@ -1,6 +1,6 @@
 # Foil Studio
 
-Instrukcja obsługi   /   Android 0.1.194 (262)
+Instrukcja obsługi   /   Android 0.1.214 (282)
 
 Prześledź drogę jednego motywu od ekranu do gotowego arkusza. Podglądy możesz wypróbować bez plotera.
 
@@ -12,9 +12,9 @@ Prześledź drogę jednego motywu od ekranu do gotowego arkusza. Podglądy może
 
 3.  W zakładce Sprawdzenie porównaj Tylko druk i Tylko cięcie. Zastosuj naklejki. Zaznacz jedną razem z obrysem, skopiuj ją i wklej w wolne miejsce. Zostaw odstęp wokół obrysu.
 
-4.  Wybierz Cięcie → Ręczne Print & Cut lub Przygotowanie → Druk i cięcie. Sprawdź cztery znaczniki, kod arkusza i marginesy. Drukuj w skali 100%. Ramki i linie podziału powinny być widoczne tylko w podglądzie cięcia. Porównaj kod na papierze z kodem bieżącej sesji. Po ponownym otwarciu pasowania wydrukuj nowy arkusz.
+4.  W widoku Przygotowanie wybierz Druk i cięcie, a następnie bazowanie ręczne lub zgodną kamerę USB. Sprawdź cztery znaczniki, kod arkusza i marginesy. Drukuj w skali 100%. Wbudowany czujnik wymaga innego arkusza.
 
-5.  Wyjmij narzędzie. Celuj środkiem pustego uchwytu lub skalibrowanym dla niego laserem. Strzałkami dojedź do A, następnie do B, D i C. Automatyczny dojazd do A jest opcjonalny, jeśli ploter go obsługuje. Zapisuj pozycje dopiero po zatrzymaniu plotera.
+5.  Wyjmij narzędzie. Celuj środkiem pustego uchwytu lub skalibrowanym dla niego laserem. Strzałkami dojedź do A, następnie do B, C i D. Automatyczny dojazd do A jest opcjonalny, jeśli ploter go obsługuje. Zapisuj pozycje dopiero po zatrzymaniu plotera.
 
 6.  Wyeksportuj projekt Foil Studio, by zachować warstwy, narzędzia i zadania. Do udostępnienia rysunku wybierz SVG.
 
@@ -54,7 +54,7 @@ Free obejmuje projektowanie, import, edycję, podglądy i jedną automatyczną k
 
 Zakupy przywrócisz na pierwotnym koncie Google Play. Jeśli masz wcześniejszą płatną wersję aplikacji, przed zakupem Basic wyślij numer pierwotnego zamówienia z Google Play na pratanczuk@gmail.com. Po weryfikacji możesz otrzymać Basic bez dodatkowej opłaty.
 
-### Zobacz, jak to działa
+### Zobacz, jak to działa (widoki z 0.1.194)
 
 - Galeria naklejek, kwiatów i gór
 
@@ -318,7 +318,7 @@ Obrysowanie obrazu wygładza schodki pikseli w ścieżki cięcia, zachowując na
 
 Zaznacz edytowalny obiekt i wybierz „Edytuj punkty”. Przeciągnij węzeł, aby zmienić kontur; powiększ widok dla precyzji.
 
-Aproksymacja krzywych w Ustawieniach aplikacji określa dokładność nowych okręgów, elips i krzywych Béziera oraz zamiany łuków na odcinki dla ploterów. Domyślnie: 0,01 mm; mniejsze wartości tworzą więcej odcinków. Dokładne łuki FilmCut i istniejące rysunki z odcinków pozostają bez zmian. Zmiana dokładności wymaga ponownego sprawdzenia zadania. Zaokrąglanie współrzędnych urządzenia dodaje własny błąd.
+Aproksymacja krzywych w ustawieniach aplikacji określa dokładność próbkowania i zamiany łuków na odcinki. Domyślna wartość to 0,01 mm. Mniejsze wartości dodają odcinki. Przed kompensacją noża aplikacja może połączyć krótkie odcinki płynnego zakrętu w łuk. Zachowuje ostre narożniki i zapisany rysunek. Zaokrąglanie współrzędnych przez urządzenie wprowadza dodatkowy błąd. Po zmianie dokładności ponownie sprawdź zadanie.
 
 Dodaj → Krzywa Béziera tworzy krzywą z punktów kontrolnych. Zachowaj kopię przed uproszczeniem lub wygładzeniem złożonego kształtu.
 
@@ -360,7 +360,9 @@ Jeśli Zapisz nie zamyka edytora, popraw wyróżnione pole nacisku. Jego zakres 
 
 Jednostki nacisku pozostają dostępne dla FilmCut i VEVOR. Zmiana jednostek nie przelicza liczby; sprawdź siłę przed zapisaniem.
 
-Obiekty używają ustawień przypisanego narzędzia w zakresie obsługiwanym przez wybrany model. Wyłącz Użyj ustawień narzędzia we właściwościach obiektu, aby je zmienić. Inne modele zachowują swoje wartości. Profile HPGL/DMPL używają nacisku i prędkości z panelu plotera; właściwości obiektu nie pokazują tych wartości ani przełącznika. Przypisane ustawienia narzędzia sprawdzisz lub zmienisz we Właściwościach obiektu.
+Obiekty dziedziczą ustawienia przypisanego narzędzia. We właściwościach obiektu wyłącz „Użyj ustawień narzędzia”, aby podać własne wartości dla wybranego plotera. Każdy model zachowuje swoje wartości. Pozostałe opcje ustaw na panelu plotera.
+
+Jeśli profil Summa obsługuje prędkość lub nacisk, włącz te opcje w bibliotece narzędzi. W pozostałych modelach użyj panelu plotera. Aby zmienić je dla obiektu, w jego właściwościach wyłącz „Użyj ustawień narzędzia”. Prędkość przejazdu i cięcia ustawiasz co 10 mm/s, a nacisk w gramach. Sprawdź każdy etap przed startem. Przy wyłączonej opcji ploter może zachować poprzednią wartość. Panel może nadal pokazywać nastawy zapisane w ploterze.
 
 Obiekty zachowują przypisaną kopię ustawień narzędzia. Po edycji narzędzia w bibliotece wybierz jego zaktualizowany wpis we Właściwościach obiektu.
 
@@ -492,9 +494,11 @@ Czerwona linia pokazuje tor cięcia. Odsunięcie zostawia miejsce wokół grafik
 
 Wymiary papieru i marginesy są zapisywane na karcie Przygotuj. Po zmianie drukarki sprawdź marginesy. Drukuj w skali 100%.
 
-Wydrukuj grafikę i znaczniki, potem użyj ręcznej rejestracji Print & Cut. Podgląd nigdy nie rozpoczyna cięcia.
+Otwórz Druk i cięcie w Przygotowaniu lub przy gotowym arkuszu w Cięciu. Wybierz metodę wyrównania przed drukiem. Foil Studio zapamięta ją dla każdego profilu plotera.
 
-Wybierz środek pustego uchwytu lub wskaźnik laserowy skalibrowany dla tego uchwytu. Zapisane przesunięcie dotyczy tylko lasera.
+Wybierz wbudowany czujnik, jeśli jest obsługiwany. Kamera USB i wyrównanie ręczne używają tych samych czterech okręgów. Aby przełączyć tryb podczas wyrównywania, rozwiń wybraną metodę. Czujnik wymaga osobnego wydruku.
+
+Wybierz środek pustego uchwytu, skalibrowany wskaźnik laserowy lub zgodną kamerę USB. Zapisane przesunięcie dotyczy tylko lasera.
 
 W krokach Grafiki i Kontur zobaczysz jedną naklejkę w powiększeniu. Wybierz kształt cięcia i odsunięcie. Dla sylwetki możesz włączyć wycinanie otworów wewnętrznych.
 
@@ -542,7 +546,7 @@ Pojemność arkusza zależy od wymiarów i odstępów. Jeden plan cięcia ma dod
 
 Sprawdź geometrię i obwiednię ruchów. Przegląd zadania zachowuje wszystkie kontrole gotowości i rejestracji.
 
-Mały celownik w Projektowaniu, podglądzie ruchu i Cięciu wskazuje punkt startu plotera dla wybranych osi. Przy domyślnych osiach Puma II znajduje się w prawym dolnym rogu maty.
+Celownik w Projektowaniu, podglądzie ruchu i Cięciu wskazuje narożnik odniesienia arkusza. W Puma II domyślnie jest to prawy dolny róg. W Smart 1–4 to lewy górny róg siatki. W ręcznym Print & Cut przed wydrukiem sprawdź znaczniki A–D i strzałkę wsuwania arkusza.
 
 Sprawdź drobne szczegóły, odległość od krawędzi i ustawienia narzędzi na próbce.
 
@@ -574,17 +578,79 @@ Porównaj kod na papierze z identyfikatorem arkusza na ekranie. Po ponownym otwa
 
 Narysuj prostokąt pisakiem, zmierz X i Y między środkami linii, a następnie wpisz oba pomiary. Ustaw skalowanie kontrolera na 100%. Użyj poprzedniej korekcji tylko wtedy, gdy zastosowano ją w tej próbie. Nowa korekcja = korekcja testu × wymiar zadany / zmierzony.
 
-Dla gotowego arkusza naklejek wybierz Ręczne Print & Cut w zakładce Cięcie lub Druk i cięcie w zakładce Przygotowanie. Przed cięciem wydrukuj i wyrównaj cały arkusz.
+Otwórz Druk i cięcie w Przygotowaniu lub przy gotowym arkuszu w Cięciu. Wybierz metodę wyrównania przed drukiem. Foil Studio zapamięta ją dla każdego profilu plotera.
+
+Wybierz wbudowany czujnik, jeśli jest obsługiwany. Kamera USB i wyrównanie ręczne używają tych samych czterech okręgów. Aby przełączyć tryb podczas wyrównywania, rozwiń wybraną metodę. Czujnik wymaga osobnego wydruku.
+
+Drukuj na jednym arkuszu bez skalowania. Wymiary uwzględniają cztery znaczniki o średnicy 12 mm. Wsuń arkusz strzałką do przodu i zachowaj zapas na rolki z obu stron.
+
+Sprawdzaj środek znacznika po zatrzymaniu plotera. Współrzędne pokazują pozycję z wysłanych poleceń. Przed użyciem lasera skalibruj wskaźnik dla tego uchwytu w Kalibracji plotera.
+
+A ułatwia ustawienie arkusza. Gdy zero jest nieznane, celownik znika. Przed drukiem sprawdź zero i wybierz osie. Po zmianie A wydrukuj arkusz ponownie.
+
+Wyłącz obrót i odbicie lustrzane. W ploterach rolkowych Graphtec z domyślną osią X wzdłuż posuwu załaduj materiał od tyłu. Po zmianie kierunku ładowania ponownie sprawdź punkt zerowy.
+
+Ręczne Print & Cut zacznij w punkcie A u góry po lewej. Czujnik odczytuje 4 znaki w Cameo 5 Alpha, Alpha Plus i Pro MK-II oraz 3 w pozostałych Cameo i Portrait. Po zmianie modelu ponów wydruk.
 
 Kroki ręczne i dojazdy do znaczników mogą wykraczać poza matę projektu. Przed ruchem sprawdź punkt zerowy i materiał. Bez znanej pozycji aplikacja nie może sprawdzić, gdzie zakończy się krok względny.
 
-Wybierz środek pustego uchwytu lub wskaźnik laserowy skalibrowany dla tego uchwytu. Zapisane przesunięcie dotyczy tylko lasera.
+Wybierz środek pustego uchwytu, skalibrowany wskaźnik laserowy lub zgodną kamerę USB. Zapisane przesunięcie dotyczy tylko lasera.
 
-Sprawdź marginesy i drukuj w rzeczywistym rozmiarze. Sprawdź pozycję początkową i dojedź strzałkami do A. Jeśli dostępny jest automatyczny dojazd, możesz go włączyć i nacisnąć przycisk dojazdu do A. Kolejne dojazdy uwzględnią przesunięcie zmierzone w A. Skoryguj B, D i C strzałkami. Zapisuj każdy punkt dopiero po zatrzymaniu plotera.
+Jeśli wybierzesz kamerę USB, podłącz tylko jedną i otwórz podgląd. Zezwól na dostęp do kamery i do urządzenia USB, gdy Android o to poprosi.
 
-Czwarty znacznik sprawdza wyrównanie z tolerancją 0,50 mm. Zamontuj narzędzie bez przesuwania arkusza i potwierdź Start cięcia. Używaj jednego uchwytu; narzędzia o innym fizycznym przesunięciu wymagają ponownego wyrównania.
+Użyj kamery, którą Android wykrywa jako zewnętrzną, lub kamery UVC o identyfikatorze USB 1908:2311 w trybie bezpośrednim. Przed wyrównaniem sprawdź podgląd.
 
-Ponowne połączenie, przesunięcie materiału, edycja projektu lub opuszczenie aplikacji unieważnia ręczne wyrównanie. Wyrównaj arkusz ponownie. Pozycje wynikają z poleceń i obserwacji użytkownika, a nie z czujnika optycznego.
+Z kamerą w osi narzędzia wybierz Znajdź A i zmierz cztery znaczniki. Na obsługiwanych ploterach Silhouette z bezpośrednim USB i kropkami aplikacja skalibruje kamerę nad A dwoma ruchami po 1 mm i zmierzy punkty do D. Po zatrzymaniu ustaw znacznik w kadrze strzałkami i kontynuuj. Przy A i B wystarczy widoczny fragment okręgu z krzyżykiem i kropką, jeśli pomiar jest stabilny. Cięcie wymaga osobnego zatwierdzenia. Przy przesuniętym uchwycie użyj wyrównania krok po kroku.
+
+Wsuń arkusz zgodnie ze strzałką. Zostaw zapas maty lub materiału z przodu i z tyłu w osi Y, aby rolki trzymały go także w skrajnych położeniach narzędzia.
+
+Drukuj w skali 100%. W ploterach rolkowych narzędzie i rolki dzieli pewna odległość. Uwzględnij ją w górnym i dolnym marginesie albo użyj dłuższej maty. Potrzebny zapas zależy od plotera.
+
+W Projektowaniu A leży najbliżej ustawionego zera plotera. Idź po obwodzie od A przez B i C do D zgodnie z ruchem wskazówek zegara. Gdy arkusz jest przesunięty na macie, dojedź do A strzałkami. Zapisanie A i B pomaga skorygować lekki skos.
+
+Przed włączeniem opcjonalnego dojazdu do A sprawdź zero plotera i położenie arkusza. Sprawdź drogę każdego przejazdu, poczekaj na zatrzymanie i w razie potrzeby skoryguj pozycję strzałkami przed zapisem.
+
+Strzałkami ustaw środek pustego uchwytu nad A. Zamontuj w nim kamerę bez przesuwania głowicy ani arkusza.
+
+Zostaw luz na przewodzie. Zachowaj wysokość i nachylenie kamery. Po zatrzymaniu zmierz A, aby wyznaczyć oś noża.
+
+Przesuń karetkę w poziomie o 1–5 mm i ponownie zmierz A. Następnie przesuń w pionie o 1–5 mm i powtórz pomiar. Zacznij od 1 mm, aby okrąg pozostał w kadrze.
+
+Pokaż jeden cały znacznik bez odblasków. Zielony okrąg śledzi znacznik, a pomarańczowy krzyżyk wskazuje oś noża. Ich środki mogą się różnić.
+
+Na obsługiwanych ploterach Silhouette dojazd do A lub B może obejmować jedną korektę do 6 mm, gdy kamera widzi łuk, krzyżyk i kropkę. Przy A potrzebny jest bezpośredni tryb USB. Przy B działają skalibrowane osie. Poczekaj na zatrzymanie i sprawdź cały okrąg. W razie potrzeby użyj strzałek.
+
+Gdy TOP jest u góry, kropka w każdym okręgu jest po prawej u góry. Foil Studio kompensuje obrót wokół osi noża. Dla arkusza bez kropek zezwól na starsze znaczniki i nie obracaj kamery.
+
+Domyślny próg wynosi 12. W sekcji Oświetlenie i próg detekcji ustaw lampkę nad znacznikiem i zapamiętaj jasność lub użyj suwaka. Zamknięcie podglądu kasuje wzorzec i przywraca próg 12.
+
+Za każdym razem potwierdź znacznik i postój. Przy kropkach ostatni pomiar kalibracyjny zapisuje też A. Jeśli dostępny jest zapis z dojazdem, ploter przejedzie do kolejnego znacznika. Potwierdź ponownie dopiero po zakończeniu ruchu.
+
+Przy znacznikach z kropką kamera uśrednia dwie serie po trzy klatki. Jeśli różnica w D nie przekracza 1,20 mm, aplikacja dopasowuje cztery punkty z odchyłką do 0,30 mm na narożnik. Dla pozostałych metod limit w D wynosi 1,20 mm. Przed użyciem wygładź arkusz.
+
+Dojazd do C korzysta z kąta i skali A–B. Sprawdź środek C. Dojazd do D korzysta z osobnych skal X i Y obliczonych z A, B i C. Każda musi wynosić 80–120%.
+
+Jeśli cel jest poza zasięgiem, porównaj go z ostatnią zadaną pozycją. Przed użyciem strzałek sprawdź drogę ruchu. Po przesunięciu arkusza lub zmianie punktu zerowego rozpocznij wyrównanie od nowa.
+
+Po pomyślnej kontroli wyrównania wyjmij kamerę i zamontuj narzędzie bez przesuwania karetki ani arkusza. Zmiana przesunięcia narzędzia wymaga ponownego wyrównania.
+
+Powtórz wyrównanie po ponownym połączeniu, przesunięciu materiału, edycji projektu lub opuszczeniu aplikacji. Kontrola D może nie wykryć stałego przesunięcia osi noża. Zacznij od próby pisakiem.
+
+### Print & Engrave
+
+Wypróbuj przykład — Print & Engrave
+
+Zaimportuj wektor, narysuj kształt lub zwektoryzuj skan. Dopasuj rozmiar zamkniętego obrysu do wymiarów przedmiotu. Zaznacz otwory razem z zewnętrzną krawędzią.
+
+Jeśli po wektoryzacji odrysowanej linii powstaną dwie krawędzie, rozdziel kontury. Zachowaj zewnętrzną krawędź przedmiotu i rzeczywiste otwory. Wyłącz dodatkową linię.
+
+Zaznacz obrys i wybierz Print & Engrave w menu edycji. Ustaw margines od krawędzi i otworów. Użyj jednego materiału i jednego grawera.
+
+Zaznacz grafikę wewnątrz obrysu i wybierz Wypełnienie grawerem. Wybierz końcówkę pasywną i sprawdź szerokość jej śladu. Pełne wypełnienie używa tej szerokości jako odstępu. Dla linii równoległych lub krzyżowych ustaw własny odstęp.
+
+Narysuj obrys pisakiem i przyklej przedmiot podczas przerwy albo wydrukuj obrys w skali 100% i wyrównaj A–D ręcznie lub kamerą USB. Przy mocowaniu i zmianie narzędzia nie przesuwaj maty. Najpierw wykonaj próbę na ścinku.
+
+Wyrównanie zachowuje wymiary. Błąd D nie może przekraczać 0,50 mm. Powtórz wydruk, jeśli skala różni się o ponad 1% lub narożnik przesuwa się o ponad 0,50 mm.
 
 ### Optyczne Print & Cut
 
@@ -594,9 +660,11 @@ Ustawienia znaczników są zapisywane w projekcie. Po ponownym otwarciu Cięcia 
 
 Optyczne Print & Cut pomija ruch ustawiający ostrze i odbicie lustrzane samego cięcia, aby ścieżki pasowały do wydruku. Zwykłe zadania zachowują swoje ustawienia.
 
-W Cięciu otwórz Ustawienia zaawansowane, a następnie Opcje Silhouette i włącz Optyczne Print & Cut. Ustaw znaczniki, wydrukuj arkusz w rzeczywistym rozmiarze i potwierdź załadowanie. Zmiana projektu lub znaczników wymaga nowego wydruku. Korekty XY działają tylko w aplikacji, w układzie wydrukowanego arkusza.
+Dla pisaka wybierz Rozpocznij rysowanie, dla noża Rozpocznij cięcie. Sprawdź każdą zmianę narzędzia. Przy samym pisaku opcja Ostrze jest ukryta.
 
-Drukuj aktualny arkusz w skali 100%, od lewego górnego rogu papieru. Marginesy drukarki nie mogą zasłaniać znaczników. Zachowaj 22 mm odstępu grafiki od znaczników do wewnątrz. Przed każdym etapem odbywa się nowy skan trzech znaczników; błąd skanu blokuje cięcie.
+W Przygotowaniu otwórz Druk i cięcie i wybierz Wbudowany czujnik plotera. Aplikacja dopasuje znaczniki i przesunie grafikę razem z obrysami bez zmiany skali. W Cięciu wydrukuj arkusz i potwierdź załadowanie. Po edycji lub zmianie między czujnikiem a okręgami wydrukuj arkusz ponownie. Położenie znaczników i korekty XY ustawisz w opcjach Silhouette.
+
+Drukuj w skali 100% od lewego górnego rogu. Zostaw wszystkie znaki widoczne, a grafikę co najmniej 22 mm od nich do wewnątrz. Każdy etap zaczyna się od skanu. Błąd skanu blokuje cięcie. Gdy wyniki skanowania są sprzeczne, poczekaj na zatrzymanie plotera, połącz się ponownie i jeszcze raz zeskanuj arkusz.
 
 Przesuń materiał przesuwa załadowany arkusz z podniesionym narzędziem i ustawia nowy początek. Wymaga wolnej drogi i późniejszego potwierdzenia zatrzymania. Ładowanie i wysuwanie obsługuj na panelu plotera. Opcjonalny powrót do początku następuje po ostatnim etapie.
 
@@ -622,7 +690,7 @@ W Przygotowaniu wybierz Ostrze, aby ustawić ruch 2 mm na skrawku materiału dla
 
 Na dole widoku Przygotowanie dotknij ikony odtwarzania. Pełna kropka pokazuje narzędzie podczas pracy, a okrąg oznacza przejazd z podniesionym narzędziem. Możesz wstrzymać odtwarzanie, przeciągnąć suwak czasu lub dotknąć mnożnika tempa. Przeciągnij matę, aby ją przesunąć. Rozsuń lub zsuń dwa palce, aby zmienić powiększenie. Czas jest orientacyjny.
 
-Foil Studio zmienia kolejność niezależnych konturów, żeby skrócić przejazdy. Zachowuje kierunek, kompensację noża i liczbę przejść.
+Aby skrócić przejazdy, aplikacja może zmienić kolejność konturów, początek importowanej ścieżki i kierunek przejść na otwartej linii.
 
 W widoku Przygotowanie możesz odtworzyć każde zadanie osobno. Kropka pokazuje kolor pracującego pisaka. Dotknij numeru etapu, aby przejść do innego narzędzia. Ikona powtórzenia pokazuje bieżący przebieg po konturze.
 
@@ -634,7 +702,7 @@ W widoku Układ na arkuszu wybierz liczbę kopii lub wypełnij arkusz. Dostosuj 
 
 Sprawdź geometrię i obwiednię ruchów. Przegląd zadania zachowuje wszystkie kontrole gotowości i rejestracji.
 
-Mały celownik w Projektowaniu, podglądzie ruchu i Cięciu wskazuje punkt startu plotera dla wybranych osi. Przy domyślnych osiach Puma II znajduje się w prawym dolnym rogu maty.
+Celownik w Projektowaniu, podglądzie ruchu i Cięciu wskazuje narożnik odniesienia arkusza. W Puma II domyślnie jest to prawy dolny róg. W Smart 1–4 to lewy górny róg siatki. W ręcznym Print & Cut przed wydrukiem sprawdź znaczniki A–D i strzałkę wsuwania arkusza.
 
 Sprawdź zadanie w Cięciu, zmień narzędzia, gdy pojawi się polecenie, i uruchom zadanie przyciskiem startu.
 
@@ -662,7 +730,7 @@ Zapisz zadania w Przygotowaniu. W Cięciu wybierz zadanie, aby zobaczyć jego gr
 
 O aplikacji pokazuje bieżący plan Free, Basic lub Pro. Informacja aktualizuje się, gdy aplikacja otrzyma zmianę zakupu lub subskrypcji.
 
-W Połączeniu z ploterem wybierz producenta, model i połączenie, a następnie urządzenie i Połącz. Listy urządzeń odświeżają się automatycznie, gdy ploter jest rozłączony, a aplikacja widoczna; Odśwież urządzenia rozpoczyna nowe wyszukiwanie. Udziel dostępu do Bluetooth, gdy pojawi się prośba. Dla USB wybierz Połącz i zezwól na dostęp w Androidzie; łączenie będzie kontynuowane automatycznie. Ustawienia protokołu i opcje połączenia FilmCut są zgrupowane poniżej. Rozłącz ploter przed jego zmianą. Połączono oznacza nawiązanie łącza, a nie zakończenie ruchu. Automatyczne łączenie korzysta z ostatniego udanego połączenia wybranego plotera. USB wymaga dostępu w Androidzie i jednoznacznego rozpoznania urządzenia. Niektóre plotery USB bez numeru seryjnego wymagają ponownego połączenia po wypięciu kabla. Rozłącz wstrzymuje ponowne próby. Zadanie nigdy nie jest wznawiane automatycznie.
+W Połączeniu z ploterem wybierz producenta, model i połączenie, a następnie urządzenie i Połącz. Listy urządzeń odświeżają się automatycznie, gdy ploter jest rozłączony, a aplikacja widoczna; Odśwież urządzenia rozpoczyna nowe wyszukiwanie. Podczas wyszukiwania możesz zmienić rodzaj połączenia. Wybierz urządzenie z nowej listy. Udziel dostępu do Bluetooth, gdy pojawi się prośba. Dla USB wybierz Połącz i zezwól na dostęp w Androidzie; łączenie będzie kontynuowane automatycznie. Ustawienia protokołu i opcje połączenia FilmCut są zgrupowane poniżej. Rozłącz ploter przed jego zmianą. Połączono oznacza nawiązanie łącza, a nie zakończenie ruchu. Automatyczne łączenie korzysta z ostatniego udanego połączenia wybranego plotera. USB wymaga dostępu w Androidzie i jednoznacznego rozpoznania urządzenia. Niektóre plotery USB bez numeru seryjnego wymagają ponownego połączenia po wypięciu kabla. Rozłącz wstrzymuje ponowne próby. Zadanie nigdy nie jest wznawiane automatycznie.
 
 G-code zadania FilmCut dotyczy tylko FilmCut. Zapisany nagłówek i stopka pozostają dostępne po powrocie do FilmCut; inne plotery ich nie wysyłają.
 
@@ -705,6 +773,8 @@ Narysuj krzyżyk pisakiem w uchwycie tnącym. Bez przesuwania arkusza ani zmiany
 Wpisz przesunięcie zmierzone dla tego uchwytu. Zapis zastąpi poprzednią kalibrację lasera dla tego profilu plotera.
 
 Kalibracja jest zapisywana dla wybranego profilu. Przed kolejną próbą sprawdź zapisane wartości w Kalibracji plotera.
+
+Kalibruj kamerę USB przy każdym wyrównaniu w trybie „Ręczne Print & Cut”. Jeśli mocowanie się przesunie, zacznij od nowa.
 
 Natywne wyrównanie optyczne wyznacza transformację osi. Zapisana korekcja X/Y jest używana przy zwykłym cięciu i wyrównaniu ręcznym.
 
@@ -754,6 +824,8 @@ W bibliotece narzędzi wybierz średnicę kulki, tryb Tylko kontur lub Cała pow
 
 Zaznacz tekst, kształt, SVG lub clipart i wybierz narzędzie we właściwościach obiektu. Podgląd pokazuje przód. Wzór wklęsły tłocz z przodu, a wypukły od tyłu w osobnym zadaniu z automatycznym odbiciem. Tryb Cała powierzchnia dodaje linie wewnątrz zamkniętych konturów i omija otwory.
 
+Przypisz jedną końcówkę kulkową. W edycji zaznacz zamknięty obrys materiału i wybierz Szablon materiału. Wydrukuj go w skali 100% lub użyj pasującego przyrządu. Skieruj do końcówki front przy tłoczeniu wklęsłym, a rewers przy wypukłym. Rewers ma już odbicie lustrzane. Potwierdź stronę, ustaw A–D i sprawdź narzędzie. Po odwróceniu materiału powtórz bazowanie.
+
 Przygotuj skrawek 60 × 30 mm. Kropki oznaczają jedno, dwa lub trzy przejścia przy tym samym nacisku. Oceń przód i zapisz najlepszą liczbę przejść w bibliotece narzędzi.
 
 Obiekty zachowują przypisaną kopię ustawień narzędzia. Po edycji narzędzia w bibliotece wybierz jego zaktualizowany wpis we Właściwościach obiektu.
@@ -784,7 +856,9 @@ Ponowne generowanie może zastąpić ręczne zmiany. Przed zatwierdzeniem przecz
 
 Otwórz Szczegóły, aby poznać ustawienia. W kreatorze pudełek otwórz Składanie, aby zobaczyć instrukcję składania.
 
-Wybierz rodzinę i konstrukcję, wpisz wymiary i sprawdź grubość materiału. W podglądzie sprawdź płaski arkusz i rozmieszczenie obok istniejących obiektów. Otwórz ponownie zapisane pudełko, aby uaktywnić inny arkusz.
+Dotknij rysunku pudełka, aby wybrać wzór. Serce zapisuje ulubione, a filtry ułatwiają wybór według klejenia i rozmiaru arkusza. Sprawdź wymiary i grubość materiału. W podglądzie sprawdź płaski arkusz i rozmieszczenie obok istniejących obiektów. Otwórz ponownie zapisane pudełko, aby uaktywnić inny arkusz.
+
+W sekcji okna włącz wycięcie i dotknij kształtu. Sprawdź obrys i zostaw odstęp od zgięć i zamków.
 
 Cięcie pudełka zachowuje kolejność operacji. Następujące po sobie operacje z tym samym nożem i ustawieniami uruchamiasz jednym przyciskiem. Przy zmianie ustawień zadanie zatrzymuje się, aby można było sprawdzić kolejny etap z nożem w uchwycie.
 
@@ -816,6 +890,36 @@ Podnieś cztery nachylone ścianki i przyklej każdą zakładkę do wnętrza są
 
 Sklej boczny szew i poczekaj, aż wyschnie. Zagnij krótkie klapki dna do środka, a następnie klapkę ze szczeliną. Zagnij przeciwległą klapkę i przełóż języczek przez szczelinę. Przed zamknięciem góry sprawdź zaczepy od środka. Przetestuj dno z docelową zawartością.
 
+Zablokuj bok, złóż małe klapki i wsuń oba końce.
+
+Zablokuj bok. Złóż krótkie klapy, potem dno ze szczelinami i oba zaczepy. Wsuń wieczko.
+
+Zamknij bok i dno 1-2-3. Złącz uchwyty i przełóż zaczep przez obie szczeliny. Sprawdź przed przenoszeniem.
+
+Podnieś ścianki. Zegnij boki i klapę ze szczeliną do środka. Wsuń przeciwległy języczek.
+
+Podnieś trzy ściany. Zamknij trójkątne wieko i wsuń oba zaczepy. Długość oznacza zawias, szerokość odległość do czubka.
+
+Przewlecz wstążkę przez cztery otwory. Podnieś ścianki i zawiąż wstążkę nad czubkiem.
+
+Zablokuj bok. Złóż krótkie klapki, klapę ze szczeliną i zaczep. Falowany brzeg zostaw otwarty. Używaj zapakowanej zawartości.
+
+Zamknij bok i dno 1-2-3. Zegnij zawieszkę na zewnątrz, wyrównaj otwory i wsuń wieko. Sprawdź obciążenie.
+
+Zamknij bok i dno 1-2-3. Złącz brzegi dachu i przełóż zaczep przez obie szczeliny.
+
+Zagnij uszy do środka i zablokuj na nich osiem ścianek. Powtórz dla wieka i sprawdź pasowanie.
+
+Zamknij bok i dno 1-2-3. Zawiąż wstążkę w bocznych otworach. Złóż krótkie klapy i zapnij przód. Przed podniesieniem sprawdź mocowanie.
+
+Zamknij bok i dno 1-2-3. Złącz brzegi dachu i zapnij zaczep. Dekoracja papierowa. Trzymaj z dala od ognia i ciepła.
+
+Zamknij bok i dno 1-2-3. Zegnij krótkie klapy. Złącz płatki i zapnij środek.
+
+Zamknij bok i dno 1-2-3. Zegnij krótkie klapy. Złącz skrzydła i wsuń język w obie szczeliny.
+
+Zamknij bok i dno 1-2-3. Złóż krótkie klapy, unieś obie kokardy i przełóż środkowy zaczep przez obie szczeliny.
+
 <a id="chapter9"></a>
 
 ## 09    Podłączanie plotera
@@ -828,23 +932,37 @@ Powrót podnosi narzędzie i wraca do logicznego początku ustalonego dla bież�
 
 Przed uruchomieniem sprawdź kolejność narzędzi. Zamontuj i potwierdź pierwsze narzędzie. Po każdym etapie poczekaj na całkowite zatrzymanie i potwierdź zakończenie. Następne narzędzie pozostaje widoczne w Cięciu: wybierz Zmień narzędzie, zamontuj je i potwierdź przed uruchomieniem etapu. Wysłanie danych nie potwierdza zakończenia ruchu. Nie przesuwaj materiału przy zmianie narzędzi.
 
-Na Summa S One S1D60 wyłącz XON/XOFF, jeśli połączenie na to pozwala. Połącz się, a gdy ploter stoi, wybierz Odczytaj obszar materiału. Porównaj zgłoszone osie poleceń z załadowanym obszarem i ręcznie ustaw matę projektu.
+Połącz ploter Summa dwukierunkowo z wyłączonym XON/XOFF. Na postoju z podniesionym narzędziem odczytaj obszar materiału raz na połączenie. W podglądzie ruchu dotknij linijki. Aby zastosować szerokość roboczą, w Przygotowaniu otwórz Matę do cięcia. W aplikacji X oznacza szerokość maty, a Y kierunek posuwu. Długość arkusza sprawdź osobno. W Diagnostyce znajdziesz oryginalne osie plotera. Po zmianie materiału połącz się ponownie. Jeśli w Sterowaniu maszyną widzisz „Odczytaj ustawienia”, użyj tej opcji przed zmianą narzędzia, prędkości lub nacisku. Zmiany dotyczą aktywnej konfiguracji plotera. Potwierdź wymianę narzędzia na ploterze, potem kontynuuj w aplikacji i sprawdź nowy nacisk.
+
+Jeśli profil Summa obsługuje prędkość lub nacisk, włącz te opcje w bibliotece narzędzi. W pozostałych modelach użyj panelu plotera. Aby zmienić je dla obiektu, w jego właściwościach wyłącz „Użyj ustawień narzędzia”. Prędkość przejazdu i cięcia ustawiasz co 10 mm/s, a nacisk w gramach. Sprawdź każdy etap przed startem. Przy wyłączonej opcji ploter może zachować poprzednią wartość. Panel może nadal pokazywać nastawy zapisane w ploterze.
+
+Dla Summa OPOS sprawdź marginesy swojego modelu. Po lewej, prawej i z przodu zostaw co najmniej 10 mm (zalecane 20 mm), a z tyłu 40 mm. Te odstępy od krawędzi dotyczą tylko OPOS.
+
+Wybierz dokładny model Summa i HPGL. Dla D60/U i D120/U wybierz odpowiednio D60 i D120. Ustaw tryb Standard na ploterze. Wybierz Interfejs USB plotera i Summa · USB Standard.
+
+USB Standard obsługuje porty plotera 1–4. Po każdym połączeniu wybierz „Sprawdź model” w Sterowaniu maszyną. Sprawdź narzędzie i nastawy na panelu. USB przetestowano na D60/U. Pozostałe modele wymagają zgodnego interfejsu i odpowiedzi z właściwym modelem. Printer Uni tylko wysyła dane. Powrót do początku podnosi narzędzie i wraca do zera roboczego. Sprawdź wcześniej drogę.
+
+W sekcji okna włącz wycięcie i dotknij kształtu. Sprawdź obrys i zostaw odstęp od zgięć i zamków.
 
 Cięcie pudełka zachowuje kolejność operacji. Następujące po sobie operacje z tym samym nożem i ustawieniami uruchamiasz jednym przyciskiem. Przy zmianie ustawień zadanie zatrzymuje się, aby można było sprawdzić kolejny etap z nożem w uchwycie.
 
-Modele VEVOR KH, KI, SK, KW, X, Y i B mają po jednym profilu DMPL na model. Modele Smart zachowują własny protokół. Bezpośrednie USB domyślnie używa interfejsu drukarki USB z wyłączonym XON/XOFF; zezwól na dostęp w Androidzie. Wszystkie te profile DMPL korzystają ze wspólnej obsługi połączenia i ruchu. Jeśli starszy profil HPGL nie jest już dostępny, wybierz model ponownie. Sprawdź osie i ponownie przygotuj zadanie. Ustaw rzeczywisty obszar założonego materiału; nieokreślona szerokość nie jest zweryfikowanym limitem. Sterowanie ploterem HPGL/DMPL jest dostępne w planie Free. Uruchomienie zadania wymaga planu Basic.
+Modele VEVOR KH, KI, SK, KW, X, Y i B mają po jednym profilu DMPL na model. Modele Smart zachowują własny protokół. Bezpośrednie USB domyślnie używa interfejsu drukarki USB z wyłączonym XON/XOFF; zezwól na dostęp w Androidzie. Sprawdź początek dla wybranego modelu DMPL. Jeśli starszy profil HPGL nie jest już dostępny, wybierz model ponownie. Sprawdź osie i ponownie przygotuj zadanie. Ustaw rzeczywisty obszar założonego materiału; nieokreślona szerokość nie jest zweryfikowanym limitem. Sterowanie ploterem HPGL/DMPL jest dostępne w planie Free. Uruchomienie zadania wymaga planu Basic.
+
+W modelach KH-1350A i KI-1350 ustaw ORIGIN na ploterze dla załadowanego arkusza. Przed ruchem potwierdź ustawienie w aplikacji. Wybierz „Ten sam arkusz” tylko wtedy, gdy arkusz i zero pozostały na miejscu. Po ponownym załadowaniu lub zmianie zera wybierz „Nowy arkusz lub zmiana ORIGIN” i ponownie sprawdź ustawienie. Aplikacja nie wykrywa ręcznej wymiany arkusza. Nie przesuwaj go między etapami.
 
 Narysuj prostokąt pisakiem, zmierz X i Y między środkami linii, a następnie wpisz oba pomiary. Ustaw skalowanie kontrolera na 100%. Użyj poprzedniej korekcji tylko wtedy, gdy zastosowano ją w tej próbie. Nowa korekcja = korekcja testu × wymiar zadany / zmierzony.
 
 Narysuj krzyżyk pisakiem w uchwycie tnącym. Bez przesuwania arkusza ani zmiany początku układu podnieś pisak i przesuń wskaźnik laserowy na środek krzyżyka. Po ruchu potwierdź bezruch. Zapisane przesunięcie wskaźnika jest używane wyłącznie przy ręcznym wyrównaniu laserem; zwykłe cięcia nie są przesuwane.
 
-W Połączeniu z ploterem wybierz producenta, model i połączenie, a następnie urządzenie i Połącz. Listy urządzeń odświeżają się automatycznie, gdy ploter jest rozłączony, a aplikacja widoczna; Odśwież urządzenia rozpoczyna nowe wyszukiwanie. Udziel dostępu do Bluetooth, gdy pojawi się prośba. Dla USB wybierz Połącz i zezwól na dostęp w Androidzie; łączenie będzie kontynuowane automatycznie. Ustawienia protokołu i opcje połączenia FilmCut są zgrupowane poniżej. Rozłącz ploter przed jego zmianą. Połączono oznacza nawiązanie łącza, a nie zakończenie ruchu. Automatyczne łączenie korzysta z ostatniego udanego połączenia wybranego plotera. USB wymaga dostępu w Androidzie i jednoznacznego rozpoznania urządzenia. Niektóre plotery USB bez numeru seryjnego wymagają ponownego połączenia po wypięciu kabla. Rozłącz wstrzymuje ponowne próby. Zadanie nigdy nie jest wznawiane automatycznie.
+W Połączeniu z ploterem wybierz producenta, model i połączenie, a następnie urządzenie i Połącz. Listy urządzeń odświeżają się automatycznie, gdy ploter jest rozłączony, a aplikacja widoczna; Odśwież urządzenia rozpoczyna nowe wyszukiwanie. Podczas wyszukiwania możesz zmienić rodzaj połączenia. Wybierz urządzenie z nowej listy. Udziel dostępu do Bluetooth, gdy pojawi się prośba. Dla USB wybierz Połącz i zezwól na dostęp w Androidzie; łączenie będzie kontynuowane automatycznie. Ustawienia protokołu i opcje połączenia FilmCut są zgrupowane poniżej. Rozłącz ploter przed jego zmianą. Połączono oznacza nawiązanie łącza, a nie zakończenie ruchu. Automatyczne łączenie korzysta z ostatniego udanego połączenia wybranego plotera. USB wymaga dostępu w Androidzie i jednoznacznego rozpoznania urządzenia. Niektóre plotery USB bez numeru seryjnego wymagają ponownego połączenia po wypięciu kabla. Rozłącz wstrzymuje ponowne próby. Zadanie nigdy nie jest wznawiane automatycznie.
 
 Połącz Puma II raz i włącz automatyczne łączenie. Po ponownym wpięciu kabla zezwól na dostęp do USB, jeśli Android o to poprosi. Aplikacja połączy się po udzieleniu zgody.
 
-Interfejs drukarki USB obsługuje jednokierunkowe i dwukierunkowe połączenia surowe. Połączenie jednokierunkowe wyłącza XON/XOFF i odpytywanie bufora. Jeśli urządzenie udostępnia kilka interfejsów, wybierz ten opisany w dokumentacji plotera. Dopasuj język poleceń; wykrycie USB nie rozpoznaje HPGL ani DMPL. IEEE 1284.4 jest niedostępne; interfejsy USB producenta są ograniczone do jawnie obsługiwanych urządzeń GCC. Dla adapterów szeregowych użyj USB–serial.
+Interfejs drukarki USB obsługuje jednokierunkowe i dwukierunkowe połączenia surowe. Połączenie jednokierunkowe wyłącza XON/XOFF i odpytywanie bufora. Jeśli urządzenie udostępnia kilka interfejsów, wybierz ten opisany w dokumentacji plotera. Dopasuj język poleceń; wykrycie USB nie rozpoznaje HPGL ani DMPL. IEEE 1284.4 jest niedostępne. Interfejs USB plotera obsługuje też wybrane urządzenia GCC oraz zgodne plotery Summa w trybie Standard. Dla adapterów szeregowych użyj USB–serial.
 
 Po połączeniu przez interfejs drukarki USB otwórz Informacje o urządzeniu USB, aby odczytać zgłoszony produkt, producenta, model i języki poleceń. Opcjonalne zapytanie IEEE 1284 Device ID może być niedostępne; połączenie nadal działa. Te dane nie identyfikują jednoznacznie egzemplarza ani nie potwierdzają języka plotera. Samodzielnie wybierz model i język.
+
+Gdy urządzenie zgłosi inny model, aplikacja przestanie się z nim łączyć automatycznie. Sprawdź ploter i profil, a potem połącz ręcznie.
 
 Dla CE LITE-50 wybierz profil Graphtec i połączenie USB. Zachowaj osie profilu: X do przodu, Y w prawo. Dopasuj matę projektu do obszaru roboczego załadowanego materiału.
 
@@ -890,7 +1008,7 @@ Na ploterze ustaw priorytet warunków na PROGRAM. Aplikacja wyśle te wartości 
 
 Na SK-720L wybierz Powrót do początku na początku każdej sesji Sterowania maszyną, aby włączyć strzałki i przyciski narzędzia.
 
-Profile Skycut, USCutter i Teneth obsługują podstawowe cięcie i rysowanie. Aktywne narzędzie, nacisk i prędkość ustaw na ploterze. Wyrównywanie kamerą i automatyczna zmiana narzędzi wymagają dodatkowej obsługi konkretnego modelu.
+Profile Skycut, USCutter i Teneth obsługują podstawowe cięcie i rysowanie. Aktywne narzędzie, nacisk i prędkość ustaw na ploterze. Wyrównywanie wbudowaną kamerą i automatyczna zmiana narzędzi wymagają dodatkowej obsługi konkretnego modelu.
 
 Jeśli pierwsze sprawdzenie bufora przed wysłaniem zadania się nie powiedzie, sprawdź panel plotera i połącz się ponownie. Po przerwaniu transmisji zatrzymaj ploter na jego panelu i potwierdź jego bezruch przed przygotowaniem nowego zadania.
 
@@ -900,15 +1018,29 @@ W Cut dla Generic procent oznacza wysłane dane, a nie wykonany ruch. Po wysłan
 
 Wybierz dokładnego producenta i model lub Generic z HPGL albo DMPL, jeśli nie ma gotowego profilu. Profile modeli określają język, skalę i dostępne połączenia; nie rozpoznają podłączonego urządzenia. Graphtec obejmuje Craft Robo z własnym sposobem łączenia. VEVOR Smart używa własnego protokołu; profile KH, KI i SK korzystają z języka wskazanego dla danego modelu. Dopasuj ustawienia panelu podane w Ustawieniach protokołu. Ustaw obszar załadowanego materiału, narzędzie, siłę i prędkość na ploterze. Dostępność USB zależy od wybranego modelu. Wybierz jedno z jego dostępnych połączeń.
 
-W profilach konkretnych modeli HPGL/DMPL sprawdź Osie współrzędnych przed ruchem plotera. To dodatnie kierunki poleceń widziane od przodu: do przodu oznacza od użytkownika wzdłuż osi podawania. Profile używają udokumentowanych osi, jeśli są dostępne; w pozostałych przypadkach wybierz je jawnie. Dopasuj początek na urządzeniu i wyłącz obrót, odbicie lustrzane oraz skalowanie. Przed zadaniem sprawdź mały ruch z podniesionym narzędziem. Port szeregowy wymaga obsługiwanego adaptera USB–szeregowego; pozostałe opcje używają przezroczystego adaptera SPP lub mostu surowego TCP.
+Dla ogólnych profili HPGL i DMPL wybierz osie współrzędnych przed połączeniem. Kierunek do przodu prowadzi od Ciebie wzdłuż osi podawania. Sprawdź osie także w profilach modeli. W KH-1350A i KI-1350 zatwierdź ORIGIN na panelu. Wyłącz obrót, odbicie i skalowanie. Sprawdź krótki ruch z podniesionym narzędziem.
 
 Dla HPGL/DMPL włącz XON/XOFF lub ESC.B tylko wtedy, gdy obsługuje je urządzenie i połączenie, i dostosuj prędkość transmisji do bufora. Sterowanie maszyną używa wspólnych przycisków przesuwania oraz podnoszenia i opuszczania narzędzia. Zatrzymanie wysyłania zamyka łącze; ruch z bufora zatrzymaj na panelu plotera. Potwierdź zatrzymanie po zadaniu lub przy zamykaniu sterowania ręcznego. Każdy etap narzędzia uruchamia się osobno; przerwane zadania nigdy nie wznawiają się automatycznie.
+
+### Generic grblHAL
+
+Wypróbuj przykład — Test pisaka
+
+Wybierz Plotery DIY → Generic grblHAL i wskaż maszynę. Połącz przez TCP lub USB–serial z szybkością 115200 bodów. W Diagnostyce sprawdź zakres ruchu.
+
+Dla każdego zadania ustaw długość materiału na macie projektu.
+
+Bazuj wymagane osie i załaduj arkusz. Sprawdź zero XY i skalibruj narzędzie dla tego materiału i podkładu. Zacznij od próby pisakiem.
+
+Przed startem sprawdź współrzędne maszyny. Po alarmie lub utracie połączenia sprawdź narzędzie i bazowanie przed przygotowaniem kolejnego zadania.
 
 ### Plotery GCC
 
 Wypróbuj przykład — GCC — przykład z dwoma narzędziami
 
 Wybierz dokładny model GCC i sprawdź osie krótkim ruchem z podniesionym narzędziem. W profilach Puma II oś X jest domyślnie skierowana do przodu, a oś Y w lewo. W Puma II-60 przez USB rozwiń Matę do cięcia w Przygotowaniu, wybierz Odczytaj obszar materiału, a potem Ustaw jako matę, by zastosować podany rozmiar. Sterowanie maszyną obsługuje powtarzane ruchy, podnoszenie i opuszczanie narzędzia oraz Powrót do początku. Powrót prowadzi do przygotowanego początku; nie szuka krańcówki ani nie uruchamia elektroniki ponownie. Po ruchu głowicy z panelu plotera połącz się ponownie.
+
+Na i-Craft i i-Craft 2.0 wyrównaj arkusz do lewego górnego rogu siatki. Do czasu wyboru osi punkt A jest domyślnie na dole po prawej. Sprawdź Origin Point na ploterze. Jeśli A zmieni położenie, wydrukuj arkusz ponownie.
 
 Przed użyciem RS-232C w Pumie II odłącz kabel USB od plotera. Aktywne połączenie USB wyłącza port szeregowy.
 
@@ -920,13 +1052,13 @@ Na RX II-61 (Creasing) włącz ustawienia aplikacji w rekordzie każdego narzęd
 
 Odczytaj obszar materiału to opcjonalne zapytanie podczas bezczynności, dostępne raz na połączenie. Zwraca zakres osi poleceń X i Y, nie pozycję głowicy. Porównaj go z wybranymi osiami i załadowaną matą; zapytanie nigdy nie zmienia projektu. Jeśli ploter nie odpowiada, wpisz ręcznie użyteczny rozmiar maty.
 
-GCC korzysta z ręcznego Print & Cut z pustym uchwytem lub skalibrowanym wskaźnikiem laserowym. Automatyczne znaczniki AAS, skanowanie segmentów, automatyczne przełączanie dwóch uchwytów, odcinanie materiału i reset sprzętowy są niedostępne. i-Craft i Nautilus mają odrębny format poleceń. Profile wymagają jeszcze fizycznego sprawdzenia z podniesionym narzędziem na Twoim ploterze. Zakończona transmisja nie potwierdza zatrzymania ruchu.
+GCC korzysta z ręcznego Print & Cut z pustym uchwytem, skalibrowanym wskaźnikiem laserowym lub zgodną zewnętrzną kamerą USB. Automatyczne znaczniki AAS, skanowanie segmentów, automatyczne przełączanie dwóch uchwytów, odcinanie materiału i reset sprzętowy są niedostępne. i-Craft i Nautilus mają odrębny format poleceń. Profile wymagają jeszcze fizycznego sprawdzenia z podniesionym narzędziem na Twoim ploterze. Zakończona transmisja nie potwierdza zatrzymania ruchu.
 
 ### Roland CAMM-1
 
 Wypróbuj przykład — Prostokąt pisakiem CAMM-1
 
-Wybierz Roland i model podany na ploterze. W urządzeniach CM, CX i PNC wybierz tryb 2 CAMM-GL III, jeśli jest dostępny. Przed ruchem narzędzia dopasuj kierunki osi i początek układu.
+Wybierz model Rolanda i tryb 2 CAMM-GL III, jeśli jest dostępny. Po załadunku bez obrotu PNC-1100 i PNC-1800 pokazują A na dole po lewej. Po Feed Page sprawdź zero.
 
 Aby połączyć ploter PNC przez port szeregowy, wybierz adapter USB–szeregowy. Ustaw prędkość transmisji, liczbę bitów danych, parzystość i liczbę bitów stopu zgodnie z ustawieniami plotera.
 
@@ -968,7 +1100,27 @@ Dla własnej konstrukcji wybierz Plotery DIY → Generic FluidNC. Dopasuj matę 
 
 Wypróbuj przykład — Pierwsze zadanie Silhouette / Craft Robo
 
-W Połączeniu z ploterem wybierz producenta, model i połączenie, a następnie urządzenie i Połącz. Listy urządzeń odświeżają się automatycznie, gdy ploter jest rozłączony, a aplikacja widoczna; Odśwież urządzenia rozpoczyna nowe wyszukiwanie. Udziel dostępu do Bluetooth, gdy pojawi się prośba. Dla USB wybierz Połącz i zezwól na dostęp w Androidzie; łączenie będzie kontynuowane automatycznie. Ustawienia protokołu i opcje połączenia FilmCut są zgrupowane poniżej. Rozłącz ploter przed jego zmianą. Połączono oznacza nawiązanie łącza, a nie zakończenie ruchu. Automatyczne łączenie korzysta z ostatniego udanego połączenia wybranego plotera. USB wymaga dostępu w Androidzie i jednoznacznego rozpoznania urządzenia. Niektóre plotery USB bez numeru seryjnego wymagają ponownego połączenia po wypięciu kabla. Rozłącz wstrzymuje ponowne próby. Zadanie nigdy nie jest wznawiane automatycznie.
+Otwórz Druk i cięcie w Przygotowaniu lub przy gotowym arkuszu w Cięciu. Wybierz metodę wyrównania przed drukiem. Foil Studio zapamięta ją dla każdego profilu plotera.
+
+W Portrait i Cameo podnieś narzędzie. W sekcji „Ustawienia prób ręcznych” wybierz Ustaw prędkość dla wybranego uchwytu. Opuszczenie narzędzia wysyła nacisk. Zadania używają własnych nastaw. Powrót do początku przesuwa narzędzie do bieżącego punktu (0, 0).
+
+W Połączeniu z ploterem wybierz producenta, model i połączenie, a następnie urządzenie i Połącz. Listy urządzeń odświeżają się automatycznie, gdy ploter jest rozłączony, a aplikacja widoczna; Odśwież urządzenia rozpoczyna nowe wyszukiwanie. Podczas wyszukiwania możesz zmienić rodzaj połączenia. Wybierz urządzenie z nowej listy. Udziel dostępu do Bluetooth, gdy pojawi się prośba. Dla USB wybierz Połącz i zezwól na dostęp w Androidzie; łączenie będzie kontynuowane automatycznie. Ustawienia protokołu i opcje połączenia FilmCut są zgrupowane poniżej. Rozłącz ploter przed jego zmianą. Połączono oznacza nawiązanie łącza, a nie zakończenie ruchu. Automatyczne łączenie korzysta z ostatniego udanego połączenia wybranego plotera. USB wymaga dostępu w Androidzie i jednoznacznego rozpoznania urządzenia. Niektóre plotery USB bez numeru seryjnego wymagają ponownego połączenia po wypięciu kabla. Rozłącz wstrzymuje ponowne próby. Zadanie nigdy nie jest wznawiane automatycznie.
+
+W modelach Portrait i Cameo zero jest u góry po lewej. Wsuń najpierw górną krawędź. W starszych projektach sprawdź obrót i odbicie.
+
+Ręczne Print & Cut zacznij w punkcie A u góry po lewej. Czujnik odczytuje 4 znaki w Cameo 5 Alpha, Alpha Plus i Pro MK-II oraz 3 w pozostałych Cameo i Portrait. Po zmianie modelu ponów wydruk.
+
+Gdy Portrait 2 stoi z uniesionym narzędziem, w Sterowaniu maszyną wybierz Odczytaj dane, aby sprawdzić model, wersję oprogramowania i stan.
+
+W Portrait 2 V1.10 przez Bluetooth opcja Odczytaj dane pokazuje też prędkość, offset noża i zakres sterownika. Zmierz matę osobno.
+
+Sterownik Portrait 2 może zgłosić gotowość nawet bez papieru. Przed ruchem narzędzia sprawdź, czy arkusz jest załadowany.
+
+W innych modelach Portrait i Cameo wybierz Odczytaj stan. Po ostrzeżeniu o zajętości lub braku arkusza sprawdź ploter i ponów odczyt.
+
+Cała mata projektu musi mieścić się w obszarze roboczym plotera, nawet przy małym rysunku. W Portrait 2 maksymalna szerokość wynosi 203,2 mm. Jeśli mata jest za duża, na karcie Przygotowanie wybierz Zmień rozmiar maty i ponownie sprawdź zadanie.
+
+Wybierz rozmiar załadowanej maty. Portrait 4 używa maty 8,5 × 12 cali, Cameo Plus 15 × 15 cali, a Pro 24 × 24 cale. Szerokość robocza może być mniejsza. Po zmianie maty potwierdź arkusz ponownie.
 
 Sterowanie maszyną używa tych samych strzałek dla wszystkich ploterów. Wybierz odległość przesunięcia: 0,1, 1, 5, 10, 50 lub 100 mm albo zapisaną wartość. Opcje odległości pozostają w jednym wierszu. Potwierdź pierwszą czynność ręczną, potem przesuwaj lub podnoś i opuszczaj narzędzie bez powtarzania tego potwierdzenia. Bazowanie FilmCut i zmiana początku pracy zawsze wymagają osobnego potwierdzenia. FilmCut używa nacisku PWM, VEVOR Smart gramów, Silhouette własnej skali siły, a plotery HPGL/DMPL ustawień panelu. W VEVOR Smart 1–4 początkowy nacisk w sterowaniu ręcznym wynosi 250 g i można go zmieniać w zakresie 250–500 g. W VEVOR Smart funkcja Narzędzie w górę zleca ruch karetki o 0,025 mm w lewo i o tyle samo w prawo. Zapewnij wolne miejsce po obu stronach karetki. W modelach VEVOR poza Smart przyciski narzędzia zlecają mały ruch karetki i powrót. Po opuszczeniu narzędzie może wrócić do góry podczas postoju; kolejne przesunięcia używają wybranego stanu narzędzia. Po ruchu z panelu tego plotera połącz go ponownie przed użyciem sterowania w aplikacji. Kolejne przesunięcia zachowują stan narzędzia. FilmCut i Silhouette czekają na gotowość kontrolera; VEVOR Smart i HPGL/DMPL wymagają potwierdzenia zatrzymania przy zamykaniu sterowania ręcznego. Po zatrzymaniu lub błędzie sprawdź ploter przed kontynuacją. Zatrzymanie wysyłania nie zatrzymuje ruchów HPGL/DMPL zapisanych w buforze. Załaduj materiał przy użyciu panelu plotera.
 
@@ -976,35 +1128,49 @@ Kroki ręczne i dojazdy do znaczników mogą wykraczać poza matę projektu. Prz
 
 Cięcie pokazuje duży podgląd. Narzędzia i przejścia edytujesz we Właściwościach obiektu. Ustawienia zaawansowane zawierają matę, rejestrację optyczną, powrót do początku i kończenie po gotowości urządzenia.
 
-Dla Bluetooth LE włącz Bluetooth w Androidzie i wybierz Bluetooth LE w polu Połączenie. Lista odświeża się automatycznie i zachowuje wybór do zmiany modelu lub połączenia. Odśwież urządzenia pozwala nadać dostęp lub ponowić wyszukiwanie. USB wyszukuje tylko urządzenia USB. Przy początkowym błędzie BLE 133 aplikacja podejmuje do trzech prób połączenia. Późniejsze błędy nigdy nie powodują powtarzania poleceń ani wznawiania zadania.
+W polu Połączenie wybierz USB. Jeśli ploter zniknie, podłącz kabel ponownie i wybierz Odśwież urządzenia.
+
+Poczekaj na listę USB. W razie potrzeby wskaż ploter i wybierz Połącz. Zezwól na dostęp, jeśli Android o to poprosi.
+
+Dla Bluetooth LE włącz Bluetooth w Androidzie. Wybierz Bluetooth LE i Odśwież urządzenia, aby nadać dostęp lub ponowić wyszukiwanie.
+
+Lista zachowuje wybór Bluetooth LE między wyszukiwaniami. Możesz wybrać Połącz w trakcie automatycznego wyszukiwania. Przy początkowym błędzie BLE 133 aplikacja podejmuje do trzech prób połączenia.
+
+Gdy urządzenie zgłosi inny model, aplikacja przestanie się z nim łączyć automatycznie. Sprawdź ploter i profil, a potem połącz ręcznie.
 
 Ustawienia znaczników są zapisywane w projekcie. Po ponownym otwarciu Cięcia wydrukuj i potwierdź aktualny arkusz; dopasowanie i potwierdzenie załadowania nigdy nie są przywracane automatycznie.
 
 Optyczne Print & Cut pomija ruch ustawiający ostrze i odbicie lustrzane samego cięcia, aby ścieżki pasowały do wydruku. Zwykłe zadania zachowują swoje ustawienia.
 
-W Cięciu otwórz Ustawienia zaawansowane, a następnie Opcje Silhouette i włącz Optyczne Print & Cut. Ustaw znaczniki, wydrukuj arkusz w rzeczywistym rozmiarze i potwierdź załadowanie. Zmiana projektu lub znaczników wymaga nowego wydruku. Korekty XY działają tylko w aplikacji, w układzie wydrukowanego arkusza.
+Dla pisaka wybierz Rozpocznij rysowanie, dla noża Rozpocznij cięcie. Sprawdź każdą zmianę narzędzia. Przy samym pisaku opcja Ostrze jest ukryta.
 
-Drukuj aktualny arkusz w skali 100%, od lewego górnego rogu papieru. Marginesy drukarki nie mogą zasłaniać znaczników. Zachowaj 22 mm odstępu grafiki od znaczników do wewnątrz. Przed każdym etapem odbywa się nowy skan trzech znaczników; błąd skanu blokuje cięcie.
+W Przygotowaniu otwórz Druk i cięcie i wybierz Wbudowany czujnik plotera. Aplikacja dopasuje znaczniki i przesunie grafikę razem z obrysami bez zmiany skali. W Cięciu wydrukuj arkusz i potwierdź załadowanie. Po edycji lub zmianie między czujnikiem a okręgami wydrukuj arkusz ponownie. Położenie znaczników i korekty XY ustawisz w opcjach Silhouette.
+
+Drukuj w skali 100% od lewego górnego rogu. Zostaw wszystkie znaki widoczne, a grafikę co najmniej 22 mm od nich do wewnątrz. Każdy etap zaczyna się od skanu. Błąd skanu blokuje cięcie. Gdy wyniki skanowania są sprzeczne, poczekaj na zatrzymanie plotera, połącz się ponownie i jeszcze raz zeskanuj arkusz.
 
 Przesuń materiał przesuwa załadowany arkusz z podniesionym narzędziem i ustawia nowy początek. Wymaga wolnej drogi i późniejszego potwierdzenia zatrzymania. Ładowanie i wysuwanie obsługuj na panelu plotera. Opcjonalny powrót do początku następuje po ostatnim etapie.
 
 Domyślnie sprawdź zatrzymanie i wybierz Gotowe po transmisji. Zakończ po zgłoszeniu gotowości urządzenia może automatycznie zakończyć etap po ostatniej odpowiedzi gotowości; nie mierzy niezależnie ruchu silników. Błąd lub Stop zawsze wymaga obserwacji.
 
+Wybierz nacisk 1–33, a w Cameo 5 Alpha i Alpha Plus 1–40. Wartości zapisane w gramach wpisz ponownie. Prędkość Portrait 2 to 1–10. Wykonaj próbę na skrawku.
+
 Silhouette zmienia siłę i prędkość między obiektami w tym samym etapie narzędzia. Przejścia automatycznie powtarzają każdy obrys. Zmiany narzędzia, uchwytu, głębokości i kolejności procesu mogą wymagać osobnych etapów.
 
-Obiekty używają ustawień przypisanego narzędzia w zakresie obsługiwanym przez wybrany model. Wyłącz Użyj ustawień narzędzia we właściwościach obiektu, aby je zmienić. Inne modele zachowują swoje wartości. Profile HPGL/DMPL używają nacisku i prędkości z panelu plotera; właściwości obiektu nie pokazują tych wartości ani przełącznika. Przypisane ustawienia narzędzia sprawdzisz lub zmienisz we Właściwościach obiektu.
+Obiekty dziedziczą ustawienia przypisanego narzędzia. We właściwościach obiektu wyłącz „Użyj ustawień narzędzia”, aby podać własne wartości dla wybranego plotera. Każdy model zachowuje swoje wartości. Pozostałe opcje ustaw na panelu plotera.
 
 Obiekty zachowują przypisaną kopię ustawień narzędzia. Po edycji narzędzia w bibliotece wybierz jego zaktualizowany wpis we Właściwościach obiektu.
 
-AutoBlade jest dostępny dla etapów z nożem na Cameo 3, 4, 5 oraz Portrait 2 i 3, tylko w uchwycie 1. Włącz go w ustawieniach narzędzia lub obiektu i wybierz głębokość 0–10. Ta skala nie oznacza milimetrów.
+Do cięcia na Portrait 2–4 i Cameo od wersji 3, w tym Plus i Pro, zamontuj zgodny AutoBlade w uchwycie 1. Włącz go w ustawieniach narzędzia lub obiektu. Wybierz głębokość 0–10 na skali noża.
 
-Cameo 4, Cameo 5 i Portrait 3 muszą zgłosić AutoBlade przed regulacją. Pusty uchwyt, nieznane lub inne narzędzie blokuje zadanie. Na Cameo 3 i Portrait 2 potwierdź zamontowanie AutoBlade przed startem.
+W Portrait 2 i Cameo 3 potwierdź montaż AutoBlade przed startem. W nowszych modelach ploter musi go wykryć. Pusty uchwyt, inne lub nieznane narzędzie blokuje regulację.
 
 Po regulacji ostrza aplikacja sprawdza gotowość przed wysłaniem ścieżek cięcia. Stop może przerwać oczekiwanie. Po utracie połączenia regulacja nigdy nie jest automatycznie powtarzana.
 
+Do grawerowania wyłącz AutoBlade i wbudowany czujnik.
+
 Silhouette / Craft Robo obsługuje pisaki, noże ręczne i AutoBlade w wybranych modelach. Cameo i Portrait oferują optyczne Print & Cut.
 
-W Połączeniu wybierz dokładny model. Wszystkie wymienione modele obsługują USB; Cameo 3–5 i Portrait 2–3 oferują też Bluetooth LE. Podawaj i wysuwaj materiał przyciskami plotera.
+W widoku Połączenie wybierz dokładny model. Wszystkie mają USB. Portrait 2–4 oraz Cameo od wersji 3, w tym Plus i Pro, mają też Bluetooth LE. Do załadunku i wyładunku użyj panelu plotera.
 
 Aplikacja odpytuje stan gotowy/zajęty/brak materiału między małymi paczkami. Po ostatniej odpowiedzi gotowości sprawdź rezultat i wybierz Gotowe. Przerwane zadanie nie jest automatycznie wznawiane ani powtarzane. Stop żąda resetu; zawsze sprawdź fizyczne zatrzymanie.
 
@@ -1017,6 +1183,8 @@ Wypróbuj przykład — Pierwsze zadanie AutoBlade
 ### Pierwsze zadanie VEVOR Smart
 
 Wypróbuj przykład — Pierwsze zadanie VEVOR Smart
+
+W Smart 1–4 wyrównaj arkusz do lewego górnego rogu siatki maty. Celownik i punkt A odnoszą się do tego rogu. Polecenia plotera zachowują własne zero. Jeśli A zmieni położenie, wydrukuj arkusz ponownie.
 
 Smart4 może korzystać z Bluetooth SPP lub USB przez OTG. USB to osobne połączenie z surowym PLT: przyznaj dostęp w Androidzie, potwierdź załadowanie maty i uruchom zadanie. Zapisane bajty nie potwierdzają końca ruchu. Poczekaj na zatrzymanie plotera przed potwierdzeniem zakończenia. USB obsługuje tylko rozpoznany interfejs Smart4; Smart1–3 korzystają z Bluetooth.
 
@@ -1080,7 +1248,7 @@ PDF, EPS, zgodne pliki AI i CDR oferują edytowalne ścieżki, gdy można zachow
 
 DXF zachowuje warstwy źródłowe i kolory, korzystając ze stałej palety podglądu. Style wydruku CAD i nieobsługiwane obiekty nie są odtwarzane.
 
-Jeśli plik DXF nie zawiera jednostek, wybierz jednostki źródłowe. Łączenie stykających się ścieżek DXF scala zgodne odcinki splajnów i lekkich polilinii o identycznych końcach.
+Jeśli plik DXF nie zawiera jednostek, wybierz jednostki źródłowe. Zgodne linie, splajny i lekkie polilinie łączą się na jednoznacznych końcach oddalonych do 0,01 mm. Wyłącz łączenie, aby zachować małe przerwy.
 
 Starsze pliki DXF mogą określać kodowanie tekstu Windows-1252. Ułamki MTEXT z poziomą kreską są importowane jako edytowalne kontury.
 
@@ -1152,6 +1320,14 @@ Aby powtórzyć test, otwórz dołączony przykład na wolnej macie i postępuj 
 
 Zaznacz słońce i wybierz Ustaw kontur. Porównaj czerwoną linię cięcia z obrazem do druku, a następnie umieść dwie kopie na arkuszu.
 
+### Print & Engrave
+
+Zawieszka z otworem i kreskowanym trójkątem. Zaznacz zewnętrzny obrys, aby wybrać pisak lub drukarkę.
+
+### Test pisaka
+
+Narysuj prostokąt 10 × 8 mm, trójkąt 8 mm i okrąg na macie 100 × 100 mm.
+
 ### Polne kwiaty
 
 Zaznacz bukiet i wybierz Zrób naklejkę, aby dodać linię cięcia wokół kwiatów.
@@ -1170,7 +1346,7 @@ Połącz dwie linie. Dodaj linię przy wolnym końcu i zaokrąglij kolejny naro�
 
 ### Prostokąt pisakiem CAMM-1
 
-Narysuj prostokąt 20 × 10 mm na arkuszu 120 × 120 mm, aby sprawdzić skalę i kierunek osi.
+Wyłącz obrót. Sprawdź format i punkt zerowy, zwłaszcza w PNC-1000. Narysuj prostokąt 20 × 10 mm na arkuszu 120 × 120 mm, aby sprawdzić skalę i kierunki osi.
 
 ### Kontur pisakiem midTbot
 
@@ -1182,7 +1358,7 @@ Wybiguj linię zgięcia, a następnie zamontuj nóż i wytnij obrys kartki na ma
 
 ### GCC — przykład z dwoma narzędziami
 
-Mały prostokąt rysowany pisakiem, a następnie trójkąt wycinany nożem pokazują dwa potwierdzane etapy GCC. Użyj przetestowanego materiału próbnego i potwierdź każde zamontowane narzędzie. Ustaw nacisk na ploterze. W modelach Expert II, Jaguar V, Puma II, Puma IV i standardowych modelach RX II możesz ustawić prędkość cięcia każdego narzędzia w aplikacji. Sprawdź wybrane osie z podniesionym narzędziem i dopasuj matę projektu do użytecznego obszaru załadowanego materiału. W Pumie II-60 podłączonej bezpośrednio przez USB odczytaj bieżącą prędkość w Sterowaniu maszyną, a obszar w karcie Mata do cięcia.
+Mały prostokąt rysowany pisakiem, a następnie trójkąt wycinany nożem pokazują dwa potwierdzane etapy GCC. Użyj przetestowanego materiału próbnego i potwierdź każde zamontowane narzędzie. Ustaw nacisk na ploterze. W modelach Expert II, Jaguar V, Puma II, Puma IV i standardowych modelach RX II możesz ustawić prędkość cięcia każdego narzędzia w aplikacji. Sprawdź wybrane osie z podniesionym narzędziem i dopasuj matę projektu do użytecznego obszaru załadowanego materiału. W Pumie II-60 podłączonej bezpośrednio przez USB odczytaj bieżącą prędkość w Sterowaniu maszyną, a obszar w karcie Mata do cięcia. W i-Craft sprawdź osobno wyrównanie do lewego górnego rogu siatki i wybrane osie.
 
 ### Kalibracja plotera
 
@@ -1194,11 +1370,11 @@ Wypróbuj wypełnienie pisakiem na jednym pierścieniu, a potem utwórz wersję 
 
 ### Przygotuj dla plotera
 
-Zaznacz próbkowane koło w Projektowaniu i wybierz Przygotuj dla plotera z menu Edytuj. Porównaj kontury na macie przyciskami Przed i Po. Aby wypróbować Wygładź krzywe, otwórz je z menu Edytuj i użyj ikony obok Progu kąta.
+Sprawdź w podglądzie, jak ploter poprowadzi narzędzie po próbkowanym okręgu. Aplikacja może automatycznie rozpoznać łuki. Aby zmienić wynik, zaznacz okrąg w Projektowaniu i wybierz Przygotuj dla plotera w menu Edytuj. Porównaj widoki Przed i Po. W narzędziu Wygładź krzywe ikona obok Progu kąta pozwala wybrać odcinki.
 
 ### Ręczne Print & Cut
 
-Wydrukuj kwadrat, sprawdź drogę ruchu i dojedź strzałkami do A. Wyrównaj B, D i C i wytnij obrys.
+W Przygotowaniu otwórz Druk i cięcie i wybierz kamerę USB lub wyrównanie ręczne. Wydrukuj kwadrat w skali 100% i wygładź arkusz. Sprawdź kropki i luz przewodu. Z kamerą w osi narzędzia użyj automatycznego wyrównania, jeśli jest dostępne. W pozostałych przypadkach zmierz każdy znacznik na postoju. Sprawdź D przed próbą pisakiem.
 
 ### Kalibracja noża
 
@@ -1218,11 +1394,11 @@ Obejrzyj trzy próbki z otworami. Uruchom próbę tłoczenia przy końcówce kul
 
 ### Plotery HPGL / DMPL
 
-Przećwicz małe zadanie z użyciem pisaka. Jeśli w Przygotowaniu pojawi się ostrzeżenie o szerokości, dopasuj rozmiar maty do plotera i załadowanego materiału. Sprawdź kolejność i potwierdź osobno każde fizyczne narzędzie. W obsługiwanych profilach VEVOR DMPL Powrót wraca do logicznego początku bieżącego połączenia po ustaleniu układu i potwierdzeniu zatrzymania; nie szuka krańcówki. Dla bezpośredniego USB wybierz właściwy interfejs drukarki. Jednokierunkowe USB wyłącza XON/XOFF i odpytywanie bufora. Po połączeniu sprawdź Informacje o urządzeniu USB; zgłoszone dane nie wybierają modelu ani języka. Na SK-720L wybierz Powrót do początku w Sterowaniu maszyną przed użyciem strzałek. W CE LITE-50 ustaw ten sam krok GP-GL w aplikacji i na panelu. W pozostałych profilach Graphtec użyj kroku 0,025 mm. Po zakończeniu zadania wybierz Powrót do początku w Cięciu.
+Przećwicz małe zadanie z użyciem pisaka. W modelach KH-1350A i KI-1350 ustaw ORIGIN na panelu i potwierdź w aplikacji ustawienie dla tego arkusza. Dla ogólnych profili HPGL i DMPL wybierz osie przed połączeniem. Jeśli w Przygotowaniu pojawi się ostrzeżenie o szerokości, dopasuj rozmiar maty do plotera i załadowanego materiału. Sprawdź kolejność i potwierdź osobno każde fizyczne narzędzie. W obsługiwanych profilach VEVOR DMPL Powrót wraca do logicznego początku bieżącego połączenia po ustaleniu układu i potwierdzeniu zatrzymania; nie szuka krańcówki. Dla bezpośredniego USB wybierz właściwy interfejs. W trybie USB Standard plotera Summa wybierz „Sprawdź model” w Sterowaniu maszyną i odczytaj obszar materiału. Jeśli nastawy są dostępne, wybierz Pisak, potwierdź na panelu i sprawdź prędkość oraz nacisk. Linijką w podglądzie ruchu sprawdź szerokość roboczą (X). Długość arkusza (Y) sprawdź osobno. Przed startem porównaj ustawienia pisaka z nastawami obiektów. Sprawdź drogę przed włączeniem powrotu do początku. Jednokierunkowe USB wyłącza XON/XOFF i odpytywanie bufora. Jeśli są dostępne, sprawdź Informacje o urządzeniu USB. Zgłoszone dane nie wybierają modelu ani języka. Na SK-720L wybierz Powrót do początku w Sterowaniu maszyną przed użyciem strzałek. W CE LITE-50 ustaw ten sam krok GP-GL w aplikacji i na panelu. W pozostałych profilach Graphtec użyj kroku 0,025 mm. Po zakończeniu zadania wybierz Powrót do początku w Cięciu.
 
 ### Optyczne Print & Cut
 
-Drukowany kwadrat i obrys pisakiem na arkuszu 200 × 200 mm, wewnątrz bezpiecznego obszaru optycznego. Otwórz Ustawienia zaawansowane, a następnie Opcje Silhouette w Cięciu i drukuj z trzema znacznikami w skali 100%.
+Kwadrat do druku i obrys pisakiem na arkuszu 200 × 200 mm. W Przygotowaniu otwórz Druk i cięcie i wybierz wbudowany czujnik. W Cięciu wydrukuj 3 lub 4 znaczniki w skali 100%. Załaduj arkusz, sprawdź pisak i wybierz Rozpocznij rysowanie. Ploter najpierw zeskanuje znaczniki.
 
 ### Pierwsze zadanie AutoBlade
 
@@ -1230,11 +1406,11 @@ Dwa małe prostokąty nożem na obszarze 200 × 200 mm. Wybierz zgodny model, na
 
 ### Pierwsze zadanie Silhouette / Craft Robo
 
-Dwa małe prostokąty dla pisaka na obszarze 200 × 200 mm. Wybierz siłę i prędkość w skali urządzenia w ustawieniach narzędzia lub obiektu. Połącz przez Połączenie z ploterem i wykonaj pierwszą próbę ruchu w Sterowaniu maszyną, z pustym uchwytem.
+Dwa prostokąty do narysowania na macie 200 × 200 mm. W Portrait i Cameo sprawdź zero u góry po lewej i wsuń górną krawędź jako pierwszą. W Portrait 2 zachowaj szerokość 200 mm. Sprawdź matę przed potwierdzeniem arkusza. Po ponownym podłączeniu USB poczekaj na listę i sprawdź wybór plotera. Sprawdź ruch z pustym uchwytem. W Portrait i Cameo podnieś narzędzie i wybierz Powrót do początku. Zamocuj pisak z prześwitem, sprawdź nacisk i prędkość, a potem wybierz Rozpocznij rysowanie.
 
 ### Pierwsze zadanie VEVOR Smart
 
-Dwa prostokąty dla lewego uchwytu: nacisk narzędzia 150 i prędkość 1200 mm/min; nacisk obiektu 120 i prędkość 1800 mm/min. Opcja Używaj siły i prędkości aplikacji określa, czy te ustawienia zostaną wysłane. Połącz przez Połączenie z ploterem i sprawdź ruch w Sterowaniu maszyną z oboma uchwytami pustymi przed pierwszym zadaniem.
+Dwa prostokąty dla lewego uchwytu: nacisk narzędzia 150 i prędkość 1200 mm/min; nacisk obiektu 120 i prędkość 1800 mm/min. Opcja Używaj siły i prędkości aplikacji określa, czy te ustawienia zostaną wysłane. Połącz przez Połączenie z ploterem i sprawdź ruch w Sterowaniu maszyną z oboma uchwytami pustymi przed pierwszym zadaniem. Wyrównaj arkusz do lewego górnego rogu siatki maty.
 
 ### Podział kształtów
 
@@ -1279,6 +1455,78 @@ Podnieś cztery nachylone ścianki i przyklej każdą zakładkę do wnętrza są
 ### Kartonik z dnem składanym na zatrzask
 
 Sklej boczny szew i poczekaj, aż wyschnie. Zagnij krótkie klapki dna do środka, a następnie klapkę ze szczeliną. Zagnij przeciwległą klapkę i przełóż języczek przez szczelinę. Przed zamknięciem góry sprawdź zaczepy od środka. Przetestuj dno z docelową zawartością.
+
+### Zimowy domek
+
+Zamknij bok i dno 1-2-3. Złącz brzegi dachu i przełóż zaczep przez obie szczeliny.
+
+### Upominek z sercem
+
+Zablokuj bok, złóż małe klapki i wsuń oba końce.
+
+### Jesienne przysmaki
+
+Zablokuj bok. Złóż krótkie klapki, klapę ze szczeliną i zaczep. Falowany brzeg zostaw otwarty. Używaj zapakowanej zawartości.
+
+### Wsuwane · bez kleju
+
+Zablokuj bok, złóż małe klapki i wsuń oba końce.
+
+### Dwa zatrzaski · bez kleju
+
+Zablokuj bok. Złóż krótkie klapy, potem dno ze szczelinami i oba zaczepy. Wsuń wieczko.
+
+### Daszek z rączką · bez kleju
+
+Zamknij bok i dno 1-2-3. Złącz uchwyty i przełóż zaczep przez obie szczeliny. Sprawdź przed przenoszeniem.
+
+### Koperta · bez kleju
+
+Podnieś ścianki. Zegnij boki i klapę ze szczeliną do środka. Wsuń przeciwległy języczek.
+
+### Kawałek tortu · bez kleju
+
+Podnieś trzy ściany. Zamknij trójkątne wieko i wsuń oba zaczepy. Długość oznacza zawias, szerokość odległość do czubka.
+
+### Piramida na wstążkę · bez kleju
+
+Przewlecz wstążkę przez cztery otwory. Podnieś ścianki i zawiąż wstążkę nad czubkiem.
+
+### Popcorn · bez kleju
+
+Zablokuj bok. Złóż krótkie klapki, klapę ze szczeliną i zaczep. Falowany brzeg zostaw otwarty. Używaj zapakowanej zawartości.
+
+### Z zawieszką · bez kleju
+
+Zamknij bok i dno 1-2-3. Zegnij zawieszkę na zewnątrz, wyrównaj otwory i wsuń wieko. Sprawdź obciążenie.
+
+### Domek · bez kleju
+
+Zamknij bok i dno 1-2-3. Złącz brzegi dachu i przełóż zaczep przez obie szczeliny.
+
+### Ośmiokąt z wiekiem · bez kleju
+
+Zagnij uszy do środka i zablokuj na nich osiem ścianek. Powtórz dla wieka i sprawdź pasowanie.
+
+### Kwiat · bez kleju
+
+Zamknij bok i dno 1-2-3. Zegnij krótkie klapy. Złącz płatki i zapnij środek.
+
+### Motyl · bez kleju
+
+Zamknij bok i dno 1-2-3. Zegnij krótkie klapy. Złącz skrzydła i wsuń język w obie szczeliny.
+
+### Kokarda · bez kleju
+
+Zamknij bok i dno 1-2-3. Złóż krótkie klapy, unieś obie kokardy i przełóż środkowy zaczep przez obie szczeliny.
+
+### Torebka na wstążce · bez kleju
+
+Zamknij bok i dno 1-2-3. Zawiąż wstążkę w bocznych otworach. Złóż krótkie klapy i zapnij przód. Przed podniesieniem sprawdź mocowanie.
+
+### Lampion · bez kleju
+
+Zamknij bok i dno 1-2-3. Złącz brzegi dachu i zapnij zaczep. Dekoracja papierowa. Trzymaj z dala od ognia i ciepła.
 
 ### Złóż szufladkę bez kleju
 

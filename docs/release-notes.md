@@ -1,8 +1,16 @@
 # Foil Studio release notes
 
+## 0.1.214
+
+**0.1.214 (282)** is prepared for production submission. The latest confirmed Google Play release is **0.1.194 (262)**.
+
+Browse 45 box designs in the illustrated Box Wizard. Filter for glue-free boxes or designs that fit one sheet, and add decorative windows. Print & Cut now offers USB camera alignment on compatible setups. Use a material template for engraving or ball-tip relief. We also improved text alignment, DXF import and the order of cuts around holes.
+
+[Four-language release details](releases/0.1.214.md) · [Manual downloads](manual/README.md)
+
 ## 0.1.194
 
-**0.1.194 (262)** has been submitted to Google Play for production review. The latest confirmed production release is **0.1.163 (230)**.
+**0.1.194 (262)** was published on Google Play on 17 December 2026.
 
 Make a sticker sheet with frames and split lines, fill a spare space with a single duplicate and start manual alignment from Cut. Opening a Foil Studio project from the artwork picker offers a separate project copy. Review jobs and tool changes whenever you switch machines.
 
@@ -34,6 +42,8 @@ Foil Studio **0.1.160 (203)** was published on Google Play on 29 November 2026. 
 
 ## Versioned release records
 
+- [0.1.214](releases/0.1.214.md)
+- [0.1.194](releases/0.1.194.md)
 - [0.1.163](releases/0.1.163.md)
 - [0.1.162](releases/0.1.162.md)
 - [0.1.161](releases/0.1.161.md)

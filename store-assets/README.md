@@ -1,5 +1,9 @@
 # Google Play assets
 
+## 0.1.214 caption review
+
+The sticker, gift box and tablet images remain captures of 0.1.194. The gift box shows the flat template with a window and fold lines. In 0.1.214, tap the box picture to open the gallery. The sticker screens illustrate the artwork. Choose the alignment method before printing.
+
 Original vector artwork prepared 28 September 2026. Captions reviewed 3 December 2026 for 0.1.162 (225). The icon uses the teal-and-white launcher mark. The feature graphic shows illustrative cutting paths. See the [version guide](../docs/release-notes.md).
 
 - `icon-512.png`: 512 × 512, RGBA PNG; store icon.

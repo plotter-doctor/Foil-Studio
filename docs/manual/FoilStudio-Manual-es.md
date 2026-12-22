@@ -1,6 +1,6 @@
 # Foil Studio
 
-Manual de usuario   /   Android 0.1.194 (262)
+Manual de usuario   /   Android 0.1.214 (282)
 
 Sigue un diseño desde la pantalla hasta la hoja terminada. Prueba las vistas previas sin conectar el plóter.
 
@@ -12,9 +12,9 @@ Sigue un diseño desde la pantalla hasta la hoja terminada. Prueba las vistas pr
 
 3.  En Comprobación, compara Solo impresión y Solo corte. Aplica las pegatinas. Copia una pegatina entera con su contorno y pégala en un hueco. Deja espacio a su alrededor.
 
-4.  Abre Cortar → Print & Cut manual o Preparar → Imprimir y cortar. Comprueba las cuatro marcas, el código de la hoja y los márgenes. Imprime al 100 %. Los marcos y las líneas de separación solo deben aparecer en la vista de corte. Compara el código impreso con el de la sesión actual. Si vuelves a abrir la configuración manual, imprime la nueva hoja.
+4.  En Preparar, elige Imprimir y cortar y después la alineación manual o una cámara USB compatible. Comprueba las cuatro marcas, el código de la hoja y los márgenes. Imprime al 100 %. El sensor integrado necesita otra hoja.
 
-5.  Retira la herramienta. Apunta con el centro del soporte vacío o con un láser calibrado para ese soporte. Usa las flechas para llegar a A, B, D y C. El avance automático a A es opcional cuando está disponible. Espera a que el plóter se detenga antes de registrar cada posición.
+5.  Retira la herramienta. Apunta con el centro del soporte vacío o con un láser calibrado para ese soporte. Usa las flechas para llegar a A, B, C y D. El avance automático a A es opcional cuando está disponible. Espera a que el plóter se detenga antes de registrar cada posición.
 
 6.  Exporta el proyecto de Foil Studio para conservar capas, herramientas y trabajos. Para compartir el dibujo, elige SVG.
 
@@ -54,7 +54,7 @@ Free incluye diseño, importación, edición, vistas previas y un borrador de re
 
 Restaura tus compras con la cuenta de Google Play original. Si compraste la antigua app de pago, antes de volver a comprar Basic escribe a pratanczuk@gmail.com con tu número de pedido original de Google Play. Tras la verificación podrás recibir Basic sin coste adicional.
 
-### Descubre cómo se hace
+### Descubre cómo se hace (pantallas de 0.1.194)
 
 - Galería de pegatinas, flores y montañas
 
@@ -318,7 +318,7 @@ El trazado suaviza los escalones de píxeles en rutas de corte y conserva esquin
 
 Selecciona un objeto editable y elige «Editar puntos». Arrastra un nodo para ajustar el contorno; amplía para mayor precisión.
 
-La aproximación de curvas en Ajustes de la aplicación controla los círculos, elipses y curvas Bézier nuevos y la conversión de arcos en segmentos para los plóteres. Valor predeterminado: 0,01 mm; los valores menores generan más segmentos. Los arcos exactos de FilmCut y los dibujos de segmentos existentes no cambian. Cambiar la precisión requiere revisar el trabajo de nuevo. El redondeo del dispositivo añade su propio error.
+La aproximación de curvas en los ajustes controla el muestreo y la conversión de arcos en segmentos. El valor predeterminado es 0,01 mm. Los valores menores generan más segmentos. Antes de compensar la cuchilla, la aplicación puede unir los segmentos cortos de una curva suave en un arco. Conserva las esquinas y el dibujo guardado. El redondeo del dispositivo añade su propio error. Revisa el trabajo tras cambiar la precisión.
 
 Añadir → Curva de Bézier crea una curva con puntos de control. Guarda una copia antes de simplificar o suavizar una forma compleja.
 
@@ -360,7 +360,9 @@ Si Guardar no cierra el editor, corrige el campo de presión resaltado. Su inter
 
 Las unidades de presión siguen disponibles para FilmCut y VEVOR. Cambiar unidades no convierte el número; comprueba la fuerza antes de guardar.
 
-Los objetos usan los ajustes de su herramienta que admite el modelo seleccionado. Desactiva los valores de la herramienta en Propiedades del objeto para cambiarlos. Otros modelos conservan sus valores. Los perfiles HPGL/DMPL usan la presión y velocidad del panel del plóter; Propiedades del objeto oculta esos valores y el interruptor. Revisa o cambia los ajustes asignados en Propiedades del objeto.
+Los objetos heredan los ajustes de su herramienta. Desactiva «Usar valores de la herramienta» en Propiedades del objeto para definir valores para el plóter seleccionado. Cada modelo conserva sus valores. Configura las demás opciones en el panel.
+
+Si el perfil Summa permite ajustar la velocidad o la presión, activa estas opciones en la biblioteca de herramientas. En los demás modelos usa el panel del plóter. En Propiedades del objeto desactiva «Usar valores de la herramienta» para cambiarlas. La velocidad se aplica al desplazamiento y al corte en pasos de 10 mm/s. La presión se expresa en gramos. Revisa cada etapa antes de empezar. Al desactivar una opción puede mantenerse el valor anterior. El panel puede seguir mostrando sus ajustes guardados.
 
 Los objetos conservan la copia asignada de los ajustes de herramienta. Tras editar una herramienta de la biblioteca, selecciona su registro actualizado en Propiedades del objeto.
 
@@ -492,9 +494,11 @@ La línea roja indica el corte. El desplazamiento deja espacio alrededor del dis
 
 El tamaño del papel y los márgenes se guardan en Preparar. Revisa los márgenes al cambiar de impresora. Imprime al 100 %.
 
-Imprime el diseño y las marcas y usa el registro manual Print & Cut. La vista previa nunca inicia un corte.
+Abre Imprimir y cortar en Preparar o, con una hoja preparada, en Cortar. Elige el método antes de imprimir. Foil Studio lo recuerda para cada perfil de plóter.
 
-Elige el centro del portaherramientas vacío o un puntero láser calibrado para ese portaherramientas. Solo el láser usa el desplazamiento guardado.
+Elige el sensor integrado si es compatible. La cámara USB y la alineación manual usan los mismos cuatro círculos. Para cambiar durante la alineación, despliega el método elegido. El sensor requiere otra impresión.
+
+Elige el centro del portaherramientas vacío, un puntero láser calibrado o una cámara USB compatible. Solo el láser usa el desplazamiento guardado.
 
 Gráficos y Contorno muestran una sola pegatina ampliada. Elige la forma de corte y el desplazamiento. Para una silueta, puedes activar el corte de agujeros internos.
 
@@ -542,7 +546,7 @@ La capacidad de la hoja depende del tamaño y el espacio entre copias. Cada plan
 
 Comprueba geometría y límites de movimiento. La revisión conserva todas las comprobaciones de preparación y registro.
 
-La pequeña cruz en Diseñar, en la vista previa de movimiento y en Cortar indica el punto de inicio del plóter para los ejes seleccionados. Con los ejes predeterminados del Puma II, está en la esquina inferior derecha del tapete.
+La cruz en Diseñar, la vista previa de movimiento y Cortar indica la esquina de referencia de la hoja. En Puma II está abajo a la derecha por defecto. Smart 1–4 usan la esquina superior izquierda de la cuadrícula. En Print & Cut manual, revisa las marcas A–D y la flecha de entrada antes de imprimir.
 
 Comprueba detalles, distancia al borde y ajustes de herramienta en una muestra.
 
@@ -574,17 +578,79 @@ Compara el código impreso con el identificador de la hoja en pantalla. Al volve
 
 Dibuja un rectángulo con bolígrafo, mide X e Y entre los centros de las líneas e introduce ambas medidas. Mantén la escala del controlador al 100 %. Usa la corrección anterior solo si se utilizó en esta prueba. Nueva corrección = corrección de prueba × medida solicitada / medida obtenida.
 
-Para una hoja de pegatinas preparada, elige Print & Cut manual en Cortar o Imprimir y cortar en Preparar. Imprime y alinea toda la hoja antes de cortar.
+Abre Imprimir y cortar en Preparar o, con una hoja preparada, en Cortar. Elige el método antes de imprimir. Foil Studio lo recuerda para cada perfil de plóter.
+
+Elige el sensor integrado si es compatible. La cámara USB y la alineación manual usan los mismos cuatro círculos. Para cambiar durante la alineación, despliega el método elegido. El sensor requiere otra impresión.
+
+Imprime una hoja sin ajustar la escala. Las dimensiones incluyen las cuatro marcas de 12 mm de diámetro. Introduce primero la flecha y deja margen para los rodillos en ambos extremos.
+
+Comprueba el centro de cada marca con el plóter parado. Las coordenadas indican las posiciones enviadas. Calibra el puntero de este soporte en Calibración del plóter antes de usar el láser.
+
+A sirve de guía. Si se desconoce el origen, se oculta la cruz. Comprueba el origen y elige los ejes antes de imprimir. Si A cambia, vuelve a imprimir.
+
+Desactiva la rotación y el reflejo. En los plóteres de rollo Graphtec con el eje X predefinido en la dirección de avance, carga el material por detrás. Si cambias la dirección de carga, vuelve a comprobar el origen.
+
+Print & Cut manual empieza en A, arriba a la izquierda. El sensor lee 4 marcas en Cameo 5 Alpha, Alpha Plus y Pro MK-II y 3 en los demás Cameo y Portrait. Vuelve a imprimir si cambias de modelo.
 
 Los pasos manuales y los desplazamientos a las marcas pueden salir del tapete del proyecto. Comprueba el origen y el material antes de mover. Si se desconoce la posición, la aplicación no puede comprobar dónde terminará un paso relativo.
 
-Elige el centro del portaherramientas vacío o un puntero láser calibrado para ese portaherramientas. Solo el láser usa el desplazamiento guardado.
+Elige el centro del portaherramientas vacío, un puntero láser calibrado o una cámara USB compatible. Solo el láser usa el desplazamiento guardado.
 
-Comprueba los márgenes e imprime a tamaño real. Verifica la posición inicial y llega a A con las flechas. Si está disponible, activa la aproximación automática y pulsa el botón para ir a A. Los siguientes movimientos usan el desplazamiento medido en A. Ajusta B, D y C con las flechas. Registra cada marca solo cuando el plóter se detenga.
+Para alinear con cámara, conecta una sola cámara USB y abre la vista previa. Permite el acceso a la cámara y, si Android lo pide, al dispositivo USB.
 
-La cuarta marca comprueba la alineación con una tolerancia de 0,50 mm. Instala la herramienta sin mover la hoja y confirma Iniciar corte. Usa un portaherramientas; las herramientas con otro desplazamiento físico requieren una nueva alineación.
+Usa una cámara que Android reconozca como externa o una cámara UVC con ID USB 1908:2311 en modo directo. Comprueba la vista previa antes de alinear.
 
-Volver a conectar, mover el material, editar el proyecto o salir de la aplicación invalida la alineación manual. Alinea de nuevo. Las posiciones se basan en comandos y observación del usuario, no en un sensor óptico.
+Con la cámara en el eje de la herramienta, elige Buscar A y medir las cuatro marcas. En trazadores Silhouette compatibles con USB directo y puntos, la aplicación calibra en A con dos movimientos de 1 mm y mide hasta D. Si se detiene, lleva la marca al encuadre con las flechas y continúa. En A y B puede bastar un arco con la cruz y el punto si la lectura es estable. Confirma el corte por separado. Con la cámara desplazada, alinea paso a paso.
+
+Introduce la hoja en el sentido de la flecha. Deja tapete o material extra delante y detrás en el eje Y para que los rodillos mantengan el agarre en ambos extremos del recorrido.
+
+Imprime al 100 %. En los plóteres de rodillos hay una distancia entre la herramienta y los rodillos. Tenla en cuenta en los márgenes superior e inferior o usa un tapete más largo. El espacio necesario depende del plóter.
+
+En Diseñar, A queda junto al origen configurado del plóter. Sigue A, B, C y D en sentido horario. Si la hoja está desplazada en el tapete, usa las flechas para llegar a A. Registrar A y B ayuda a corregir una ligera inclinación.
+
+Comprueba el origen y la posición de la hoja antes de activar el avance opcional a A. Revisa cada recorrido, espera a que el plóter se detenga y ajusta la posición con las flechas antes de registrar.
+
+Usa las flechas para centrar el portaherramientas vacío sobre A. Monta allí la cámara sin mover el carro ni la hoja.
+
+Deja holgura en el cable. Mantén la altura y la inclinación de la cámara. Mide A con el plóter detenido para localizar el eje de la cuchilla.
+
+Desplázate 1–5 mm en horizontal y vuelve a medir A. Repite con un desplazamiento vertical de 1–5 mm. Empieza por 1 mm para mantener el círculo a la vista.
+
+Muestra una sola marca completa sin reflejos. El círculo verde sigue la marca y la cruz naranja indica el eje de la cuchilla. Sus centros pueden diferir.
+
+En los trazadores Silhouette compatibles, el movimiento a A o B puede incluir un ajuste de hasta 6 mm si se ven el arco, la cruz y el punto. A requiere el modo USB directo. B usa los ejes calibrados. Espera a que se detenga y comprueba el círculo completo. Usa las flechas si hace falta.
+
+Con TOP arriba, cada círculo tiene un punto en la parte superior derecha. Foil Studio compensa el giro alrededor del eje de la cuchilla. En hojas sin puntos, permite marcas anteriores y mantén fijo el ángulo.
+
+El umbral inicial es 12. En Iluminación y umbral, ajusta la luz sobre la marca y guarda el brillo de referencia o usa el control deslizante. Al cerrar la vista previa se borra la referencia y el umbral vuelve a 12.
+
+Confirma la marca y la parada en cada paso. Con puntos, la última medición de calibración registra también A. Si está disponible, la opción de registrar y avanzar mueve el carro una marca. Espera a que termine el movimiento antes de confirmar de nuevo.
+
+Con marcas con punto, la cámara promedia dos series de tres imágenes. Si D difiere hasta 1,20 mm, la aplicación ajusta las cuatro marcas con hasta 0,30 mm por esquina. Los demás métodos mantienen el límite de 1,20 mm en D. Alisa la hoja antes de usarla.
+
+Para C se usan el ángulo y la escala de A–B. Comprueba el centro de C. Para llegar a D se calculan las escalas X e Y por separado a partir de A, B y C. Ambas deben estar entre el 80 y el 120 %.
+
+Si un destino queda fuera del área de trabajo, compáralo con la última posición ordenada. Comprueba el recorrido antes de usar las flechas. Si mueves la hoja o cambias el origen, vuelve a iniciar la alineación.
+
+Una vez comprobada la alineación, retira la cámara y coloca la herramienta sin mover el carro ni la hoja. Si cambia el desplazamiento de la herramienta, repite la alineación.
+
+Repite la alineación al reconectar, mover el material, editar el proyecto o salir de la aplicación. La comprobación de D puede pasar por alto un desplazamiento fijo del eje de la cuchilla. Haz primero una prueba con lápiz.
+
+### Print & Engrave
+
+Prueba este ejemplo — Print & Engrave
+
+Importa un vector, dibuja una figura o vectoriza un escaneo. Ajusta el contorno cerrado al tamaño real de la pieza. Selecciona los orificios junto con el borde exterior.
+
+Si al vectorizar una línea aparecen dos bordes, separa los contornos. Conserva el borde exterior y los orificios reales. Desactiva la línea sobrante.
+
+Selecciona el contorno y elige Print & Engrave en Editar. Define el margen de bordes y orificios. Usa un material y una herramienta de grabado.
+
+Selecciona el diseño interior y elige Relleno de grabado. Elige una punta pasiva y comprueba el ancho real del trazo. El relleno sólido usa ese ancho como separación. Con líneas paralelas o cruzadas puedes ajustar la separación.
+
+Dibuja el contorno con bolígrafo y fija la pieza durante la pausa, o imprime al 100 % y alinea A–D a mano o con una cámara USB. Mantén la base inmóvil al fijar la pieza y cambiar la herramienta. Haz primero una prueba en un retal.
+
+La alineación conserva las dimensiones. El error en D debe ser de 0,50 mm como máximo. Reimprime si la escala difiere más del 1 % o una esquina se desvía más de 0,50 mm.
 
 ### Print & Cut óptico
 
@@ -594,9 +660,11 @@ Los ajustes de marcas se guardan en el proyecto. Al volver a abrir Cortar, impri
 
 Print & Cut óptico omite el trazo de ajuste de cuchilla y el reflejo exclusivo del corte para que los trazados coincidan con la impresión. Los trabajos normales conservan sus ajustes.
 
-En Cortar, abre Ajustes avanzados y después Opciones de Silhouette y activa Print & Cut óptico. Configura las marcas, imprime a tamaño real y confirma la carga. Cambiar el proyecto o las marcas requiere otra impresión. Las correcciones XY se aplican solo en la app, en coordenadas de la hoja impresa.
+Elige Iniciar dibujo para el bolígrafo e Iniciar corte para la cuchilla. Comprueba cada cambio. Si solo usas bolígrafo, se oculta Cuchilla.
 
-Imprime la hoja actual al 100%, alineada con la esquina superior izquierda del papel. Los márgenes deben dejar visibles todas las marcas. Mantén los gráficos 22 mm hacia dentro de las marcas. Cada etapa comienza con un nuevo escaneo de tres marcas; un fallo bloquea el corte.
+En Preparar, abre Imprimir y cortar y elige Sensor integrado del plóter. La aplicación ajusta las marcas y mueve el diseño y los contornos juntos sin cambiar la escala. En Cortar, imprime la hoja y confirma la carga. Vuelve a imprimir tras editar o cambiar entre el sensor y los círculos. Ajusta las marcas y las correcciones XY en las opciones de Silhouette.
+
+Imprime al 100 % desde la esquina superior izquierda. Deja visibles todas las marcas y coloca el diseño al menos 22 mm hacia dentro. Cada etapa empieza con un escaneo. Si falla, se bloquea el corte. Si las respuestas del escaneo se contradicen, espera a que el plóter se detenga, vuelve a conectarlo y escanea de nuevo la hoja.
 
 Avanzar material mueve la hoja cargada con la herramienta elevada y establece un nuevo origen. Requiere un recorrido libre y confirmar después la parada. Carga y expulsa desde el panel. El retorno opcional al origen se realiza tras la última etapa.
 
@@ -622,7 +690,7 @@ En Preparar, abre Cuchilla para situar un trazo de 2 mm en un recorte para este 
 
 En Preparar, toca el icono de reproducción de la parte inferior. Un punto sólido sigue la herramienta mientras trabaja. Un anillo indica un desplazamiento con la herramienta levantada. Puedes pausar, arrastrar el control de tiempo o tocar el multiplicador de velocidad. Arrastra el tapete para moverlo y junta o separa dos dedos para cambiar el zoom. El tiempo es aproximado.
 
-Foil Studio reordena los contornos independientes para acortar los desplazamientos. Conserva la dirección, la compensación de la cuchilla y el número de pasadas.
+Para acortar los recorridos, la aplicación puede reordenar contornos, cambiar el inicio de trazados importados y alternar pasadas en líneas abiertas.
 
 En Preparar puedes reproducir cada trabajo por separado. El punto muestra el color del lápiz activo. Toca el número de etapa para saltar a otra herramienta. El icono de repetición indica la pasada actual del contorno.
 
@@ -634,7 +702,7 @@ En Distribución en la hoja, elige el número de copias o rellena la hoja. Ajust
 
 Comprueba geometría y límites de movimiento. La revisión conserva todas las comprobaciones de preparación y registro.
 
-La pequeña cruz en Diseñar, en la vista previa de movimiento y en Cortar indica el punto de inicio del plóter para los ejes seleccionados. Con los ejes predeterminados del Puma II, está en la esquina inferior derecha del tapete.
+La cruz en Diseñar, la vista previa de movimiento y Cortar indica la esquina de referencia de la hoja. En Puma II está abajo a la derecha por defecto. Smart 1–4 usan la esquina superior izquierda de la cuadrícula. En Print & Cut manual, revisa las marcas A–D y la flecha de entrada antes de imprimir.
 
 Revisa el trabajo en Cortar, cambia las herramientas cuando se indique e inicia el trabajo explícitamente.
 
@@ -662,7 +730,7 @@ Guarda los trabajos en Preparar. En Cortar, elige un trabajo para ver su diseño
 
 Acerca de la aplicación muestra el plan actual Free, Basic o Pro. Se actualiza cuando la aplicación recibe un cambio de compra o suscripción.
 
-En Conexión del plóter, elige fabricante, modelo y conexión; después selecciona un dispositivo y Conectar. Las listas se actualizan automáticamente cuando no hay conexión y la app está visible; Actualizar dispositivos inicia otra búsqueda. Concede acceso a Bluetooth cuando se solicite. Para USB, pulsa Conectar y permite el acceso en Android; la conexión continuará automáticamente. Los ajustes de protocolo y las opciones de conexión de FilmCut están agrupados debajo. Desconecta antes de cambiar de plóter. Conectado confirma el enlace, no el fin del movimiento. La conexión automática usa la última conexión correcta del plóter seleccionado. USB necesita permiso de Android y un dispositivo identificado de forma inequívoca. Algunos plóteres USB sin número de serie requieren una conexión nueva después de desenchufarlos. Desconectar pausa los intentos. La conexión automática nunca reanuda un trabajo.
+En Conexión del plóter, elige fabricante, modelo y conexión; después selecciona un dispositivo y Conectar. Las listas se actualizan automáticamente cuando no hay conexión y la app está visible; Actualizar dispositivos inicia otra búsqueda. Puedes cambiar el tipo de conexión durante la búsqueda. Elige un dispositivo de la nueva lista. Concede acceso a Bluetooth cuando se solicite. Para USB, pulsa Conectar y permite el acceso en Android; la conexión continuará automáticamente. Los ajustes de protocolo y las opciones de conexión de FilmCut están agrupados debajo. Desconecta antes de cambiar de plóter. Conectado confirma el enlace, no el fin del movimiento. La conexión automática usa la última conexión correcta del plóter seleccionado. USB necesita permiso de Android y un dispositivo identificado de forma inequívoca. Algunos plóteres USB sin número de serie requieren una conexión nueva después de desenchufarlos. Desconectar pausa los intentos. La conexión automática nunca reanuda un trabajo.
 
 El G-code del trabajo FilmCut se aplica solo a FilmCut. La cabecera y el pie guardados siguen disponibles al volver; los demás plotters no los envían.
 
@@ -705,6 +773,8 @@ Dibuja la cruz con un bolígrafo en el soporte de corte. Sin mover la hoja ni ca
 Introduce el desplazamiento medido para este portaherramientas. Al guardar se sustituye la calibración del láser de este perfil.
 
 La calibración se guarda por perfil seleccionado. Revisa los valores guardados en Calibración del plotter antes de otra prueba.
+
+Calibra la cámara USB en «Print & Cut manual» en cada alineación. Si se mueve el soporte, empieza de nuevo.
 
 La alineación óptica nativa proporciona la transformación de ejes. La corrección X/Y guardada se usa en cortes normales y alineados manualmente.
 
@@ -754,6 +824,8 @@ En la biblioteca de herramientas elige el diámetro de la punta, Solo contorno o
 
 Selecciona texto, una forma, un SVG o una imagen prediseñada y elige la herramienta en las propiedades del objeto. La vista previa muestra el anverso. El bajorrelieve se hace por delante y el relieve por detrás en otro trabajo reflejado. Toda la superficie añade líneas dentro de contornos cerrados y respeta los huecos.
 
+Asigna una punta esférica. En Editar, selecciona el contorno cerrado del material y elige Plantilla de material. Imprime al 100 % o usa el soporte correspondiente. Orienta el anverso hacia la punta para bajorrelieve y el reverso para relieve. El reverso ya está reflejado. Confirma la cara, alinea A–D y comprueba la herramienta. Repite la alineación si giras el material.
+
 Usa un recorte de 60 × 30 mm. Los puntos indican una, dos o tres pasadas con la misma presión. Revisa el anverso y guarda la mejor cantidad en la biblioteca de herramientas.
 
 Los objetos conservan la copia asignada de los ajustes de herramienta. Tras editar una herramienta de la biblioteca, selecciona su registro actualizado en Propiedades del objeto.
@@ -784,7 +856,9 @@ Regenerar puede reemplazar cambios manuales. Lee la confirmación y las instrucc
 
 Abre Detalles para consultar las explicaciones de los ajustes. En el asistente de cajas, abre Montaje para ver las instrucciones de plegado.
 
-Elige una familia y construcción, introduce las medidas y comprueba el grosor. En Revisar y crear, inspecciona el plano y ajusta la colocación junto a los objetos existentes. Abre la caja guardada para activar otra hoja.
+Toca el dibujo para elegir la caja. Usa el corazón para guardar favoritos y filtra por pegamento o tamaño de hoja. Comprueba las medidas y el grosor. En Revisar y crear, inspecciona el plano y ajusta la colocación junto a los objetos existentes. Abre la caja guardada para activar otra hoja.
+
+Activa el recorte en la sección de ventana y toca su forma. Comprueba el contorno y deja espacio alrededor de pliegues y cierres.
 
 Los cortes de la caja conservan su orden. Las operaciones consecutivas con la misma cuchilla y los mismos ajustes se ejecutan con un solo inicio. Si cambian los ajustes, el trabajo se detiene para que compruebes la siguiente etapa con la cuchilla instalada.
 
@@ -816,6 +890,36 @@ Levanta las cuatro paredes inclinadas y pega cada pestaña por dentro de la pare
 
 Pega la unión lateral y deja secar. Pliega hacia dentro las solapas inferiores cortas y después la solapa ranurada. Dobla la opuesta e introduce su lengüeta por la ranura. Comprueba los resaltes por dentro antes de cerrar la tapa. Prueba el fondo con el contenido previsto.
 
+Encaja el lateral, pliega las solapas pequeñas e introduce ambos extremos.
+
+Encaja el lateral. Pliega las solapas cortas y el fondo ranurado, inserta ambas lengüetas y cierra la tapa.
+
+Cierra el lateral y el fondo en tres pasos. Alinea las asas y pasa la pestaña por ambas ranuras. Prueba antes de transportar.
+
+Levanta las paredes. Pliega los lados y la solapa ranurada. Inserta la lengüeta opuesta.
+
+Levanta los tres lados. Cierra la tapa triangular y encaja ambas pestañas. El largo mide la bisagra y el ancho llega hasta la punta.
+
+Pasa una cinta por los cuatro orificios. Levanta las caras y ata la cinta sobre la punta.
+
+Cierra el lateral. Pliega las solapas cortas, la ranurada y la lengüeta. Deja abierto el borde ondulado. Usa contenido envasado.
+
+Cierra el lateral y el fondo en tres pasos. Dobla el colgador hacia fuera, alinea los orificios y encaja la tapa. Prueba la carga.
+
+Cierra el lateral y el fondo en tres pasos. Junta los bordes del tejado e inserta la pestaña en ambas ranuras.
+
+Dobla las pestañas hacia dentro y fija las ocho paredes sobre ellas. Repite con la tapa y comprueba el ajuste.
+
+Cierra el lateral y el fondo en tres pasos. Ata una cinta por los orificios laterales. Dobla las solapas cortas y cierra la pestaña frontal. Comprueba el asa antes de levantar.
+
+Cierra el lateral y el fondo en tres pasos. Junta los bordes del tejado y encaja la pestaña. Adorno de papel. Mantén alejado del fuego y del calor.
+
+Cierra el lateral y el fondo en tres pasos. Pliega las solapas cortas. Junta los pétalos y fija la pestaña central.
+
+Cierra el lateral y el fondo en tres pasos. Pliega las solapas cortas. Alinea las alas e inserta la pestaña por ambas ranuras.
+
+Cierra el lateral y el fondo en tres pasos. Dobla las solapas cortas, levanta ambos lazos y pasa el nudo por las dos ranuras.
+
 <a id="chapter9"></a>
 
 ## 09    Conectar el plóter
@@ -828,23 +932,37 @@ Inicio eleva la herramienta y vuelve al origen lógico establecido para esta con
 
 Revisa la secuencia antes de empezar. Instala y confirma la primera herramienta. Tras cada etapa, espera a que termine todo movimiento y confirma la finalización. La siguiente herramienta permanece visible en Cortar: elige Cambiar herramienta, instálala y confirma antes de iniciar la etapa. Enviar datos no confirma el fin del movimiento. Mantén el material en su sitio al cambiar herramientas.
 
-En Summa S One S1D60, desactiva XON/XOFF si la conexión lo permite. Conecta el plóter y consulta el área del material cuando esté en reposo. Compara los ejes de comandos informados con el área cargada y ajusta el tapete del proyecto manualmente.
+Conecta el Summa en modo bidireccional con XON/XOFF desactivado. Con el plóter parado y la herramienta levantada, consulta el área del material una vez por conexión. Toca la regla en la vista previa del movimiento. Aplica el ancho de trabajo en Preparar → Tapete de corte. En la app, X indica el ancho del tapete e Y el avance. Comprueba la longitud de la hoja por separado. En Diagnóstico puedes ver los ejes originales del plóter. Vuelve a conectar al cambiar de material. En el control de máquina, lee los ajustes si están disponibles antes de cambiar la herramienta, velocidad o presión de la configuración activa. Confirma el cambio de herramienta en el plóter, continúa en la aplicación y comprueba la nueva presión.
+
+Si el perfil Summa permite ajustar la velocidad o la presión, activa estas opciones en la biblioteca de herramientas. En los demás modelos usa el panel del plóter. En Propiedades del objeto desactiva «Usar valores de la herramienta» para cambiarlas. La velocidad se aplica al desplazamiento y al corte en pasos de 10 mm/s. La presión se expresa en gramos. Revisa cada etapa antes de empezar. Al desactivar una opción puede mantenerse el valor anterior. El panel puede seguir mostrando sus ajustes guardados.
+
+Para Summa OPOS, consulta los márgenes de tu modelo. Deja al menos 10 mm a la izquierda, a la derecha y delante (se recomiendan 20 mm) y 40 mm detrás. Estos márgenes solo se aplican a OPOS.
+
+Elige el modelo Summa exacto y HPGL. Para D60/U y D120/U elige D60 y D120 respectivamente. Selecciona Standard en el plóter. Elige la interfaz USB del plóter y Summa · USB Standard.
+
+USB Standard admite los puertos de corte 1–4. Tras cada conexión elige «Verificar modelo» en Control de máquina. Comprueba la herramienta y los ajustes en el panel. El USB se probó en D60/U. Los demás modelos requieren una interfaz compatible y una respuesta que coincida con el modelo. Printer Uni solo envía datos. La vuelta al origen eleva la herramienta y vuelve al cero de trabajo. Comprueba antes el recorrido.
+
+Activa el recorte en la sección de ventana y toca su forma. Comprueba el contorno y deja espacio alrededor de pliegues y cierres.
 
 Los cortes de la caja conservan su orden. Las operaciones consecutivas con la misma cuchilla y los mismos ajustes se ejecutan con un solo inicio. Si cambian los ajustes, el trabajo se detiene para que compruebes la siguiente etapa con la cuchilla instalada.
 
-Los modelos VEVOR KH, KI, SK, KW, X, Y y B tienen un perfil DMPL por modelo. Los modelos Smart mantienen su propio protocolo. El USB directo usa por defecto la interfaz de impresora USB con XON/XOFF desactivado; permite el acceso en Android. Todos estos perfiles DMPL usan el mismo control de conexión y movimiento. Vuelve a elegir el modelo si un perfil HPGL antiguo ya no aparece. Comprueba los ejes y prepara el trabajo de nuevo. Define el área real cargada; un ancho sin especificar no es un límite verificado. El control de máquina HPGL/DMPL está disponible en Free. Iniciar un trabajo requiere Basic.
+Los modelos VEVOR KH, KI, SK, KW, X, Y y B tienen un perfil DMPL por modelo. Los modelos Smart mantienen su propio protocolo. El USB directo usa por defecto la interfaz de impresora USB con XON/XOFF desactivado; permite el acceso en Android. Comprueba el origen del modelo DMPL seleccionado. Vuelve a elegir el modelo si un perfil HPGL antiguo ya no aparece. Comprueba los ejes y prepara el trabajo de nuevo. Define el área real cargada; un ancho sin especificar no es un límite verificado. El control de máquina HPGL/DMPL está disponible en Free. Iniciar un trabajo requiere Basic.
+
+En KH-1350A y KI-1350, fija ORIGIN en el plóter para la hoja cargada. Confirma el ajuste en la aplicación antes de mover el carro. Elige «Misma hoja» solo si la hoja y el origen siguen en su sitio. Si vuelves a cargar la hoja o cambias el origen, selecciona «Nueva hoja o cambio de ORIGIN» y repite la comprobación. La aplicación no detecta la recarga manual. Mantén la hoja en su sitio entre etapas.
 
 Dibuja un rectángulo con bolígrafo, mide X e Y entre los centros de las líneas e introduce ambas medidas. Mantén la escala del controlador al 100 %. Usa la corrección anterior solo si se utilizó en esta prueba. Nueva corrección = corrección de prueba × medida solicitada / medida obtenida.
 
 Dibuja la cruz con un bolígrafo en el soporte de corte. Sin mover la hoja ni cambiar el origen, levanta el bolígrafo y mueve el puntero láser al centro de la cruz. Confirma la parada después del movimiento. El desfase guardado solo se usa en la alineación láser manual; los cortes normales no se desplazan.
 
-En Conexión del plóter, elige fabricante, modelo y conexión; después selecciona un dispositivo y Conectar. Las listas se actualizan automáticamente cuando no hay conexión y la app está visible; Actualizar dispositivos inicia otra búsqueda. Concede acceso a Bluetooth cuando se solicite. Para USB, pulsa Conectar y permite el acceso en Android; la conexión continuará automáticamente. Los ajustes de protocolo y las opciones de conexión de FilmCut están agrupados debajo. Desconecta antes de cambiar de plóter. Conectado confirma el enlace, no el fin del movimiento. La conexión automática usa la última conexión correcta del plóter seleccionado. USB necesita permiso de Android y un dispositivo identificado de forma inequívoca. Algunos plóteres USB sin número de serie requieren una conexión nueva después de desenchufarlos. Desconectar pausa los intentos. La conexión automática nunca reanuda un trabajo.
+En Conexión del plóter, elige fabricante, modelo y conexión; después selecciona un dispositivo y Conectar. Las listas se actualizan automáticamente cuando no hay conexión y la app está visible; Actualizar dispositivos inicia otra búsqueda. Puedes cambiar el tipo de conexión durante la búsqueda. Elige un dispositivo de la nueva lista. Concede acceso a Bluetooth cuando se solicite. Para USB, pulsa Conectar y permite el acceso en Android; la conexión continuará automáticamente. Los ajustes de protocolo y las opciones de conexión de FilmCut están agrupados debajo. Desconecta antes de cambiar de plóter. Conectado confirma el enlace, no el fin del movimiento. La conexión automática usa la última conexión correcta del plóter seleccionado. USB necesita permiso de Android y un dispositivo identificado de forma inequívoca. Algunos plóteres USB sin número de serie requieren una conexión nueva después de desenchufarlos. Desconectar pausa los intentos. La conexión automática nunca reanuda un trabajo.
 
 Conecta el Puma II una vez y activa la conexión automática. Al volver a enchufarlo, concede acceso USB si Android lo solicita. La app se conecta en cuanto se concede el permiso.
 
-La interfaz de impresora USB admite conexiones de datos sin encapsular unidireccionales y bidireccionales. Las unidireccionales desactivan XON/XOFF y las consultas del búfer. Si un dispositivo ofrece varias interfaces, selecciona la documentada para el plóter. Adapta el lenguaje; la detección USB no identifica HPGL ni DMPL. IEEE 1284.4 no está disponible; el USB del fabricante se limita a dispositivos GCC compatibles de forma explícita. Usa USB–serie para adaptadores serie.
+La interfaz de impresora USB admite conexiones de datos sin encapsular unidireccionales y bidireccionales. Las unidireccionales desactivan XON/XOFF y las consultas del búfer. Si un dispositivo ofrece varias interfaces, selecciona la documentada para el plóter. Adapta el lenguaje; la detección USB no identifica HPGL ni DMPL. IEEE 1284.4 no está disponible. La interfaz USB del plóter también admite algunos modelos GCC y los plotters Summa compatibles en modo Standard. Usa USB–serie para adaptadores serie.
 
 Después de conectar mediante una interfaz de impresora USB, abre Información del dispositivo USB para leer el producto, fabricante, modelo y lenguajes de comandos indicados. La consulta opcional IEEE 1284 Device ID puede no estar disponible; la conexión sigue funcionando. Estos datos no identifican una unidad de forma única ni verifican su lenguaje de plóter. Elige tú el modelo y el lenguaje.
+
+Si el dispositivo indica otro modelo, la reconexión automática se detiene. Comprueba el plóter y el perfil y conecta manualmente.
 
 Para el CE LITE-50, elige su perfil Graphtec y la conexión USB. Conserva los ejes del perfil: X adelante, Y derecha. Ajusta el tapete del proyecto al área útil del material cargado.
 
@@ -890,7 +1008,7 @@ Configura la prioridad de condiciones en PROGRAM en el plóter. La app envía es
 
 En el SK-720L, elige Volver al origen al inicio de cada sesión de Control de la máquina para activar las flechas y los botones de la herramienta.
 
-Los perfiles de Skycut, USCutter y Teneth admiten corte básico y dibujo. Selecciona la herramienta activa, la fuerza y la velocidad en el plóter. La alineación por cámara y los cambios automáticos de herramienta requieren soporte adicional para cada modelo.
+Los perfiles de Skycut, USCutter y Teneth admiten corte básico y dibujo. Selecciona la herramienta activa, la fuerza y la velocidad en el plóter. La alineación con la cámara integrada y los cambios automáticos de herramienta requieren soporte adicional para cada modelo.
 
 Si falla la primera comprobación del búfer antes del envío, revisa el panel del plóter y vuelve a conectarlo. Si se interrumpe un envío, detén el plóter desde su panel y confirma que está inmóvil antes de preparar otro trabajo.
 
@@ -900,15 +1018,29 @@ En Cut para Generic, el porcentaje indica datos enviados, no movimientos complet
 
 Elige el fabricante y modelo exactos, o Generic con HPGL o DMPL si no hay un perfil. Los perfiles definen el lenguaje, la escala y las conexiones disponibles; no identifican el dispositivo conectado. Graphtec incluye Craft Robo con su propio proceso de conexión. VEVOR Smart usa su propio protocolo; los perfiles KH, KI y SK usan el lenguaje indicado para cada modelo. Haz coincidir los ajustes del panel indicados en Ajustes de protocolo. Configura el área del material cargado, la herramienta, la fuerza y la velocidad en el plóter. La disponibilidad de USB depende del modelo seleccionado. Elige una de sus conexiones disponibles.
 
-En los perfiles HPGL/DMPL de modelos concretos, revisa Ejes de coordenadas antes de mover el plotter. Son las direcciones positivas de los comandos vistas desde el frente: adelante significa alejarse por el eje de avance. Los perfiles usan ejes documentados cuando están disponibles; en caso contrario, elígelos explícitamente. Haz coincidir el origen del dispositivo y desactiva la rotación, el reflejo y la escala. Comprueba un pequeño movimiento con la herramienta levantada antes de un trabajo. La conexión serie requiere un adaptador USB–serie compatible; las demás opciones usan un adaptador SPP transparente o un puente TCP sin procesar.
+En los perfiles genéricos HPGL y DMPL, elige los ejes antes de conectar. Hacia delante significa alejarse de ti en el sentido de avance. Comprueba los ejes también en los perfiles de modelo. En KH-1350A y KI-1350, confirma ORIGIN en el panel. Desactiva el giro, el reflejo y la escala. Prueba un movimiento corto con la herramienta levantada.
 
 Para HPGL/DMPL, activa XON/XOFF o ESC.B solo si el dispositivo y la conexión lo admiten, y ajusta la velocidad de transferencia al búfer. El control de máquina usa los controles comunes de avance y elevación. Detener envío cierra el enlace; detén el movimiento almacenado en el panel del plóter. Confirma la inmovilidad tras un trabajo o al salir del control manual. Cada etapa de herramienta se inicia por separado; los trabajos interrumpidos nunca se reanudan automáticamente.
+
+### Generic grblHAL
+
+Prueba este ejemplo — Prueba de bolígrafo
+
+Elige Plóteres DIY → Generic grblHAL y tu máquina. Conecta por TCP o USB serie a 115200 baudios. Comprueba el recorrido en Diagnóstico.
+
+Ajusta el largo del material en el tapete del proyecto para cada trabajo.
+
+Referencia los ejes necesarios y carga la hoja. Comprueba el origen XY y calibra la herramienta para el material y la base. Prueba primero con un bolígrafo.
+
+Revisa las coordenadas de máquina antes de empezar. Tras una alarma o desconexión, verifica la herramienta y las referencias antes del siguiente trabajo.
 
 ### Plóteres GCC
 
 Prueba este ejemplo — Ejemplo GCC con dos herramientas
 
 Elige el modelo GCC exacto y comprueba los ejes con un movimiento corto con la herramienta levantada. En los perfiles Puma II, X apunta hacia delante e Y hacia la izquierda de forma predeterminada. En Puma II-60 por USB, despliega Tapete de corte en Preparar, elige Consultar área del material y luego Usar como tapete para aplicar las medidas. El control de máquina permite movimientos repetidos, subir/bajar la herramienta y volver al origen preparado; no busca un final de carrera ni reinicia la electrónica. Vuelve a conectar tras mover el cabezal desde el panel del plóter.
+
+En i-Craft e i-Craft 2.0, alinea la hoja con la esquina superior izquierda de la cuadrícula. Hasta elegir los ejes, A aparece abajo a la derecha. Comprueba Origin Point en el plóter. Si A cambia de posición, vuelve a imprimir la hoja.
 
 Antes de usar RS-232C en un Puma II, desconecta el cable USB del plóter. Una conexión USB activa deshabilita el puerto serie.
 
@@ -920,13 +1052,13 @@ En RX II-61 (Creasing), activa los ajustes de la app en la ficha de cada herrami
 
 Consultar área del material es una consulta opcional en reposo, disponible una vez por conexión. Informa de los intervalos X e Y de los comandos, no de la posición del cabezal. Compáralos con los ejes elegidos y el tapete cargado; la consulta nunca cambia el proyecto. Si el plóter no responde, introduce manualmente el tamaño útil del tapete.
 
-GCC usa Print & Cut manual con el portaherramientas vacío o un puntero láser calibrado. No están disponibles marcas AAS automáticas, escaneo por segmentos, cambio automático de dos portaherramientas, corte final ni reinicio de hardware. i-Craft y Nautilus usan formatos de comandos distintos. Estos perfiles aún necesitan una prueba física con la herramienta levantada en tu máquina. Terminar la transmisión no confirma que el movimiento haya parado.
+GCC usa Print & Cut manual con el portaherramientas vacío, un puntero láser calibrado o una cámara USB externa compatible. No están disponibles marcas AAS automáticas, escaneo por segmentos, cambio automático de dos portaherramientas, corte final ni reinicio de hardware. i-Craft y Nautilus usan formatos de comandos distintos. Estos perfiles aún necesitan una prueba física con la herramienta levantada en tu máquina. Terminar la transmisión no confirma que el movimiento haya parado.
 
 ### Roland CAMM-1
 
 Prueba este ejemplo — Rectángulo a lápiz para CAMM-1
 
-Selecciona Roland y el modelo indicado en el plóter. En los equipos CM, CX y PNC, elige el modo 2 de CAMM-GL III si está disponible. Ajusta los ejes y el origen antes de mover la herramienta.
+Elige el modelo Roland y el modo 2 de CAMM-GL III si está disponible. Al cargar sin giro, A queda abajo a la izquierda en PNC-1100 y PNC-1800. Comprueba el origen tras Feed Page.
 
 Para conectar un PNC por el puerto serie, selecciona el adaptador USB–serie. Ajusta la velocidad de transmisión, los bits de datos, la paridad y los bits de parada según la configuración del plóter.
 
@@ -968,7 +1100,27 @@ Para una máquina propia, elige Plóteres DIY → Generic FluidNC. Ajusta el tap
 
 Prueba este ejemplo — Primer trabajo con Silhouette / Craft Robo
 
-En Conexión del plóter, elige fabricante, modelo y conexión; después selecciona un dispositivo y Conectar. Las listas se actualizan automáticamente cuando no hay conexión y la app está visible; Actualizar dispositivos inicia otra búsqueda. Concede acceso a Bluetooth cuando se solicite. Para USB, pulsa Conectar y permite el acceso en Android; la conexión continuará automáticamente. Los ajustes de protocolo y las opciones de conexión de FilmCut están agrupados debajo. Desconecta antes de cambiar de plóter. Conectado confirma el enlace, no el fin del movimiento. La conexión automática usa la última conexión correcta del plóter seleccionado. USB necesita permiso de Android y un dispositivo identificado de forma inequívoca. Algunos plóteres USB sin número de serie requieren una conexión nueva después de desenchufarlos. Desconectar pausa los intentos. La conexión automática nunca reanuda un trabajo.
+Abre Imprimir y cortar en Preparar o, con una hoja preparada, en Cortar. Elige el método antes de imprimir. Foil Studio lo recuerda para cada perfil de plóter.
+
+En Portrait y Cameo, sube la herramienta. En «Ajustes de pruebas manuales», elige Aplicar velocidad para el soporte seleccionado. Al bajar la herramienta se envía la fuerza. Cada trabajo usa sus propios ajustes. Volver al origen lleva la herramienta al punto (0, 0) actual.
+
+En Conexión del plóter, elige fabricante, modelo y conexión; después selecciona un dispositivo y Conectar. Las listas se actualizan automáticamente cuando no hay conexión y la app está visible; Actualizar dispositivos inicia otra búsqueda. Puedes cambiar el tipo de conexión durante la búsqueda. Elige un dispositivo de la nueva lista. Concede acceso a Bluetooth cuando se solicite. Para USB, pulsa Conectar y permite el acceso en Android; la conexión continuará automáticamente. Los ajustes de protocolo y las opciones de conexión de FilmCut están agrupados debajo. Desconecta antes de cambiar de plóter. Conectado confirma el enlace, no el fin del movimiento. La conexión automática usa la última conexión correcta del plóter seleccionado. USB necesita permiso de Android y un dispositivo identificado de forma inequívoca. Algunos plóteres USB sin número de serie requieren una conexión nueva después de desenchufarlos. Desconectar pausa los intentos. La conexión automática nunca reanuda un trabajo.
+
+En Portrait y Cameo el origen está arriba a la izquierda. Introduce primero el borde superior. Revisa el giro y el reflejo en proyectos anteriores.
+
+Print & Cut manual empieza en A, arriba a la izquierda. El sensor lee 4 marcas en Cameo 5 Alpha, Alpha Plus y Pro MK-II y 3 en los demás Cameo y Portrait. Vuelve a imprimir si cambias de modelo.
+
+Con Portrait 2 parado y la herramienta arriba, pulsa Leer plóter en Control de la máquina para comprobar el modelo, el firmware y el estado.
+
+En Portrait 2 V1.10 por Bluetooth, Leer plóter también muestra velocidad, desfase de cuchilla y rango del controlador. Mide el tapete aparte.
+
+El controlador de Portrait 2 puede indicar que está listo incluso sin papel. Comprueba que la hoja esté cargada antes de mover la herramienta.
+
+En los demás modelos Portrait y Cameo, pulsa Leer estado. Si el plóter está ocupado o falta la hoja, compruébalo y repite la lectura.
+
+Todo el tapete del proyecto debe caber en el área de trabajo, incluso si el dibujo es pequeño. El ancho máximo del Portrait 2 es de 203,2 mm. Si el tapete es demasiado grande, selecciona Cambiar tamaño del tapete en Preparar y vuelve a revisar el trabajo.
+
+Elige el tapete cargado. Portrait 4 usa 8,5 × 12 pulgadas, Cameo Plus 15 × 15 y Pro 24 × 24. El ancho útil puede ser menor. Confirma la hoja de nuevo al cambiar el tapete.
 
 El control de máquina usa las mismas flechas para todos los plóteres. Elige una distancia de avance: 0,1, 1, 5, 10, 50 o 100 mm, o el valor guardado. Las opciones de distancia permanecen en una sola fila. Confirma la primera acción manual; después mueve o sube y baja la herramienta sin repetir esa confirmación. El inicio de referencia de FilmCut y los cambios de origen siempre requieren confirmación aparte. FilmCut usa PWM, VEVOR Smart gramos, Silhouette su escala nativa de fuerza y los plóteres HPGL/DMPL los ajustes de su panel. En VEVOR Smart 1–4, la presión manual inicial es de 250 g y se puede ajustar entre 250 y 500 g. En VEVOR Smart, Subir herramienta solicita un paso del carro de 0,025 mm a la izquierda y otro igual a la derecha. Deja espacio libre a ambos lados del carro. En los modelos VEVOR excepto Smart, los botones de herramienta solicitan un pequeño paso del carro y su retorno. Tras bajar, la herramienta puede subir de nuevo en reposo; los avances siguientes usan el estado solicitado. Después de mover este plóter desde su panel, vuelve a conectarlo antes de usar los controles de la app. Los avances posteriores conservan el estado de la herramienta. FilmCut y Silhouette esperan la disponibilidad del controlador; VEVOR Smart y HPGL/DMPL requieren confirmar la inmovilidad al salir del control manual. Tras Detener o un error, comprueba el plóter antes de continuar. Detener envío no detiene los movimientos HPGL/DMPL almacenados en el búfer. Carga el material con el panel del plóter.
 
@@ -976,35 +1128,49 @@ Los pasos manuales y los desplazamientos a las marcas pueden salir del tapete de
 
 Cortar muestra una vista previa grande. Edita herramientas y pasadas en Propiedades del objeto. Los ajustes avanzados incluyen alfombrilla, registro óptico, retorno al origen y finalización al estar listo.
 
-Para Bluetooth LE, activa Bluetooth en Android y selecciona Bluetooth LE en Conexión. La lista se actualiza automáticamente y conserva la selección hasta cambiar el modelo o la conexión. Actualizar dispositivos permite conceder acceso o buscar de nuevo. USB busca solo dispositivos USB. Ante el error BLE 133 inicial, la aplicación intenta conectar hasta tres veces. Los errores posteriores nunca repiten comandos ni reanudan trabajos.
+Elige USB en Conexión. Si el plóter desaparece, vuelve a conectar el cable y pulsa Actualizar dispositivos.
+
+Espera la lista USB. Elige el plóter si hace falta y pulsa Conectar. Permite el acceso si Android lo pide.
+
+Activa Bluetooth en Android. Elige Bluetooth LE y pulsa Actualizar dispositivos para dar acceso o repetir la búsqueda.
+
+La lista conserva la selección de Bluetooth LE entre búsquedas. Puedes pulsar Conectar durante la búsqueda automática. Si aparece el error BLE 133 al inicio, se intenta conectar hasta tres veces.
+
+Si el dispositivo indica otro modelo, la reconexión automática se detiene. Comprueba el plóter y el perfil y conecta manualmente.
 
 Los ajustes de marcas se guardan en el proyecto. Al volver a abrir Cortar, imprime y confirma de nuevo la hoja actual; la alineación y la confirmación de carga nunca se restauran automáticamente.
 
 Print & Cut óptico omite el trazo de ajuste de cuchilla y el reflejo exclusivo del corte para que los trazados coincidan con la impresión. Los trabajos normales conservan sus ajustes.
 
-En Cortar, abre Ajustes avanzados y después Opciones de Silhouette y activa Print & Cut óptico. Configura las marcas, imprime a tamaño real y confirma la carga. Cambiar el proyecto o las marcas requiere otra impresión. Las correcciones XY se aplican solo en la app, en coordenadas de la hoja impresa.
+Elige Iniciar dibujo para el bolígrafo e Iniciar corte para la cuchilla. Comprueba cada cambio. Si solo usas bolígrafo, se oculta Cuchilla.
 
-Imprime la hoja actual al 100%, alineada con la esquina superior izquierda del papel. Los márgenes deben dejar visibles todas las marcas. Mantén los gráficos 22 mm hacia dentro de las marcas. Cada etapa comienza con un nuevo escaneo de tres marcas; un fallo bloquea el corte.
+En Preparar, abre Imprimir y cortar y elige Sensor integrado del plóter. La aplicación ajusta las marcas y mueve el diseño y los contornos juntos sin cambiar la escala. En Cortar, imprime la hoja y confirma la carga. Vuelve a imprimir tras editar o cambiar entre el sensor y los círculos. Ajusta las marcas y las correcciones XY en las opciones de Silhouette.
+
+Imprime al 100 % desde la esquina superior izquierda. Deja visibles todas las marcas y coloca el diseño al menos 22 mm hacia dentro. Cada etapa empieza con un escaneo. Si falla, se bloquea el corte. Si las respuestas del escaneo se contradicen, espera a que el plóter se detenga, vuelve a conectarlo y escanea de nuevo la hoja.
 
 Avanzar material mueve la hoja cargada con la herramienta elevada y establece un nuevo origen. Requiere un recorrido libre y confirmar después la parada. Carga y expulsa desde el panel. El retorno opcional al origen se realiza tras la última etapa.
 
 Por defecto, comprueba la parada y pulsa Listo tras la transferencia. Finalizar con estado listo puede completar cada etapa tras la última respuesta de disponibilidad; no mide el movimiento de motores. Los fallos y Detener siempre requieren observación.
 
+Elige fuerza de 1–33 o de 1–40 en Cameo 5 Alpha y Alpha Plus. Vuelve a introducir los valores en gramos. La velocidad de Portrait 2 es 1–10. Prueba en un retal.
+
 Silhouette cambia la fuerza y la velocidad entre objetos de la misma etapa de herramienta. Las pasadas repiten cada contorno automáticamente. Los cambios de herramienta, soporte, profundidad y orden del proceso pueden requerir etapas separadas.
 
-Los objetos usan los ajustes de su herramienta que admite el modelo seleccionado. Desactiva los valores de la herramienta en Propiedades del objeto para cambiarlos. Otros modelos conservan sus valores. Los perfiles HPGL/DMPL usan la presión y velocidad del panel del plóter; Propiedades del objeto oculta esos valores y el interruptor. Revisa o cambia los ajustes asignados en Propiedades del objeto.
+Los objetos heredan los ajustes de su herramienta. Desactiva «Usar valores de la herramienta» en Propiedades del objeto para definir valores para el plóter seleccionado. Cada modelo conserva sus valores. Configura las demás opciones en el panel.
 
 Los objetos conservan la copia asignada de los ajustes de herramienta. Tras editar una herramienta de la biblioteca, selecciona su registro actualizado en Propiedades del objeto.
 
-AutoBlade está disponible para etapas de cuchilla en Cameo 3, 4, 5 y Portrait 2, 3, solo en el portaherramientas 1. Actívalo en los ajustes de herramienta u objeto y elige profundidad 0–10. Esta escala no está en milímetros.
+Para cortar con Portrait 2–4 y Cameo desde el 3, incluidos Plus y Pro, instala la AutoBlade compatible en el soporte 1. Actívala en los ajustes de herramienta u objeto. Elige un nivel de 0 a 10 en la escala de la cuchilla.
 
-Cameo 4, Cameo 5 y Portrait 3 deben detectar AutoBlade antes del ajuste. Un portaherramientas vacío o una herramienta distinta o desconocida bloquean el trabajo. En Cameo 3 y Portrait 2, confirma que AutoBlade está instalado antes de iniciar.
+En Portrait 2 y Cameo 3, confirma la instalación de AutoBlade antes de empezar. Los modelos posteriores deben detectarla. Un soporte vacío o una herramienta distinta o desconocida bloquean el ajuste.
 
 Después de ajustar la cuchilla, la aplicación comprueba la disponibilidad antes de enviar las trayectorias de corte. Detener puede interrumpir la espera. Tras perder la conexión, el ajuste nunca se repite automáticamente.
 
+Para grabar, desactiva AutoBlade y el sensor integrado.
+
 Silhouette / Craft Robo admite bolígrafos, cuchillas manuales y AutoBlade en modelos seleccionados. Cameo y Portrait ofrecen Print & Cut óptico.
 
-Elige el modelo exacto en Conexión. Todos los modelos indicados admiten USB; Cameo 3–5 y Portrait 2–3 también ofrecen Bluetooth LE. Carga y descarga el material con los controles del plóter.
+Elige el modelo exacto en Conexión. Todos admiten USB. Portrait 2–4 y Cameo a partir del 3, incluidos Plus y Pro, también ofrecen Bluetooth LE. Carga y descarga desde el panel del plotter.
 
 La app consulta listo/ocupado/sin material entre bloques pequeños. Tras la última respuesta de listo, comprueba el resultado y pulsa Listo. Un trabajo interrumpido nunca se reanuda ni reenvía automáticamente. Detener solicita un reinicio; verifica siempre la parada física.
 
@@ -1017,6 +1183,8 @@ Prueba este ejemplo — Primer trabajo con AutoBlade
 ### Primer trabajo VEVOR Smart
 
 Prueba este ejemplo — Primer trabajo VEVOR Smart
+
+En Smart 1–4, alinea la hoja arriba a la izquierda de la cuadrícula del tapete. La cruz y A usan esa esquina. Los comandos del plóter conservan su propio origen. Si A cambia de posición, vuelve a imprimir la hoja.
 
 Smart4 puede usar Bluetooth SPP o USB mediante OTG. USB es una conexión independiente de PLT sin envoltorio: concede acceso en Android, confirma la alfombrilla cargada e inicia explícitamente. Los bytes escritos no confirman que termine el movimiento. Espera a que el plóter se detenga antes de confirmar. USB se limita a la interfaz Smart4 identificada; Smart1–3 usan Bluetooth.
 
@@ -1080,7 +1248,7 @@ PDF, EPS, AI compatible y CDR ofrecen rutas editables cuando se puede conservar 
 
 DXF conserva las capas y los colores de origen con una paleta de vista previa fija. No se reproducen los estilos de trazado CAD ni las entidades no compatibles.
 
-Si el DXF carece de unidades, elige las del dibujo de origen. Unir trazados conectados del DXF une segmentos compatibles de splines y polilíneas ligeras con extremos idénticos.
+Si el DXF no tiene unidades, elige las de origen. Se unen líneas, splines y polilíneas ligeras compatibles con extremos inequívocos separados hasta 0,01 mm. Desactiva la unión para conservar huecos pequeños.
 
 Los archivos DXF antiguos pueden declarar la codificación Windows-1252. Las fracciones MTEXT con barra horizontal se importan como contornos editables.
 
@@ -1152,6 +1320,14 @@ Para repetir una prueba, abre un ejemplo incluido sobre una base libre y sigue s
 
 Selecciona el sol y elige Ajustar contorno. Compara la línea roja de corte con el sol que se imprimirá y prueba a colocar dos copias en una hoja.
 
+### Print & Engrave
+
+Etiqueta con orificio y triángulo rayado. Selecciona el contorno exterior para alternar entre bolígrafo e impresora.
+
+### Prueba de bolígrafo
+
+Dibuja un rectángulo de 10 × 8 mm, un triángulo de 8 mm y un círculo en un tapete de 100 × 100 mm.
+
 ### Flores silvestres
 
 Selecciona el ramo y pulsa Crear una pegatina para añadir una línea de corte alrededor de las flores.
@@ -1170,7 +1346,7 @@ Une dos líneas. Añade una línea cerca de un extremo libre y redondea otra esq
 
 ### Rectángulo a lápiz para CAMM-1
 
-Dibuja un rectángulo de 20 × 10 mm en una hoja de 120 × 120 mm para comprobar la escala y la dirección de los ejes.
+Desactiva el giro. Comprueba el formato y el origen, sobre todo en PNC-1000. Dibuja un rectángulo de 20 × 10 mm en una hoja de 120 × 120 mm para comprobar la escala y los ejes.
 
 ### Contorno a lápiz para midTbot
 
@@ -1182,7 +1358,7 @@ Marca el pliegue y después monta la cuchilla para cortar el contorno de la tarj
 
 ### Ejemplo GCC con dos herramientas
 
-Un pequeño rectángulo dibujado con lápiz y un triángulo cortado con cuchilla muestran dos etapas GCC confirmadas. Usa material de prueba validado y confirma cada herramienta instalada. Ajusta la presión en el plóter. En Expert II, Jaguar V, Puma II, Puma IV y los modelos RX II estándar puedes ajustar en la app la velocidad de corte de cada herramienta. Comprueba los ejes elegidos con la herramienta levantada y ajusta el tapete del proyecto al área útil del material cargado. En el Puma II-60 conectado directamente por USB, consulta la velocidad actual en Control de máquina y el área en Tapete de corte.
+Un pequeño rectángulo dibujado con lápiz y un triángulo cortado con cuchilla muestran dos etapas GCC confirmadas. Usa material de prueba validado y confirma cada herramienta instalada. Ajusta la presión en el plóter. En Expert II, Jaguar V, Puma II, Puma IV y los modelos RX II estándar puedes ajustar en la app la velocidad de corte de cada herramienta. Comprueba los ejes elegidos con la herramienta levantada y ajusta el tapete del proyecto al área útil del material cargado. En el Puma II-60 conectado directamente por USB, consulta la velocidad actual en Control de máquina y el área en Tapete de corte. En i-Craft comprueba por separado la alineación arriba a la izquierda de la cuadrícula y los ejes elegidos.
 
 ### Calibración del plotter
 
@@ -1194,11 +1370,11 @@ Prueba el relleno con pluma en un anillo y crea una versión para pluma con ambo
 
 ### Preparar para el plotter
 
-Selecciona el círculo muestreado en Diseño y elige Preparar para el plotter desde Editar. Compara los contornos en el tapete con Antes y Después. Para probar Suavizar curvas, ábrelo desde Editar y usa el icono junto al umbral de esquina.
+Comprueba en la vista previa cómo sigue el plóter el círculo muestreado. La aplicación puede reconocer arcos automáticamente. Para ajustar el resultado, selecciona el círculo en Diseño y elige Preparar para el plotter en Editar. Compara Antes y Después. En Suavizar curvas, el icono junto al umbral de esquina permite elegir segmentos.
 
 ### Print & Cut manual
 
-Imprime un cuadrado, comprueba el recorrido y usa las flechas para llegar a A. Alinea B, D y C y corta el contorno.
+En Preparar, abre Imprimir y cortar y elige la cámara USB o la alineación manual. Imprime el cuadrado al 100 % y alisa la hoja. Revisa los puntos y el cable. Con la cámara centrada, usa la alineación automática si está disponible. Si no, mide cada marca en reposo. Comprueba D antes de probar con un bolígrafo.
 
 ### Calibración de cuchilla
 
@@ -1218,11 +1394,11 @@ Previsualiza tres muestras con huecos. Inicia la prueba de relieve desde la punt
 
 ### Plóteres HPGL / DMPL
 
-Practica un trabajo pequeño con bolígrafo. Si Preparar avisa de que el tapete es demasiado ancho, ajusta su tamaño al plóter y al material cargado. Revisa la secuencia y confirma cada herramienta física por separado. En perfiles VEVOR DMPL compatibles, Inicio vuelve al origen lógico de la conexión actual tras confirmar el marco y la parada; no busca un final de carrera. Para USB directo, selecciona la interfaz de impresora adecuada. USB unidireccional desactiva XON/XOFF y las consultas del búfer. Después de conectar, revisa Información del dispositivo USB; los datos indicados no seleccionan el modelo ni el lenguaje. En el SK-720L, elige Volver al origen en Control de la máquina antes de usar las flechas. En el CE LITE-50, configura el mismo paso GP-GL en la app y en el panel. Usa 0,025 mm en los demás perfiles Graphtec. Al terminar el trabajo, elige Volver al origen en Cortar.
+Practica un trabajo pequeño con bolígrafo. En KH-1350A y KI-1350, fija ORIGIN en el panel y confírmalo para esta hoja en la aplicación. En los perfiles genéricos HPGL y DMPL, elige los ejes antes de conectar. Si Preparar avisa de que el tapete es demasiado ancho, ajusta su tamaño al plóter y al material cargado. Revisa la secuencia y confirma cada herramienta física por separado. En perfiles VEVOR DMPL compatibles, Inicio vuelve al origen lógico de la conexión actual tras confirmar el marco y la parada; no busca un final de carrera. Para USB directo, selecciona la interfaz adecuada. Para Summa USB Standard elige «Verificar modelo» en Control de máquina y consulta los límites del material. Si hay ajustes disponibles, elige Bolígrafo, confirma en el panel y comprueba la velocidad y la presión. Comprueba el ancho de trabajo (X) con la regla en la vista previa del movimiento. Comprueba la longitud de la hoja (Y) por separado. Compara los ajustes del bolígrafo y de los objetos antes de empezar. Comprueba el recorrido antes de activar la vuelta al origen. USB unidireccional desactiva XON/XOFF y las consultas del búfer. Si está disponible, revisa Información del dispositivo USB. Los datos indicados no seleccionan el modelo ni el lenguaje. En el SK-720L, elige Volver al origen en Control de la máquina antes de usar las flechas. En el CE LITE-50, configura el mismo paso GP-GL en la app y en el panel. Usa 0,025 mm en los demás perfiles Graphtec. Al terminar el trabajo, elige Volver al origen en Cortar.
 
 ### Print & Cut óptico
 
-Cuadrado impreso y contorno con bolígrafo en una hoja de 200 × 200 mm dentro del área óptica segura. Abre Ajustes avanzados y después Opciones de Silhouette en Cortar e imprime con tres marcas al 100%.
+Cuadrado impreso y contorno a bolígrafo en una hoja de 200 × 200 mm. En Preparar, abre Imprimir y cortar y elige el sensor integrado. En Cortar, imprime las 3 o 4 marcas al 100 %. Carga la hoja, revisa el bolígrafo y elige Iniciar dibujo. El plóter escanea primero.
 
 ### Primer trabajo con AutoBlade
 
@@ -1230,11 +1406,11 @@ Dos rectángulos pequeños de cuchilla en un área de 200 × 200 mm. Selecciona 
 
 ### Primer trabajo con Silhouette / Craft Robo
 
-Dos rectángulos pequeños de lápiz en un área de 200 × 200 mm. Elige fuerza y velocidad nativas en los ajustes de herramienta u objeto. Conecta en Conexión del plóter y prueba el primer movimiento en Control de máquina con el portaherramientas vacío.
+Dos rectángulos sobre un tapete de 200 × 200 mm. En Portrait y Cameo, comprueba el origen arriba a la izquierda e introduce primero el borde superior. En Portrait 2, mantén el ancho de 200 mm. Comprueba el tapete antes de confirmar la hoja. Tras reconectar el USB, espera la lista y comprueba el plóter seleccionado. Prueba el movimiento con el soporte vacío. En Portrait y Cameo, sube la herramienta y pulsa Volver al origen. Coloca el bolígrafo sin que roce el papel, comprueba fuerza y velocidad y pulsa Iniciar dibujo.
 
 ### Primer trabajo VEVOR Smart
 
-Dos rectángulos para el portaherramientas izquierdo: presión de herramienta 150 y velocidad 1200 mm/min; presión de objeto 120 y velocidad 1800 mm/min. Usar fuerza y velocidad de la app determina si se envían estos ajustes. Conecta en Conexión del plóter y comprueba el movimiento en Control de máquina con ambos portaherramientas vacíos antes del primer trabajo.
+Dos rectángulos para el portaherramientas izquierdo: presión de herramienta 150 y velocidad 1200 mm/min; presión de objeto 120 y velocidad 1800 mm/min. Usar fuerza y velocidad de la app determina si se envían estos ajustes. Conecta en Conexión del plóter y comprueba el movimiento en Control de máquina con ambos portaherramientas vacíos antes del primer trabajo. Alinea la hoja arriba a la izquierda de la cuadrícula del tapete.
 
 ### Separación de formas
 
@@ -1279,6 +1455,78 @@ Levanta las cuatro paredes inclinadas y pega cada pestaña por dentro de la pare
 ### Estuche con fondo encajable
 
 Pega la unión lateral y deja secar. Pliega hacia dentro las solapas inferiores cortas y después la solapa ranurada. Dobla la opuesta e introduce su lengüeta por la ranura. Comprueba los resaltes por dentro antes de cerrar la tapa. Prueba el fondo con el contenido previsto.
+
+### Casita de invierno
+
+Cierra el lateral y el fondo en tres pasos. Junta los bordes del tejado e inserta la pestaña en ambas ranuras.
+
+### Regalo con corazón
+
+Encaja el lateral, pliega las solapas pequeñas e introduce ambos extremos.
+
+### Dulces de otoño
+
+Cierra el lateral. Pliega las solapas cortas, la ranurada y la lengüeta. Deja abierto el borde ondulado. Usa contenido envasado.
+
+### Solapas · sin pegamento
+
+Encaja el lateral, pliega las solapas pequeñas e introduce ambos extremos.
+
+### Doble cierre · sin pegamento
+
+Encaja el lateral. Pliega las solapas cortas y el fondo ranurado, inserta ambas lengüetas y cierra la tapa.
+
+### Tejado con asa · sin pegamento
+
+Cierra el lateral y el fondo en tres pasos. Alinea las asas y pasa la pestaña por ambas ranuras. Prueba antes de transportar.
+
+### Sobre · sin pegamento
+
+Levanta las paredes. Pliega los lados y la solapa ranurada. Inserta la lengüeta opuesta.
+
+### Porción de tarta · sin pegamento
+
+Levanta los tres lados. Cierra la tapa triangular y encaja ambas pestañas. El largo mide la bisagra y el ancho llega hasta la punta.
+
+### Pirámide con cinta · sin pegamento
+
+Pasa una cinta por los cuatro orificios. Levanta las caras y ata la cinta sobre la punta.
+
+### Palomitas · sin pegamento
+
+Cierra el lateral. Pliega las solapas cortas, la ranurada y la lengüeta. Deja abierto el borde ondulado. Usa contenido envasado.
+
+### Colgante · sin pegamento
+
+Cierra el lateral y el fondo en tres pasos. Dobla el colgador hacia fuera, alinea los orificios y encaja la tapa. Prueba la carga.
+
+### Casa · sin pegamento
+
+Cierra el lateral y el fondo en tres pasos. Junta los bordes del tejado e inserta la pestaña en ambas ranuras.
+
+### Octógono con tapa · sin pegamento
+
+Dobla las pestañas hacia dentro y fija las ocho paredes sobre ellas. Repite con la tapa y comprueba el ajuste.
+
+### Flor · sin pegamento
+
+Cierra el lateral y el fondo en tres pasos. Pliega las solapas cortas. Junta los pétalos y fija la pestaña central.
+
+### Mariposa · sin pegamento
+
+Cierra el lateral y el fondo en tres pasos. Pliega las solapas cortas. Alinea las alas e inserta la pestaña por ambas ranuras.
+
+### Lazo · sin pegamento
+
+Cierra el lateral y el fondo en tres pasos. Dobla las solapas cortas, levanta ambos lazos y pasa el nudo por las dos ranuras.
+
+### Bolso con cinta · sin pegamento
+
+Cierra el lateral y el fondo en tres pasos. Ata una cinta por los orificios laterales. Dobla las solapas cortas y cierra la pestaña frontal. Comprueba el asa antes de levantar.
+
+### Farol de papel · sin pegamento
+
+Cierra el lateral y el fondo en tres pasos. Junta los bordes del tejado y encaja la pestaña. Adorno de papel. Mantén alejado del fuego y del calor.
 
 ### Monta un cajón sin pegamento
 

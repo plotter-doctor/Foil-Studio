@@ -1,8 +1,10 @@
-# Foil Studio 0.1.194 (262)
+# Foil Studio 0.1.214 (282)
 
 [Version guide](release-notes.md) · [Manual downloads](manual/README.md)
 
-## en-US — Android 0.1.194 (262)
+## en-US — Android 0.1.214 (282)
+
+With Pro access, open Add → Box wizard and tap the box picture. Choose a glue-free design, try the one-sheet filter and move the folding preview. Cancel to leave the project unchanged. For a camera-free check, choose manual alignment in Print & Cut and stop before positioning.
 
 Follow one design from the screen to the sheet. Explore the previews before connecting a plotter.
 
@@ -16,7 +18,9 @@ Try a two-tool job. Assign the lettering to a pen and the outline to a knife. In
 
 Free includes design, import, editing, previews and one automatic recovery draft. Basic is a one-time purchase for named projects, export, printing and plotter jobs. Pro adds creation and regeneration with the Box and Craft wizards and includes Basic while subscribed. Monthly and yearly subscriptions renew until cancelled in Google Play. A separately purchased Basic unlock stays yours.
 
-## pl-PL — Android 0.1.194 (262)
+## pl-PL — Android 0.1.214 (282)
+
+Z dostępem Pro otwórz Dodaj → Kreator pudełek i dotknij rysunku pudełka. Wybierz model bez kleju, sprawdź filtr jednego arkusza i przesuń podgląd składania. Anuluj, aby zachować projekt bez zmian. W Druku i cięciu możesz wybrać bazowanie ręczne bez kamery. Zakończ próbę przed pozycjonowaniem.
 
 Prześledź drogę jednego motywu od ekranu do gotowego arkusza. Podglądy możesz wypróbować bez plotera.
 
@@ -30,7 +34,9 @@ Wypróbuj zadanie z dwoma narzędziami. Przypisz pisak do napisu, a nóż do obr
 
 Free obejmuje projektowanie, import, edycję, podglądy i jedną automatyczną kopię roboczą do odzyskania. Basic to jednorazowy zakup, który odblokowuje zapis nazwanych projektów, eksport, druk i zadania plotera. Pro dodaje tworzenie i ponowne generowanie projektów w kreatorach pudełek i rękodzieła. Obejmuje Basic przez czas trwania subskrypcji. Plan miesięczny lub roczny odnawia się do momentu anulowania w Google Play. Osobno kupiony Basic zachowujesz po zakończeniu Pro.
 
-## de-DE — Android 0.1.194 (262)
+## de-DE — Android 0.1.214 (282)
+
+Mit Pro unter Hinzufügen den Schachtelassistenten öffnen und auf das Bild tippen. Ein Modell ohne Klebstoff wählen, den Filter für einen Bogen prüfen und die Faltvorschau bewegen. Abbrechen lässt das Projekt unverändert. Für einen Test ohne Kamera die manuelle Ausrichtung wählen und vor dem Positionieren aufhören.
 
 Begleite ein Motiv vom Entwurf bis zum fertigen Bogen. Die Vorschau kannst du ohne Plotter ausprobieren.
 
@@ -44,7 +50,9 @@ Probiere einen Auftrag mit zwei Werkzeugen aus. Weise der Schrift den Stift und 
 
 Free umfasst Gestaltung, Import, Bearbeitung, Vorschauen und einen automatisch wiederherstellbaren Entwurf. Basic schaltet mit einem Einmalkauf benannte Projekte, Export, Drucken und Plotteraufträge frei. Pro ergänzt das Erstellen und Neuberechnen mit den Schachtel- und Bastelassistenten und enthält Basic während der Laufzeit. Monats- und Jahresabos verlängern sich bis zur Kündigung in Google Play. Ein separat gekauftes Basic bleibt erhalten.
 
-## es-ES — Android 0.1.194 (262)
+## es-ES — Android 0.1.214 (282)
+
+Con Pro, abre el asistente de cajas desde Añadir y toca la imagen. Elige un diseño sin pegamento, prueba el filtro de una hoja y mueve la vista previa del plegado. Cancela para dejar el proyecto intacto. Para probar sin cámara, elige la alineación manual y sal antes del posicionamiento.
 
 Sigue un diseño desde la pantalla hasta la hoja terminada. Prueba las vistas previas sin conectar el plóter.
 

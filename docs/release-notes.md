@@ -2,7 +2,7 @@
 
 ## 0.1.214
 
-**0.1.214 (282)** was submitted to Google Play on 22 December 2026 for full production rollout and is awaiting approval. The latest confirmed Google Play release is **0.1.194 (262)**.
+**0.1.214 (282)** was published on Google Play on 22 December 2026.
 
 Browse 45 box designs in the illustrated Box Wizard. Filter for glue-free boxes or designs that fit one sheet, and add decorative windows. Print & Cut now offers USB camera alignment on compatible setups. Use a material template for engraving or ball-tip relief. We also improved text alignment, DXF import and the order of cuts around holes.
 

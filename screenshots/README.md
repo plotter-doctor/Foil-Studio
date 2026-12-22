@@ -4,7 +4,7 @@
 
 The sticker, gift box and tablet images remain captures of 0.1.194. The gift box shows the flat template with a window and fold lines. In 0.1.214, tap the box picture to open the gallery. The sticker screens illustrate the artwork. Choose the alignment method before printing.
 
-**0.1.214 (282)** was submitted to Google Play on 22 December 2026 for full production rollout and is awaiting approval. The latest confirmed Google Play release is **0.1.194 (262)**. See the [version guide](../docs/release-notes.md) for rollout updates.
+**0.1.214 (282)** was published on Google Play on 22 December 2026. See the [version guide](../docs/release-notes.md) for rollout updates.
 
 ## Sticker sheet in 0.1.194
 

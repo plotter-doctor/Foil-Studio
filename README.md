@@ -15,7 +15,7 @@ Create artwork, prepare material jobs and send them to a compatible plotter in t
 
 ## Versions
 
-**0.1.214 (282)** is prepared for production submission. The latest confirmed Google Play release is **0.1.194 (262)**. See the [version guide](docs/release-notes.md) for rollout updates.
+**0.1.214 (282)** was submitted to Google Play on 22 December 2026 for full production rollout and is awaiting approval. The latest confirmed Google Play release is **0.1.194 (262)**. See the [version guide](docs/release-notes.md) for rollout updates.
 
 Choose Add → Box wizard with Pro access. Tap the picture to browse 45 designs. Filter for glue-free construction or a single sheet. The space already in use matters. Check the flat layout and folded preview before creating the box. A window needs enough clearance from edges, folds and tabs.
 
